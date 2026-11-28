@@ -68,7 +68,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <link rel="stylesheet" href="style.css?v=66a4800c30" />
+  <link rel="stylesheet" href="style.css?v=5b66c7195f" />
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="apple-touch-icon" href="favicon.svg" />
@@ -112,10 +112,6 @@
     <div class="radio-header">
       <h2 class="radio-title">SF Music List Radio</h2>
       <p class="radio-sub" id="radio-sub"></p>
-      <div class="radio-tabs">
-        <button class="radio-tab active" data-src="spotify">Spotify</button>
-        <button class="radio-tab" data-src="youtube">YouTube</button>
-      </div>
     </div>
     <div class="radio-layout">
       <div class="radio-player-col">
@@ -157,8 +153,7 @@
     // Catch the Spotify embed library even if it loads before app.js
     window.onSpotifyIframeApiReady = api => { window.__spotifyIframeApi = api; };
   </script>
-  <script src="https://www.youtube.com/iframe_api"></script>
   <script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
-  <script src="app.js?v=571c80f973"></script>
+  <script src="app.js?v=1b22eb1190"></script>
 </body>
 </html>

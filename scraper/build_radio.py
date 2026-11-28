@@ -2,12 +2,11 @@
 """Builds public/radio.json — the "SF Music List Radio" daily playlist.
 
 Selects the top 90 artists by show count in the next 7 days, fetches their
-Spotify top tracks and a YouTube video, caches results in radio_cache.json,
-and writes a compact radio.json for the frontend jukebox player.
+Spotify top tracks, caches results in radio_cache.json, and writes a compact
+radio.json for the frontend jukebox player.
 
 Env vars required:
   SPOTIFY_CLIENT_ID / SPOTIFY_CLIENT_SECRET — Spotify Web API
-  YOUTUBE_API_KEY                            — YouTube Data API v3
 """
 
 import json
@@ -16,7 +15,6 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-import requests
 import spotipy
 from spotipy.oauth2 import SpotifyClientCredentials
 
@@ -27,8 +25,7 @@ CACHE_PATH = ROOT / "public" / "radio_cache.json"
 
 MAX_ARTISTS       = 90
 SPOTIFY_TRACKS    = 2
-CACHE_TTL_DAYS    = 30    # refresh a band's tracks/video no more often than this
-YOUTUBE_QUOTA_CAP = 80    # search.list is 100 units; 80 calls ≈ 8000 units
+CACHE_TTL_DAYS    = 30    # refresh a band's tracks no more often than this
 
 
 def load_json(path: Path, default):
@@ -127,35 +124,6 @@ def spotify_search_tracks(sp, artist_id: str, artist_name: str) -> list[dict]:
         return []
 
 
-# ── YouTube ──────────────────────────────────────────────────────────────────
-
-YT_SEARCH = "https://www.googleapis.com/youtube/v3/search"
-
-def youtube_search(api_key: str, artist: str) -> dict | None:
-    """Return {id, title} for the top video match, or None."""
-    try:
-        r = requests.get(YT_SEARCH, params={
-            "part": "snippet",
-            "q": f"{artist} official audio",
-            "type": "video",
-            "videoEmbeddable": "true",
-            "maxResults": 1,
-            "key": api_key,
-        }, timeout=10)
-        if r.status_code == 403:
-            print(f"    youtube 403 (quota?) for {artist}: {r.text[:200]}", flush=True)
-            return "QUOTA_EXCEEDED"  # sentinel
-        r.raise_for_status()
-        items = r.json().get("items") or []
-        if not items:
-            return None
-        top = items[0]
-        return {"id": top["id"]["videoId"], "title": top["snippet"]["title"]}
-    except Exception as e:
-        print(f"    youtube search failed for {artist}: {e}", flush=True)
-        return None
-
-
 # ── Main ─────────────────────────────────────────────────────────────────────
 
 def main():
@@ -182,13 +150,7 @@ def main():
     else:
         print("  no Spotify credentials — skipping Spotify enrichment", flush=True)
 
-    yt_key = os.environ.get("YOUTUBE_API_KEY")
-    if not yt_key:
-        print("  no YOUTUBE_API_KEY — skipping YouTube enrichment", flush=True)
-
     today = datetime.now(timezone.utc).date()
-    yt_calls = 0
-    yt_quota_dead = False
 
     for i, a in enumerate(ranked, 1):
         key    = band_key(a["name"])
@@ -209,29 +171,17 @@ def main():
             else:
                 tracks = spotify_search_tracks(sp, None, a["name"])
 
-        # YouTube video (respect daily quota cap)
-        yt = cached.get("youtube")
-        if yt_key and not yt_quota_dead and (not fresh or not yt) and yt_calls < YOUTUBE_QUOTA_CAP:
-            result = youtube_search(yt_key, a["name"])
-            yt_calls += 1
-            if result == "QUOTA_EXCEEDED":
-                yt_quota_dead = True
-            elif result:
-                yt = result
-
         cache[key] = {
             "name": a["name"],
             "spotifyTracks": tracks,
-            "youtube": yt,
             "cachedAt": today.isoformat(),
         }
 
         if i % 20 == 0:
-            print(f"  processed {i}/{len(ranked)} (yt calls: {yt_calls})", flush=True)
+            print(f"  processed {i}/{len(ranked)}", flush=True)
             save_json(CACHE_PATH, cache)
 
     save_json(CACHE_PATH, cache)
-    print(f"YouTube API calls this run: {yt_calls}", flush=True)
 
     # Build radio.json — only include artists with at least one playable item
     week_start = today.isoformat()
@@ -241,15 +191,13 @@ def main():
     for a in ranked:
         c = cache.get(band_key(a["name"]), {})
         tracks = c.get("spotifyTracks") or []
-        yt     = c.get("youtube")
-        if not tracks and not yt:
+        if not tracks:
             continue
         entries.append({
             "name": a["name"],
             "showCount": a["showCount"],
             "shows": a["shows"][:3],
             "spotifyTracks": tracks,
-            "youtube": yt,
         })
 
     radio = {
@@ -261,9 +209,7 @@ def main():
     save_json(RADIO_PATH, radio)
 
     total_tracks = sum(len(e["spotifyTracks"]) for e in entries)
-    total_videos = sum(1 for e in entries if e.get("youtube"))
-    print(f"Wrote {RADIO_PATH}: {len(entries)} artists, "
-          f"{total_tracks} Spotify tracks, {total_videos} YouTube videos", flush=True)
+    print(f"Wrote {RADIO_PATH}: {len(entries)} artists, {total_tracks} Spotify tracks", flush=True)
 
 
 if __name__ == "__main__":

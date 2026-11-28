@@ -134,11 +134,10 @@ async function describe(request, url) {
       const radio = await getJson(request, '/radio.json');
       const track = p.get('track');
       const artists = radio.artists || [];
-      const hit = track && artists.find(a =>
-        (a.spotifyTracks || []).some(t => t.id === track) || (a.youtube && a.youtube.id === track));
+      const hit = track && artists.find(a => (a.spotifyTracks || []).some(t => t.id === track));
       if (hit) {
-        const t = (hit.spotifyTracks || []).find(x => x.id === track);
-        const song = t ? t.name : hit.youtube && hit.youtube.title;
+        const t = hit.spotifyTracks.find(x => x.id === track);
+        const song = t && t.name;
         title = `${hit.name}${song ? ` – ${song}` : ''} on SF Music List Radio`;
         const s = (hit.shows || [])[0];
         description = s ? `${hit.name} plays ${s.venue} on ${shortDate(s.date)}. ${description}` : description;

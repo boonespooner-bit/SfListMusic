@@ -741,13 +741,12 @@ function searchShareInfo() {
 
 function radioShareInfo() {
   const cur = radioQueue[radioIndex];
-  const src = radioSource === 'youtube' ? '&source=youtube' : '';
   if (!cur) {
-    return { url: `${SITE_URL}/?view=radio${src}`, title: 'SF Music List Radio',
+    return { url: `${SITE_URL}/?view=radio`, title: 'SF Music List Radio',
       text: 'Listen to the bands playing the Bay Area this week' };
   }
   return {
-    url: `${SITE_URL}/?view=radio${src}&track=${encodeURIComponent(cur.id)}`,
+    url: `${SITE_URL}/?view=radio&track=${encodeURIComponent(cur.id)}`,
     title: `${cur.artist} on SF Music List Radio`,
     text: `Listening to ${cur.artist}${cur.title ? ` – ${cur.title}` : ''} on SF Music List Radio, ` +
       `the bands playing the Bay Area this week`,
@@ -912,7 +911,7 @@ document.getElementById('map-next-day').addEventListener('click', () => {
 // ── Shareable URLs ───────────────────────────────────────────────────────────
 // The address bar always mirrors what's on screen, e.g.
 //   ?view=all&date=2026-12-05     ?venue=the-fillmore     ?view=map&date=…
-//   ?artist=Olivia%20Dean         ?q=punk                 ?view=radio&source=youtube
+//   ?artist=Olivia%20Dean         ?q=punk                 ?view=radio&track=…
 
 let currentDate = null;   // date group scrolled to in week/all views
 let currentVenue = null;  // venue card scrolled to in venue view
@@ -927,7 +926,6 @@ function syncUrl() {
   }
   if ((currentView === 'week' || currentView === 'all') && currentDate) p.set('date', currentDate);
   if (currentView === 'map' && mapDate) p.set('date', mapDate);
-  if (currentView === 'radio' && radioSource !== 'spotify') p.set('source', radioSource);
   if (searchQuery) p.set('q', searchQuery);
   if (currentArtist) p.set('artist', currentArtist);
   document.getElementById('search-share').classList.toggle('visible', !!searchQuery);
@@ -997,7 +995,6 @@ function applyUrlState() {
     // A day with no shows opens the next day that has some
     mapDate = mapAvailableDates().find(d => d >= date) || null;
   }
-  if (view === 'radio' && p.get('source') === 'youtube') radioSource = 'youtube';
   if (view === 'radio') pendingRadioTrack = p.get('track');
 
   const show = p.get('show');
@@ -1234,29 +1231,21 @@ document.addEventListener('click', e => {
 // ── Radio (jukebox) ──────────────────────────────────────────────────────────
 
 let radioData = null;
-let radioSource = 'spotify';       // 'spotify' | 'youtube'
 let radioQueue = [];               // [{artist, shows, id, title}]
 let radioIndex = 0;
 let spotifyCtrl = null;
-let ytPlayer = null;
 let radioIsPlaying = false;
 let pendingRadioTrack = null;      // track id from a shared ?track= link
-// Resolve when each embed library has loaded, whichever happens first:
-// the library loading or the radio asking for it.
-let resolveSpotifyApi, resolveYtApi;
+// Resolves when the Spotify embed library has loaded, whichever happens
+// first: the library loading or the radio asking for it.
+let resolveSpotifyApi;
 const spotifyApiReady = new Promise(r => { resolveSpotifyApi = r; });
-const ytApiReady = new Promise(r => { resolveYtApi = r; });
 
 if (window.__spotifyIframeApi) resolveSpotifyApi(window.__spotifyIframeApi);
 window.onSpotifyIframeApiReady = api => resolveSpotifyApi(api);
-window.onYouTubeIframeAPIReady = () => resolveYtApi();
 
 function waitForSpotifyApi() {
   return spotifyApiReady;
-}
-function waitForYtApi() {
-  if (window.YT && window.YT.Player) return Promise.resolve();
-  return ytApiReady;
 }
 
 async function loadRadioData() {
@@ -1272,17 +1261,11 @@ async function loadRadioData() {
   }
 }
 
-function buildRadioQueue(source, data) {
+function buildRadioQueue(data) {
   const q = [];
   for (const a of (data.artists || [])) {
-    if (source === 'spotify') {
-      for (const t of (a.spotifyTracks || [])) {
-        if (t.id) q.push({ artist: a.name, shows: a.shows || [], id: t.id, title: t.name });
-      }
-    } else if (source === 'youtube') {
-      if (a.youtube && a.youtube.id) {
-        q.push({ artist: a.name, shows: a.shows || [], id: a.youtube.id, title: a.youtube.title });
-      }
+    for (const t of (a.spotifyTracks || [])) {
+      if (t.id) q.push({ artist: a.name, shows: a.shows || [], id: t.id, title: t.name });
     }
   }
   return q;
@@ -1360,28 +1343,7 @@ async function mountSpotifyPlayer() {
   });
 }
 
-async function mountYouTubePlayer() {
-  const wrap = document.getElementById('radio-player-wrap');
-  wrap.innerHTML = '<div id="yt-embed"></div>';
-  await waitForYtApi();
-  const cur = radioQueue[radioIndex];
-  if (!cur) return;
-  ytPlayer = new YT.Player('yt-embed', {
-    height: '360',
-    width: '100%',
-    videoId: cur.id,
-    playerVars: { autoplay: 1, playsinline: 1 },
-    events: {
-      onStateChange: e => {
-        radioIsPlaying = e.data === YT.PlayerState.PLAYING || e.data === YT.PlayerState.BUFFERING;
-        if (e.data === YT.PlayerState.ENDED) advanceRadio();
-      },
-    },
-  });
-}
-
 function tearDownPlayers() {
-  if (ytPlayer && ytPlayer.destroy) { try { ytPlayer.destroy(); } catch {} ytPlayer = null; }
   if (spotifyCtrl && spotifyCtrl.destroy) { try { spotifyCtrl.destroy(); } catch {} }
   spotifyCtrl = null;
   radioIsPlaying = false;
@@ -1393,11 +1355,9 @@ function tearDownPlayers() {
 function loadCurrentRadio(userInitiated = false) {
   const cur = radioQueue[radioIndex];
   if (!cur) return;
-  if (radioSource === 'spotify' && spotifyCtrl) {
+  if (spotifyCtrl) {
     spotifyCtrl.loadUri(`spotify:track:${cur.id}`);
     if (userInitiated) spotifyCtrl.play();
-  } else if (radioSource === 'youtube' && ytPlayer && ytPlayer.loadVideoById) {
-    ytPlayer.loadVideoById(cur.id);
   }
   renderNowPlaying();
   renderRadioQueue();
@@ -1413,12 +1373,8 @@ function prevRadio() {
   loadCurrentRadio(true);
 }
 
-async function switchRadioSource(source) {
-  radioSource = source;
-  syncUrl();
-  document.querySelectorAll('.radio-tab').forEach(t =>
-    t.classList.toggle('active', t.dataset.src === source));
-  radioQueue = buildRadioQueue(source, radioData);
+async function startRadio() {
+  radioQueue = buildRadioQueue(radioData);
   radioIndex = 0;
   if (pendingRadioTrack) {
     radioIndex = Math.max(0, radioQueue.findIndex(t => t.id === pendingRadioTrack));
@@ -1427,15 +1383,14 @@ async function switchRadioSource(source) {
   tearDownPlayers();
   if (!radioQueue.length) {
     document.getElementById('radio-player-wrap').innerHTML =
-      `<p class="radio-empty">No ${source} tracks available yet — check back after the next daily sync.</p>`;
+      `<p class="radio-empty">No tracks available yet — check back after the next daily sync.</p>`;
     document.getElementById('radio-queue').innerHTML = '';
     document.getElementById('radio-now').innerHTML = '';
     return;
   }
   renderNowPlaying();
   renderRadioQueue();
-  if (source === 'spotify') await mountSpotifyPlayer();
-  else await mountYouTubePlayer();
+  await mountSpotifyPlayer();
 }
 
 async function renderRadio() {
@@ -1462,7 +1417,7 @@ async function renderRadio() {
     { month: 'short', day: 'numeric' });
   document.getElementById('radio-sub').innerHTML =
     `Top <strong>${data.artists.length}</strong> artists playing this week · updated ${genDate}`;
-  await switchRadioSource(radioSource);
+  await startRadio();
 }
 
 // Leaving the radio while music plays shrinks it into a bar at the bottom of
@@ -1470,7 +1425,7 @@ async function renderRadio() {
 function hideRadio() {
   document.getElementById('main').hidden = false;
   document.body.classList.remove('radio-view-active');
-  if (radioIsPlaying && (spotifyCtrl || ytPlayer)) {
+  if (radioIsPlaying && spotifyCtrl) {
     document.body.classList.add('radio-mini');
     return;
   }
@@ -1484,9 +1439,6 @@ function stopRadio() {
 }
 
 // Radio event wiring
-document.querySelectorAll('.radio-tab').forEach(tab => {
-  tab.addEventListener('click', () => switchRadioSource(tab.dataset.src));
-});
 document.getElementById('radio-prev').addEventListener('click', prevRadio);
 document.getElementById('radio-next').addEventListener('click', advanceRadio);
 document.getElementById('radio-open').addEventListener('click', () => {
