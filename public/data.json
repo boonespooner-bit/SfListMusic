@@ -1,101 +1,9 @@
 {
-  "updated": "2026-11-30T17:32:09.206981+00:00",
+  "updated": "2026-12-02T00:32:14.096947+00:00",
   "source": "https://jon.luini.com/thelist/date.html",
   "shows": [
     {
-      "date": "2026-11-30",
-      "dayName": "mon",
-      "bands": [
-        {
-          "name": "Julio Torres",
-          "spotifyUrl": "https://open.spotify.com/artist/44P8fYRg0UVUGcPOuQHEqN",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Julio+Torres"
-        }
-      ],
-      "venue": {
-        "name": "Castro",
-        "url": "club.html#castro"
-      },
-      "price": "$49",
-      "doors": "8pm",
-      "show": null,
-      "symbols": [
-        "#"
-      ],
-      "notes": "18+ (sold out - seated)"
-    },
-    {
-      "date": "2026-11-30",
-      "dayName": "mon",
-      "bands": [
-        {
-          "name": "A John Waters Christmas",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=A+John+Waters+Christmas"
-        }
-      ],
-      "venue": {
-        "name": "Great American Music Hall",
-        "url": "club.html#great_american_music_hall"
-      },
-      "price": "$78",
-      "doors": "7pm",
-      "show": "8pm",
-      "symbols": [],
-      "notes": "21+ / (sold out - seated)"
-    },
-    {
-      "date": "2026-11-30",
-      "dayName": "mon",
-      "bands": [
-        {
-          "name": "Unkle",
-          "spotifyUrl": "https://open.spotify.com/artist/2nszamLjZFgu3Yx77mKxuC",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Unkle"
-        }
-      ],
-      "venue": {
-        "name": "Independent",
-        "url": "club.html#independent"
-      },
-      "price": "$55.64",
-      "doors": "7:30pm",
-      "show": "8pm",
-      "symbols": [],
-      "notes": "21+ /"
-    },
-    {
-      "date": "2026-11-30",
-      "dayName": "mon",
-      "bands": [
-        {
-          "name": "Time Spent /Driving",
-          "spotifyUrl": "https://open.spotify.com/artist/3FRK7L4QCaaSAY8bPD6EUA",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Time+Spent+/Driving"
-        },
-        {
-          "name": "The New Trust",
-          "spotifyUrl": "https://open.spotify.com/artist/7zzIgwD6JpwfjpQTQ9MJA8",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=The+New+Trust"
-        },
-        {
-          "name": "Midcourse Correction",
-          "spotifyUrl": "https://open.spotify.com/artist/6jPrxAVZKSarNJy7eQinpO",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Midcourse+Correction"
-        }
-      ],
-      "venue": {
-        "name": "Kilowatt",
-        "url": "club.html#kilowatt"
-      },
-      "price": "$10",
-      "doors": "7pm",
-      "show": null,
-      "symbols": [],
-      "notes": "21+"
-    },
-    {
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "dayName": "tue",
       "bands": [
         {
@@ -120,7 +28,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "dayName": "tue",
       "bands": [
         {
@@ -144,7 +52,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "dayName": "tue",
       "bands": [
         {
@@ -165,7 +73,7 @@
       "notes": "/ (seated)"
     },
     {
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "dayName": "tue",
       "bands": [
         {
@@ -196,7 +104,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "dayName": "tue",
       "bands": [
         {
@@ -224,7 +132,42 @@
       "notes": "(uner 21 plus ) /"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
+      "dayName": "wed",
+      "bands": [
+        {
+          "name": "Local Behavior",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Local+Behavior"
+        },
+        {
+          "name": "The Containers",
+          "spotifyUrl": "https://open.spotify.com/artist/0blJNTaMmDyH529V2Qqf5l",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Containers"
+        },
+        {
+          "name": "Toy",
+          "spotifyUrl": "https://open.spotify.com/artist/4AGwPDdh1y8hochNzHy5HC",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Toy"
+        },
+        {
+          "name": "Gore Films",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Gore+Films"
+        }
+      ],
+      "venue": {
+        "name": "Bric-A-Brac",
+        "url": "club.html#bric-a-brac"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "7pm",
+      "show": null,
+      "symbols": []
+    },
+    {
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -233,14 +176,19 @@
           "youtubeUrl": "https://www.youtube.com/results?search_query=L'Rain"
         },
         {
+          "name": "Zayallcaps",
+          "spotifyUrl": "https://open.spotify.com/artist/2i0QIuHqoui64KdE9xxAbL",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Zayallcaps"
+        },
+        {
           "name": "Cole Pulice",
           "spotifyUrl": "https://open.spotify.com/artist/7JUWlvLs6PzPMLryj6sdCh",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Cole+Pulice"
         },
         {
-          "name": "Zayallcaps",
-          "spotifyUrl": "https://open.spotify.com/artist/2i0QIuHqoui64KdE9xxAbL",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Zayallcaps"
+          "name": "Support TBA",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Support+TBA"
         }
       ],
       "venue": {
@@ -255,7 +203,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -283,7 +231,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -314,7 +262,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -334,7 +282,7 @@
       "notes": "/ (sold out)"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -364,7 +312,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -392,7 +340,7 @@
       "notes": "(under 21 plus ) /"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -409,6 +357,11 @@
           "name": "Noise Dept",
           "spotifyUrl": "https://open.spotify.com/artist/5fqU7hizLIOQ6FxU9BrlwH",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Noise+Dept"
+        },
+        {
+          "name": "Noise Dept.",
+          "spotifyUrl": "https://open.spotify.com/artist/5fqU7hizLIOQ6FxU9BrlwH",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Noise+Dept."
         }
       ],
       "venue": {
@@ -424,7 +377,7 @@
       ]
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -461,7 +414,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -491,7 +444,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -516,7 +469,7 @@
       "notes": "18+ /"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
@@ -541,13 +494,33 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-02",
       "dayName": "wed",
       "bands": [
         {
           "name": "INCORRECT LISTING: Deap Valley",
           "spotifyUrl": null,
           "youtubeUrl": "https://www.youtube.com/results?search_query=INCORRECT+LISTING:+Deap+Valley"
+        },
+        {
+          "name": "Pink Martini",
+          "spotifyUrl": "https://open.spotify.com/artist/6KyUat70qaniuiZq63HzFZ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Pink+Martini"
+        },
+        {
+          "name": "Cameron Winter",
+          "spotifyUrl": "https://open.spotify.com/artist/0kGweFvHWUfh6oLnookVeO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cameron+Winter"
+        },
+        {
+          "name": "The Bad Plus",
+          "spotifyUrl": "https://open.spotify.com/artist/5qOfTfMzTj2dvvpWKzIFk6",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Bad+Plus"
+        },
+        {
+          "name": "Isaiah Sharkey",
+          "spotifyUrl": "https://open.spotify.com/artist/0kp0swievR0bFFY3zRoETY",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Isaiah+Sharkey"
         }
       ],
       "venue": {
@@ -558,7 +531,7 @@
       "notes": "the Cornerstone, Berkeley"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -599,7 +572,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -622,7 +595,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -652,7 +625,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -712,7 +685,48 @@
       "notes": "21+ / (Toys for Tots Toy Drive - bring a new unwrapped toy)"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "2th",
+          "spotifyUrl": "https://open.spotify.com/artist/62Fr7aEKNCJ1gg7cdUrqUh",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=2th"
+        },
+        {
+          "name": "Softsnag",
+          "spotifyUrl": "https://open.spotify.com/artist/5DLXdZyhx7jplhIOzcxL62",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=SoftSnag"
+        },
+        {
+          "name": "Everything Falls Into Place",
+          "spotifyUrl": "https://open.spotify.com/artist/2mmpEzopfF4E2YIEnuxLh4",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Everything+Falls+Into+Place"
+        },
+        {
+          "name": "Playground",
+          "spotifyUrl": "https://open.spotify.com/artist/7AQzXO3NPNQsI7oNu5rC3r",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Playground"
+        },
+        {
+          "name": "County Fair",
+          "spotifyUrl": "https://open.spotify.com/artist/7JRfo5LndFUxvOZzE41JIL",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=County+Fair"
+        }
+      ],
+      "venue": {
+        "name": "Bric-A-Brac",
+        "url": "club.html#bric-a-brac"
+      },
+      "age": "all ages",
+      "price": "$15",
+      "doors": "6pm",
+      "show": "7pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -735,7 +749,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -758,13 +772,18 @@
       "notes": "+ /"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
           "name": "Petty Wap",
           "spotifyUrl": "https://open.spotify.com/artist/4nqUfGxmTZg0FKK9yfhgho",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Petty+Wap"
+        },
+        {
+          "name": "Fetty Wap",
+          "spotifyUrl": "https://open.spotify.com/artist/6PXS4YHDkKvl1wkIl4V8DL",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Fetty+Wap"
         }
       ],
       "venue": {
@@ -779,7 +798,7 @@
       ]
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -805,37 +824,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-03",
-      "dayName": "thu",
-      "bands": [
-        {
-          "name": "Emancipator",
-          "spotifyUrl": "https://open.spotify.com/artist/6HCnsY0Rxi3cg53xreoAIm",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Emancipator"
-        },
-        {
-          "name": "Shrimpnose",
-          "spotifyUrl": "https://open.spotify.com/artist/6My0aHQrZyz0vqqcf06s1D",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Shrimpnose"
-        },
-        {
-          "name": "Lapa",
-          "spotifyUrl": "https://open.spotify.com/artist/46Ce0QmI1mE2bl5VQ4P9N8",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Lapa"
-        }
-      ],
-      "venue": {
-        "name": "Rickshaw Stop",
-        "url": "club.html#rickshaw_stop"
-      },
-      "age": "all ages",
-      "price": "$30/",
-      "doors": "8pm",
-      "show": null,
-      "symbols": []
-    },
-    {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -855,7 +844,7 @@
       "notes": "/ (sold out)"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -896,7 +885,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -918,7 +907,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -939,7 +928,43 @@
       ]
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Emancipator",
+          "spotifyUrl": "https://open.spotify.com/artist/6HCnsY0Rxi3cg53xreoAIm",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Emancipator"
+        },
+        {
+          "name": "Shrimpnose",
+          "spotifyUrl": "https://open.spotify.com/artist/6My0aHQrZyz0vqqcf06s1D",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Shrimpnose"
+        },
+        {
+          "name": "Lapa",
+          "spotifyUrl": "https://open.spotify.com/artist/46Ce0QmI1mE2bl5VQ4P9N8",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Lapa"
+        },
+        {
+          "name": "Support TBA",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Support+TBA"
+        }
+      ],
+      "venue": {
+        "name": "Rickshaw Stop",
+        "url": "club.html#rickshaw_stop"
+      },
+      "age": "all ages",
+      "price": "$30/",
+      "doors": "8pm",
+      "show": null,
+      "symbols": [],
+      "notes": "(sold out)"
+    },
+    {
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -971,7 +996,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-03",
+      "date": "2026-12-03",
       "dayName": "thu",
       "bands": [
         {
@@ -1006,7 +1031,42 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-03",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Maya Songbird",
+          "spotifyUrl": "https://open.spotify.com/artist/6ZXWgQhjK9M1GpjukopmX3",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Maya+Songbird"
+        },
+        {
+          "name": "Smiling Beth",
+          "spotifyUrl": "https://open.spotify.com/artist/09LanZE5cx9uld8afb8dFR",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Smiling+Beth"
+        },
+        {
+          "name": "Quail X-ing",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Quail+X-ing"
+        },
+        {
+          "name": "Poppyfield",
+          "spotifyUrl": "https://open.spotify.com/artist/0k9J30JdoZZHLEmaNCIolG",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Poppyfield"
+        }
+      ],
+      "venue": {
+        "name": "Subrosa",
+        "url": "club.html#subrosa"
+      },
+      "age": "all ages",
+      "price": "$12",
+      "doors": "7pm",
+      "show": null,
+      "symbols": []
+    },
+    {
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1027,7 +1087,7 @@
       "notes": "/ (sold out)"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1057,7 +1117,129 @@
       "symbols": []
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Bombshell",
+          "spotifyUrl": "https://open.spotify.com/artist/0j3MJDDg7wHffSK85MAvxz",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bombshell"
+        },
+        {
+          "name": "The Creepy Crawlies",
+          "spotifyUrl": "https://open.spotify.com/artist/5Ii7T4PGFKrQRXMda0Abgw",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Creepy+Crawlies"
+        },
+        {
+          "name": "Mugslug",
+          "spotifyUrl": "https://open.spotify.com/artist/57SUgbNdJnzId6zIIBNOgO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mugslug"
+        },
+        {
+          "name": "Punked Out Pretty",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Punked+Out+Pretty"
+        },
+        {
+          "name": "Pinoles",
+          "spotifyUrl": "https://open.spotify.com/artist/3qY6dcQWeeN33POFb7P503",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Pinoles"
+        },
+        {
+          "name": "Bliss",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bliss"
+        }
+      ],
+      "venue": {
+        "name": "Stay Gold Deli",
+        "url": "club.html#stay_gold_deli"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "6pm",
+      "show": null,
+      "symbols": []
+    },
+    {
+      "date": "2026-12-04",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Cutting The Elephant",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cutting+The+Elephant"
+        },
+        {
+          "name": "Parting Gift",
+          "spotifyUrl": "https://open.spotify.com/artist/0hlAbx87ceutBKLsIQbHdk",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Parting+Gift"
+        },
+        {
+          "name": "Mox",
+          "spotifyUrl": "https://open.spotify.com/artist/4AGwPDdh1y8hochNzHy5HC",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mox"
+        },
+        {
+          "name": "Christina's Trip",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Christina's+Trip"
+        },
+        {
+          "name": "Heavy Lifter",
+          "spotifyUrl": "https://open.spotify.com/artist/2LbknlB32L7SSCJ0qo1O3Y",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Heavy+Lifter"
+        }
+      ],
+      "venue": {
+        "name": "Sakura",
+        "url": "club.html#sakura"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "5:30pm",
+      "show": "6pm",
+      "symbols": [],
+      "notes": "/ (acoustic sets)"
+    },
+    {
+      "date": "2026-12-04",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Kill The Wolf",
+          "spotifyUrl": "https://open.spotify.com/artist/4Eb2OMAeereCxsfJKHd26i",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Kill+The+Wolf"
+        },
+        {
+          "name": "Rapture Girls",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Rapture+Girls"
+        },
+        {
+          "name": "Girlchow",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Girlchow"
+        },
+        {
+          "name": "Perellmother",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Perellmother"
+        }
+      ],
+      "venue": {
+        "name": "a House",
+        "url": "club.html#a_house"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [],
+      "notes": "/ (message bands for location)"
+    },
+    {
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1080,7 +1262,7 @@
       "notes": "( 2 day ticket)"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1108,7 +1290,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1134,7 +1316,7 @@
       "notes": "til"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1167,7 +1349,7 @@
       "notes": "(18+ recommended) +"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1202,7 +1384,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1227,7 +1409,7 @@
       "notes": "21+ til"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1239,6 +1421,11 @@
           "name": "Cross Stitch",
           "spotifyUrl": "https://open.spotify.com/artist/6fhf8oo1x30tWAA84XTkxN",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Cross+Stitch"
+        },
+        {
+          "name": "ultra Q",
+          "spotifyUrl": "https://open.spotify.com/artist/3tZdknQnzsVIIdaGCTj4RX",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=ultra+Q"
         }
       ],
       "venue": {
@@ -1255,13 +1442,18 @@
       "notes": "/ (sold out)"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
           "name": "Niko Rubio",
           "spotifyUrl": "https://open.spotify.com/artist/6XdCL1kwMFNqPim2JwXjKa",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Niko+Rubio"
+        },
+        {
+          "name": "Olivia C Dacal",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Olivia+C+Dacal"
         }
       ],
       "venue": {
@@ -1276,7 +1468,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1311,7 +1503,7 @@
       "notes": "/ til (Danny Shipmans Birthday"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1341,7 +1533,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1377,7 +1569,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1412,7 +1604,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1437,7 +1629,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
@@ -1462,13 +1654,18 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "dayName": "fri",
       "bands": [
         {
           "name": "Mannheim Steamroller",
           "spotifyUrl": "https://open.spotify.com/artist/0EeHVtSdrYibpGDVHjWEpe",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Mannheim+Steamroller"
+        },
+        {
+          "name": "Chip Davis",
+          "spotifyUrl": "https://open.spotify.com/artist/4pHgIlrf5FYB0CPPfMDwTE",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Chip+Davis"
         }
       ],
       "venue": {
@@ -1482,7 +1679,37 @@
       ]
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-04",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Sweet Dendro",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sweet+Dendro"
+        },
+        {
+          "name": "Clitflicker",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Clitflicker"
+        },
+        {
+          "name": "Beast",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Beast"
+        }
+      ],
+      "venue": {
+        "name": "Jury Room",
+        "url": "club.html#jury_room"
+      },
+      "price": "$10",
+      "doors": "9pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1501,7 +1728,7 @@
       "notes": "noon"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1520,7 +1747,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1541,7 +1768,7 @@
       "notes": "/ (sold out)"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1587,7 +1814,7 @@
       "notes": "til (Rock n Roll Flea Market)"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1635,7 +1862,43 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Amanita Supernova",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Amanita+Supernova"
+        },
+        {
+          "name": "Dusty Slims",
+          "spotifyUrl": "https://open.spotify.com/artist/1ekXcCgMMe6vsOnTi8DyHS",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dusty+Slims"
+        },
+        {
+          "name": "Strawberry Panic",
+          "spotifyUrl": "https://open.spotify.com/artist/2kuEczkhP1yukZsjJdYOHO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Strawberry+Panic"
+        },
+        {
+          "name": "Mox",
+          "spotifyUrl": "https://open.spotify.com/artist/4AGwPDdh1y8hochNzHy5HC",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mox"
+        }
+      ],
+      "venue": {
+        "name": "FML Studios",
+        "url": "club.html#fml_studios"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "6:30pm",
+      "show": "7pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1658,7 +1921,7 @@
       "notes": "( 2 day ticket)"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1691,7 +1954,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1724,7 +1987,7 @@
       "notes": "(18+ recommended) +"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1755,7 +2018,7 @@
       "notes": "til"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1784,7 +2047,7 @@
       "notes": "21+ / (Flamin' Groovies cancelled)"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1814,7 +2077,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1858,7 +2121,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1878,7 +2141,7 @@
       "notes": "21+ til"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1920,7 +2183,80 @@
       "notes": "free"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "False Flag",
+          "spotifyUrl": "https://open.spotify.com/artist/2x5NZVkcjcvw7cTQfCuxsi",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=False+Flag"
+        },
+        {
+          "name": "Special Forces 805",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Special+Forces+805"
+        },
+        {
+          "name": "Drugs",
+          "spotifyUrl": "https://open.spotify.com/artist/6g0mn3tzAds6aVeUYRsryU",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Drugs"
+        },
+        {
+          "name": "Fatale",
+          "spotifyUrl": "https://open.spotify.com/artist/1Xx67XOeAxqfb5CUbaugg5",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Fatale"
+        }
+      ],
+      "venue": {
+        "name": "I Hate Records",
+        "url": "club.html#i_hate_records"
+      },
+      "age": "all ages",
+      "price": "$5",
+      "doors": "7pm",
+      "show": "10pm",
+      "symbols": [
+        "@"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Altar",
+          "spotifyUrl": "https://open.spotify.com/artist/3W3dTmUEXbo2D9CQzNTSaI",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Altar"
+        },
+        {
+          "name": "Reward",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Reward"
+        },
+        {
+          "name": "Learus",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Learus"
+        },
+        {
+          "name": "Cork Tree",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cork+Tree"
+        }
+      ],
+      "venue": {
+        "name": "Taraval Castle",
+        "url": "club.html#taraval_castle"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "6pm",
+      "show": null,
+      "symbols": [],
+      "notes": "(message bands for location)"
+    },
+    {
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1959,7 +2295,7 @@
       "notes": "( seated) /"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -1979,7 +2315,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2005,7 +2341,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2027,7 +2363,7 @@
       "notes": "/ and / shows (sold out)"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2065,7 +2401,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2096,7 +2432,7 @@
       "notes": "6+ /"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2131,7 +2467,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2143,6 +2479,11 @@
           "name": "Tobiahs",
           "spotifyUrl": "https://open.spotify.com/artist/4eHzBO6qaL2wt35kENSbTs",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Tobiahs"
+        },
+        {
+          "name": "Close Friends Only",
+          "spotifyUrl": "https://open.spotify.com/artist/12TskTYVyjY7GU8v6niFoz",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Close+Friends+Only"
         }
       ],
       "venue": {
@@ -2158,7 +2499,7 @@
       "notes": "18+"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2188,7 +2529,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2205,6 +2546,16 @@
           "name": "Noelle & The Deserters",
           "spotifyUrl": "https://open.spotify.com/artist/2seQo7hfPQHxsowg6FKrvp",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Noelle+&+The+Deserters"
+        },
+        {
+          "name": "Sonny & The Sunsets",
+          "spotifyUrl": "https://open.spotify.com/artist/67zR9a98QqWJwpO7wBrGog",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sonny+&+The+Sunsets"
+        },
+        {
+          "name": "Noelle and the Deserters",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Noelle+And+The+Deserters"
         }
       ],
       "venue": {
@@ -2218,7 +2569,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2248,7 +2599,7 @@
       "notes": "21+ (Dan Rancid's Birthday Party)"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2283,7 +2634,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2300,6 +2651,11 @@
           "name": "Watching Us",
           "spotifyUrl": "https://open.spotify.com/artist/2HAt1HtYs8eXVQ0DA3NaU3",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Watching+Us"
+        },
+        {
+          "name": "Rolling Blackouts Coastal Fever",
+          "spotifyUrl": "https://open.spotify.com/artist/65mMkD9WW39U9Yadv0dWUF",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Rolling+Blackouts+Coastal+Fever"
         }
       ],
       "venue": {
@@ -2313,7 +2669,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2334,7 +2690,7 @@
       "notes": "/ (122nd Birthday)"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2353,7 +2709,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2372,7 +2728,7 @@
       "notes": "16 with adult) /"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
@@ -2389,6 +2745,11 @@
           "name": "Memo And The Notebooks",
           "spotifyUrl": "https://open.spotify.com/artist/65sTPZQAUCkKbLUJ2cywxy",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Memo+And+The+Notebooks"
+        },
+        {
+          "name": "Celedon",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Celedon"
         }
       ],
       "venue": {
@@ -2405,13 +2766,23 @@
       "notes": "sliding"
     },
     {
-      "date": "2026-11-05",
+      "date": "2026-12-05",
       "dayName": "sat",
       "bands": [
         {
           "name": "The Expendables",
           "spotifyUrl": "https://open.spotify.com/artist/2OpHxx1SArSMlBrIMM0aV9",
           "youtubeUrl": "https://www.youtube.com/results?search_query=The+Expendables"
+        },
+        {
+          "name": "chad tepper",
+          "spotifyUrl": "https://open.spotify.com/artist/0Tcr6t5uyvDgOuNPCD36A3",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=chad+tepper"
+        },
+        {
+          "name": "Amp Melo",
+          "spotifyUrl": "https://open.spotify.com/artist/5uTuApbs2wjqLr3ytaNhw9",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Amp+Melo"
         }
       ],
       "venue": {
@@ -2427,7 +2798,37 @@
       "notes": "16+ /"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-05",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Dead Kampers",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dead+Kampers"
+        },
+        {
+          "name": "Surf Creeps",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Surf+Creeps"
+        },
+        {
+          "name": "Kevin Moan",
+          "spotifyUrl": "https://open.spotify.com/artist/4F7fkXnkgcJCwNivJpElRv",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Kevin+Moan"
+        }
+      ],
+      "venue": {
+        "name": "Jury Room",
+        "url": "club.html#jury_room"
+      },
+      "price": "$10",
+      "doors": "9pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2458,7 +2859,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2493,7 +2894,89 @@
       "symbols": []
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Nostalgia",
+          "spotifyUrl": "https://open.spotify.com/artist/3KNsclsNEg04uDtTbfcBDN",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Nostalgia"
+        },
+        {
+          "name": "Secret Society",
+          "spotifyUrl": "https://open.spotify.com/artist/2TruAj0dhlAVjzLZMFD6My",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Secret+Society"
+        },
+        {
+          "name": "Until All Vanished",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Until+All+Vanished"
+        },
+        {
+          "name": "Here Angels Fear To Tread",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Here+Angels+Fear+To+Tread"
+        },
+        {
+          "name": "Tuckers Telephone",
+          "spotifyUrl": "https://open.spotify.com/artist/0GZru8lPLXbV2J7EvGjl1C",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tuckers+Telephone"
+        }
+      ],
+      "venue": {
+        "name": "5861 San Pablo Ave",
+        "url": "club.html#5861_san_pablo_ave"
+      },
+      "age": "all ages",
+      "price": "$15",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-06",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Dog House",
+          "spotifyUrl": "https://open.spotify.com/artist/2fCngG5s7JnyKkIVgkFEPf",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dog+House"
+        },
+        {
+          "name": "Nothing Special",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Nothing+Special"
+        },
+        {
+          "name": "Driver Coaster",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Driver+Coaster"
+        },
+        {
+          "name": "Try Harder",
+          "spotifyUrl": "https://open.spotify.com/artist/672p2n6rvw6zWM7GVgvCAm",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Try+Harder"
+        },
+        {
+          "name": "Dowse",
+          "spotifyUrl": "https://open.spotify.com/artist/451jzR99dEfzTv6tQ4FTQ4",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dowse"
+        }
+      ],
+      "venue": {
+        "name": "Stay Gold Deli",
+        "url": "club.html#stay_gold_deli"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "6pm",
+      "show": "7pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2513,7 +2996,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2539,7 +3022,7 @@
       ]
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2574,7 +3057,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2591,6 +3074,11 @@
           "name": "Lombardo",
           "spotifyUrl": "https://open.spotify.com/artist/5u5O35ppRJaOpOrU1CeKEW",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Lombardo"
+        },
+        {
+          "name": "John Zorn",
+          "spotifyUrl": "https://open.spotify.com/artist/3gkJ7lXtLpE4KauFHpk2vK",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=John+Zorn"
         }
       ],
       "venue": {
@@ -2605,7 +3093,7 @@
       "notes": "( students - balcony) /"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2638,7 +3126,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2660,7 +3148,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2697,7 +3185,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2733,7 +3221,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2754,7 +3242,7 @@
       ]
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2777,7 +3265,7 @@
       "notes": "(under 21 plus ) /"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2797,7 +3285,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2837,7 +3325,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2866,7 +3354,7 @@
       "notes": "21+ free"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2891,7 +3379,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2911,7 +3399,7 @@
       ]
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-12-06",
       "dayName": "sun",
       "bands": [
         {
@@ -2941,7 +3429,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-07",
+      "date": "2026-12-07",
       "dayName": "mon",
       "bands": [
         {
@@ -2962,7 +3450,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-07",
+      "date": "2026-12-07",
       "dayName": "mon",
       "bands": [
         {
@@ -2988,7 +3476,7 @@
       ]
     },
     {
-      "date": "2026-11-07",
+      "date": "2026-12-07",
       "dayName": "mon",
       "bands": [
         {
@@ -3014,7 +3502,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-07",
+      "date": "2026-12-07",
       "dayName": "mon",
       "bands": [
         {
@@ -3041,7 +3529,7 @@
       "notes": "/ (sold out)"
     },
     {
-      "date": "2026-11-07",
+      "date": "2026-12-07",
       "dayName": "mon",
       "bands": [
         {
@@ -3058,7 +3546,7 @@
       "notes": "the Independent"
     },
     {
-      "date": "2026-11-08",
+      "date": "2026-12-08",
       "dayName": "tue",
       "bands": [
         {
@@ -3085,7 +3573,7 @@
       "notes": "/ (sold out)"
     },
     {
-      "date": "2026-11-08",
+      "date": "2026-12-08",
       "dayName": "tue",
       "bands": [
         {
@@ -3112,7 +3600,7 @@
       "notes": "/ (sold out)"
     },
     {
-      "date": "2026-11-08",
+      "date": "2026-12-08",
       "dayName": "tue",
       "bands": [
         {
@@ -3138,7 +3626,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-08",
+      "date": "2026-12-08",
       "dayName": "tue",
       "bands": [
         {
@@ -3164,7 +3652,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-08",
+      "date": "2026-12-08",
       "dayName": "tue",
       "bands": [
         {
@@ -3185,7 +3673,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-08",
+      "date": "2026-12-08",
       "dayName": "tue",
       "bands": [
         {
@@ -3210,7 +3698,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-08",
+      "date": "2026-12-08",
       "dayName": "tue",
       "bands": [
         {
@@ -3235,7 +3723,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3255,7 +3743,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3274,7 +3762,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3304,7 +3792,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3323,7 +3811,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3351,7 +3839,7 @@
       "notes": "+ /"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3377,7 +3865,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3403,7 +3891,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3429,7 +3917,7 @@
       "notes": "( vip) /"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3452,7 +3940,7 @@
       "notes": "+ /"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3478,7 +3966,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3498,7 +3986,7 @@
       "notes": "16 with adult) + /"
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3518,7 +4006,7 @@
       ]
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-09",
       "dayName": "wed",
       "bands": [
         {
@@ -3555,7 +4043,7 @@
       ]
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3598,7 +4086,7 @@
       "notes": "(sold out)"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3621,7 +4109,7 @@
       "notes": "+ /"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3651,7 +4139,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3686,7 +4174,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3713,7 +4201,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3739,7 +4227,7 @@
       "notes": "/ (sold out)"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3765,7 +4253,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3791,7 +4279,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3826,7 +4314,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3861,7 +4349,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3891,7 +4379,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3911,7 +4399,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-12-10",
       "dayName": "thu",
       "bands": [
         {
@@ -3941,7 +4429,37 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-10",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Cold Water Law Firm",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cold+Water+Law+Firm"
+        },
+        {
+          "name": "Creighton Pierson",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Creighton+Pierson"
+        },
+        {
+          "name": "Furs",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Furs"
+        }
+      ],
+      "venue": {
+        "name": "Blue Lagoon",
+        "url": "club.html#blue_lagoon"
+      },
+      "price": "$10",
+      "doors": "9pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -3967,7 +4485,7 @@
       ]
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -3997,7 +4515,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4030,7 +4548,7 @@
       "notes": "21+ ( off with a new toy)"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4056,7 +4574,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4077,7 +4595,7 @@
       ]
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4113,7 +4631,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4136,7 +4654,7 @@
       "notes": "+ (seated)"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4177,7 +4695,7 @@
       "notes": "/ (upstairs)"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4208,7 +4726,7 @@
       "notes": "/ (downstairs)"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4230,7 +4748,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4252,7 +4770,7 @@
       ]
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4282,7 +4800,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4302,7 +4820,7 @@
       "notes": "21+ / (sold out)"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4322,7 +4840,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4352,7 +4870,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4372,7 +4890,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4406,7 +4924,7 @@
       "notes": "21+ free"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4436,7 +4954,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4459,7 +4977,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4481,7 +4999,7 @@
       "notes": "16+ /"
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-12-11",
       "dayName": "fri",
       "bands": [
         {
@@ -4511,7 +5029,42 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-11",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Riff Raff",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Riff+Raff"
+        },
+        {
+          "name": "Stench",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Stench"
+        },
+        {
+          "name": "Crap",
+          "spotifyUrl": "https://open.spotify.com/artist/7fqEwqQqwXioKpaBa0lBPQ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Crap"
+        },
+        {
+          "name": "Clitflicker",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Clitflicker"
+        }
+      ],
+      "venue": {
+        "name": "Jury Room",
+        "url": "club.html#jury_room"
+      },
+      "price": "$10",
+      "doors": "8pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4532,7 +5085,7 @@
       "notes": "til (figure drawing)"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4578,7 +5131,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4609,7 +5162,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4645,7 +5198,7 @@
       "notes": "(message bands)"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4679,7 +5232,7 @@
       "notes": "+ /"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4699,7 +5252,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4725,7 +5278,7 @@
       ]
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4756,7 +5309,7 @@
       "notes": "til"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4780,7 +5333,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4808,7 +5361,7 @@
       "notes": "+ /"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4830,7 +5383,7 @@
       ]
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4861,7 +5414,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4886,7 +5439,37 @@
       "notes": "free"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Eee Vee Eee",
+          "spotifyUrl": "https://open.spotify.com/artist/4j2bfR3GSZHTJNS9zUsAzK",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Eee+Vee+Eee"
+        },
+        {
+          "name": "Try Harder",
+          "spotifyUrl": "https://open.spotify.com/artist/672p2n6rvw6zWM7GVgvCAm",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Try+Harder"
+        },
+        {
+          "name": "Stormy Ariola Beteke",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Stormy+Ariola+Beteke"
+        }
+      ],
+      "venue": {
+        "name": "Pavement",
+        "url": "club.html#pavement"
+      },
+      "age": "all ages",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "(message bands for location)"
+    },
+    {
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4918,7 +5501,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4952,7 +5535,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4977,7 +5560,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -4997,7 +5580,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -5018,7 +5601,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -5055,7 +5638,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -5075,7 +5658,7 @@
       "notes": "free til"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -5107,7 +5690,7 @@
       ]
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -5142,7 +5725,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-12",
       "dayName": "sat",
       "bands": [
         {
@@ -5179,7 +5762,7 @@
       "notes": "16+ - /"
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5204,7 +5787,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5239,7 +5822,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5259,7 +5842,7 @@
       "notes": "21+ (+ vip) /"
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5287,7 +5870,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5308,7 +5891,7 @@
       ]
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5336,7 +5919,7 @@
       "notes": "show)"
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5362,7 +5945,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5389,7 +5972,7 @@
       "notes": "21+ show)"
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5414,7 +5997,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5443,7 +6026,55 @@
       "symbols": []
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-12-13",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Grotesque",
+          "spotifyUrl": "https://open.spotify.com/artist/1qgm9fSb4hCM7fi4qRXyPM",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Grotesque"
+        },
+        {
+          "name": "We Started The Band Today",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=We+Started+The+Band+Today"
+        },
+        {
+          "name": "Homesic",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Homesic"
+        },
+        {
+          "name": "Toxic Policy",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Toxic+Policy"
+        },
+        {
+          "name": "Biohazard Isle Seven",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Biohazard+Isle+Seven"
+        },
+        {
+          "name": "Emotional Goldfish",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Emotional+Goldfish"
+        }
+      ],
+      "venue": {
+        "name": "a House",
+        "url": "club.html#a_house"
+      },
+      "age": "all ages",
+      "price": "$5",
+      "doors": "5pm",
+      "show": "5:30pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-13",
       "dayName": "sun",
       "bands": [
         {
@@ -5460,7 +6091,7 @@
       "notes": "?/?"
     },
     {
-      "date": "2026-11-14",
+      "date": "2026-12-14",
       "dayName": "mon",
       "bands": [
         {
@@ -5496,7 +6127,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-14",
+      "date": "2026-12-14",
       "dayName": "mon",
       "bands": [
         {
@@ -5517,7 +6148,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-14",
+      "date": "2026-12-14",
       "dayName": "mon",
       "bands": [
         {
@@ -5537,7 +6168,7 @@
       "notes": "21+ - / (sold out)"
     },
     {
-      "date": "2026-11-14",
+      "date": "2026-12-14",
       "dayName": "mon",
       "bands": [
         {
@@ -5563,7 +6194,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "dayName": "tue",
       "bands": [
         {
@@ -5588,7 +6219,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "dayName": "tue",
       "bands": [
         {
@@ -5619,7 +6250,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "dayName": "tue",
       "bands": [
         {
@@ -5642,7 +6273,7 @@
       "notes": "+ /"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "dayName": "tue",
       "bands": [
         {
@@ -5673,7 +6304,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "dayName": "tue",
       "bands": [
         {
@@ -5695,7 +6326,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "dayName": "tue",
       "bands": [
         {
@@ -5721,7 +6352,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "dayName": "tue",
       "bands": [
         {
@@ -5751,7 +6382,7 @@
       "notes": "21+ / (sold out)"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "dayName": "tue",
       "bands": [
         {
@@ -5776,7 +6407,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "dayName": "tue",
       "bands": [
         {
@@ -5801,7 +6432,7 @@
       "notes": "21+ / (sold out)"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-16",
       "dayName": "wed",
       "bands": [
         {
@@ -5829,7 +6460,7 @@
       "notes": "(sold out)"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-16",
       "dayName": "wed",
       "bands": [
         {
@@ -5856,7 +6487,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-16",
       "dayName": "wed",
       "bands": [
         {
@@ -5882,7 +6513,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-16",
       "dayName": "wed",
       "bands": [
         {
@@ -5908,7 +6539,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-16",
       "dayName": "wed",
       "bands": [
         {
@@ -5933,7 +6564,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-16",
       "dayName": "wed",
       "bands": [
         {
@@ -5963,7 +6594,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-16",
       "dayName": "wed",
       "bands": [
         {
@@ -5983,7 +6614,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6021,7 +6652,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6042,7 +6673,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6075,7 +6706,7 @@
       "notes": "( seated) /"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6100,7 +6731,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6140,7 +6771,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6161,7 +6792,7 @@
       "notes": "+ /"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6182,7 +6813,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6213,7 +6844,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6246,7 +6877,7 @@
       "notes": "(under 21 plus ) /"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6270,7 +6901,7 @@
       "notes": "21+ free til (art show)"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6300,7 +6931,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6325,7 +6956,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-17",
       "dayName": "thu",
       "bands": [
         {
@@ -6355,18 +6986,18 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
-        {
-          "name": "Nixed",
-          "spotifyUrl": "https://open.spotify.com/artist/7AfnokHVanfBypE7203oVK",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Nixed"
-        },
         {
           "name": "The Sleepers AD",
           "spotifyUrl": "https://open.spotify.com/artist/72bpnVTG431TjufnP4AtbM",
           "youtubeUrl": "https://www.youtube.com/results?search_query=The+Sleepers+AD"
+        },
+        {
+          "name": "Nixed",
+          "spotifyUrl": "https://open.spotify.com/artist/7AfnokHVanfBypE7203oVK",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Nixed"
         },
         {
           "name": "The Backstabbers SJ",
@@ -6390,7 +7021,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6428,7 +7059,7 @@
       "notes": "(ask a punk for location)"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6449,7 +7080,7 @@
       "notes": "til"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6479,7 +7110,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6509,7 +7140,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6531,7 +7162,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6565,7 +7196,7 @@
       "notes": "+ /"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6591,7 +7222,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6612,7 +7243,7 @@
       "notes": "( 3 day pass) /"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6653,7 +7284,91 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Damage Party",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Damage+Party"
+        },
+        {
+          "name": "Whoremones",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Whoremones"
+        },
+        {
+          "name": "Whoreified",
+          "spotifyUrl": "https://open.spotify.com/artist/1cq6WYS2nngYQvepsO0bpQ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Whoreified"
+        },
+        {
+          "name": "Wink",
+          "spotifyUrl": "https://open.spotify.com/artist/55ocBv5fLgTgEXvxCulm9s",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Wink"
+        },
+        {
+          "name": "C-U-Next-Tuesday",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=C-U-Next-Tuesday"
+        }
+      ],
+      "venue": {
+        "name": "Neck Of The Woods",
+        "url": "club.html#neck_of_the_woods"
+      },
+      "age": "all ages",
+      "price": "$20",
+      "doors": "6pm",
+      "show": "7pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/ (Bitch Fest night 1)"
+    },
+    {
+      "date": "2026-12-18",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Concision",
+          "spotifyUrl": "https://open.spotify.com/artist/5VJfUc3FLd3RuvoaKKXdiQ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Concision"
+        },
+        {
+          "name": "Almost November",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Almost+November"
+        },
+        {
+          "name": "State of Reliance",
+          "spotifyUrl": "https://open.spotify.com/artist/5vCnJbwNjpVN52Tdq1mALh",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=State+Of+Reliance"
+        },
+        {
+          "name": "Swanblood",
+          "spotifyUrl": "https://open.spotify.com/artist/3j6XnRTB8PWf2STixk449s",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Swanblood"
+        },
+        {
+          "name": "Paper Cranes",
+          "spotifyUrl": "https://open.spotify.com/artist/5YZSzTjciJAaAek3ujVhpc",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Paper+Cranes"
+        }
+      ],
+      "venue": {
+        "name": "Neck Of The Woods",
+        "url": "club.html#neck_of_the_woods"
+      },
+      "age": "all ages",
+      "price": "$15",
+      "doors": "7pm",
+      "show": "8pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6678,7 +7393,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6703,7 +7418,7 @@
       "notes": "21+ / (sold out)"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6727,7 +7442,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-18",
       "dayName": "fri",
       "bands": [
         {
@@ -6749,7 +7464,7 @@
       "notes": "16+ /"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -6768,7 +7483,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -6809,7 +7524,7 @@
       "notes": "/ (Goth Prom)"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -6840,7 +7555,74 @@
       "notes": "til"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Loud Life",
+          "spotifyUrl": "https://open.spotify.com/artist/4m4Ue5yORjlPLpwM7Ivrgc",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Loud+Life"
+        },
+        {
+          "name": "Panhandlers Union",
+          "spotifyUrl": "https://open.spotify.com/artist/1XecLEaSEYifxJ2yGkwRHN",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Panhandlers+Union"
+        },
+        {
+          "name": "Madrona",
+          "spotifyUrl": "https://open.spotify.com/artist/41EwtvYxfeMoUdqIzbcq2E",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Madrona"
+        },
+        {
+          "name": "C-U-Next-Tuesday",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=C-U-Next-Tuesday"
+        },
+        {
+          "name": "Darling I'm Dying",
+          "spotifyUrl": "https://open.spotify.com/artist/4GFZ5KcfmDGBMpRwqUDmib",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Darling+I'm+Dying"
+        },
+        {
+          "name": "Mugslug",
+          "spotifyUrl": "https://open.spotify.com/artist/57SUgbNdJnzId6zIIBNOgO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mugslug"
+        },
+        {
+          "name": "40 Ounce Felony",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=40+Ounce+Felony"
+        },
+        {
+          "name": "Misery Cult",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Misery+Cult"
+        },
+        {
+          "name": "Kwik N Convenient",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Kwik+N+Convenient"
+        },
+        {
+          "name": "Arph",
+          "spotifyUrl": "https://open.spotify.com/artist/464iirF1NrVjkLgsi2O9GD",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Arph"
+        }
+      ],
+      "venue": {
+        "name": "9 Lives Warehouse",
+        "url": "club.html#9_lives_warehouse"
+      },
+      "age": "all ages",
+      "price": "$15",
+      "doors": "4:30pm",
+      "show": "11:30pm",
+      "symbols": [
+        "@"
+      ]
+    },
+    {
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -6863,7 +7645,7 @@
       "notes": "+ / (seated)"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -6901,7 +7683,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -6926,7 +7708,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -6960,7 +7742,60 @@
       "notes": "21+ free / (Grinchmas)"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Cosmic Kitten",
+          "spotifyUrl": "https://open.spotify.com/artist/1S6T6kIL3x4jU2Y5jF3ajj",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cosmic+Kitten"
+        },
+        {
+          "name": "Sissy Fit",
+          "spotifyUrl": "https://open.spotify.com/artist/4Rgle3oPivsxq5Z5HrqCBj",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sissy+Fit"
+        },
+        {
+          "name": "Fatale",
+          "spotifyUrl": "https://open.spotify.com/artist/1Xx67XOeAxqfb5CUbaugg5",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Fatale"
+        },
+        {
+          "name": "Bitchfit",
+          "spotifyUrl": "https://open.spotify.com/artist/5mstVbzCx6gT6quWJCUogv",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bitchfit"
+        },
+        {
+          "name": "Bombshell",
+          "spotifyUrl": "https://open.spotify.com/artist/0j3MJDDg7wHffSK85MAvxz",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bombshell"
+        },
+        {
+          "name": "Lola's Cage",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Lola's+Cage"
+        },
+        {
+          "name": "Chisme",
+          "spotifyUrl": "https://open.spotify.com/artist/704pDqaroLiTRwJQxVdPO0",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Chisme"
+        }
+      ],
+      "venue": {
+        "name": "Sunset Village",
+        "url": "club.html#sunset_village"
+      },
+      "age": "all ages",
+      "price": "$15/",
+      "doors": "6pm",
+      "show": "7pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/ (Bitch Fest night 2)"
+    },
+    {
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -6983,7 +7818,7 @@
       "notes": "+ /"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -7004,7 +7839,7 @@
       ]
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -7025,7 +7860,7 @@
       "notes": "( 3 day pass) /"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -7055,7 +7890,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -7080,7 +7915,7 @@
       "notes": "/ (sold out)"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -7107,7 +7942,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -7133,7 +7968,7 @@
       "notes": "18+ /"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -7152,7 +7987,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -7172,7 +8007,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -7192,7 +8027,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-19",
       "dayName": "sat",
       "bands": [
         {
@@ -7213,7 +8048,7 @@
       "notes": "( seated) /"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7233,7 +8068,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7258,7 +8093,7 @@
       "notes": "21+ - /"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7293,7 +8128,39 @@
       "symbols": []
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Blood Compact",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Blood+Compact"
+        },
+        {
+          "name": "Direct Generation",
+          "spotifyUrl": "https://open.spotify.com/artist/0ESRlC3eNXclt2poSfjfGJ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Direct+Generation"
+        },
+        {
+          "name": "No Potential",
+          "spotifyUrl": "https://open.spotify.com/artist/7zBKYJSKksaqYykylVWBEV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=No+Potential"
+        }
+      ],
+      "venue": {
+        "name": "Stay Gold Deli",
+        "url": "club.html#stay_gold_deli"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "5pm",
+      "show": null,
+      "symbols": [
+        "@"
+      ]
+    },
+    {
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7326,7 +8193,7 @@
       "notes": "(conversations & performances)"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7361,7 +8228,7 @@
       "notes": "21+"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7386,7 +8253,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7407,7 +8274,7 @@
       ]
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7428,7 +8295,7 @@
       "notes": "noon/"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7453,7 +8320,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7486,7 +8353,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7506,7 +8373,7 @@
       "notes": "18+ + (seated)"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7530,7 +8397,7 @@
       "notes": "16 with adult) /"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-20",
       "dayName": "sun",
       "bands": [
         {
@@ -7572,7 +8439,7 @@
       ]
     },
     {
-      "date": "2026-11-21",
+      "date": "2026-12-21",
       "dayName": "mon",
       "bands": [
         {
@@ -7607,7 +8474,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-22",
       "dayName": "tue",
       "bands": [
         {
@@ -7638,7 +8505,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-22",
       "dayName": "tue",
       "bands": [
         {
@@ -7669,7 +8536,7 @@
       "notes": "(under 21 plus )"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-22",
       "dayName": "tue",
       "bands": [
         {
@@ -7689,7 +8556,7 @@
       ]
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-12-23",
       "dayName": "wed",
       "bands": [
         {
@@ -7710,7 +8577,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-12-23",
       "dayName": "wed",
       "bands": [
         {
@@ -7736,7 +8603,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-12-23",
       "dayName": "wed",
       "bands": [
         {
@@ -7773,7 +8640,7 @@
       "notes": "21+ / (sold out)"
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-12-23",
       "dayName": "wed",
       "bands": [
         {
@@ -7792,7 +8659,7 @@
       "symbols": []
     },
     {
-      "date": "2026-11-24",
+      "date": "2026-12-24",
       "dayName": "thu",
       "bands": [
         {
@@ -7813,7 +8680,7 @@
       "notes": "/, / and / shows"
     },
     {
-      "date": "2026-11-24",
+      "date": "2026-12-24",
       "dayName": "thu",
       "bands": [
         {
@@ -7834,7 +8701,7 @@
       "notes": "/ and /"
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-12-26",
       "dayName": "sat",
       "bands": [
         {
@@ -7855,7 +8722,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-12-26",
       "dayName": "sat",
       "bands": [
         {
@@ -7876,7 +8743,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-12-26",
       "dayName": "sat",
       "bands": [
         {
@@ -7942,7 +8809,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-12-26",
       "dayName": "sat",
       "bands": [
         {
@@ -7962,7 +8829,7 @@
       "notes": "free til"
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-12-26",
       "dayName": "sat",
       "bands": [
         {
@@ -8016,7 +8883,50 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-12-27",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Mugslug",
+          "spotifyUrl": "https://open.spotify.com/artist/57SUgbNdJnzId6zIIBNOgO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mugslug"
+        },
+        {
+          "name": "Burnout",
+          "spotifyUrl": "https://open.spotify.com/artist/0Oazwl71qoHvXnbSxv0wOT",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Burnout"
+        },
+        {
+          "name": "Bone Thistle",
+          "spotifyUrl": "https://open.spotify.com/artist/7JG237h9aHdqc3G59z7WRl",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bone+Thistle"
+        },
+        {
+          "name": "Driivar Coaster",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Driivar+Coaster"
+        },
+        {
+          "name": "A French Project",
+          "spotifyUrl": "https://open.spotify.com/artist/2C0UKCaXmaU3VxmRYTk15N",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=A+French+Project"
+        }
+      ],
+      "venue": {
+        "name": "Stay Gold Deli",
+        "url": "club.html#stay_gold_deli"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "5:30pm",
+      "show": "6pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-27",
       "dayName": "sun",
       "bands": [
         {
@@ -8036,7 +8946,7 @@
       "notes": "21+ /7:15 (partially seated)"
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-12-27",
       "dayName": "sun",
       "bands": [
         {
@@ -8057,7 +8967,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-12-27",
       "dayName": "sun",
       "bands": [
         {
@@ -8113,7 +9023,7 @@
       "notes": "/ til"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-12-28",
       "dayName": "mon",
       "bands": [
         {
@@ -8144,7 +9054,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-12-29",
       "dayName": "tue",
       "bands": [
         {
@@ -8175,7 +9085,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-12-29",
       "dayName": "tue",
       "bands": [
         {
@@ -8200,7 +9110,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-30",
       "dayName": "wed",
       "bands": [
         {
@@ -8219,7 +9129,7 @@
       ]
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-30",
       "dayName": "wed",
       "bands": [
         {
@@ -8239,7 +9149,7 @@
       "notes": "21+ /"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-30",
       "dayName": "wed",
       "bands": [
         {
@@ -8275,7 +9185,7 @@
       "notes": "/"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-30",
       "dayName": "wed",
       "bands": [
         {
@@ -8294,7 +9204,7 @@
       "notes": "18+ (sold out)"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-30",
       "dayName": "wed",
       "bands": [
         {
@@ -8316,6 +9226,373 @@
       "show": "8pm",
       "symbols": [],
       "notes": "21+ /"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Steel Plulse",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Steel+Plulse"
+        }
+      ],
+      "venue": {
+        "name": "UC Theater",
+        "url": "club.html#uc_theater"
+      },
+      "age": "all ages",
+      "price": "$92.06",
+      "doors": "8pm",
+      "show": "9pm",
+      "symbols": [
+        "#"
+      ],
+      "notes": "+ /"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "PRIMUS",
+          "spotifyUrl": "https://open.spotify.com/artist/64mPnRMMeudAet0E62ypkx",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=PRIMUS"
+        }
+      ],
+      "venue": {
+        "name": "Fox Theater",
+        "url": "club.html#fox_theater"
+      },
+      "age": "all ages",
+      "symbols": [
+        "#"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Mustache Harbor",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mustache+Harbor"
+        }
+      ],
+      "venue": {
+        "name": "Cornerstone",
+        "url": "club.html#cornerstone"
+      },
+      "age": "all ages",
+      "price": "$45.80",
+      "doors": "9pm",
+      "show": "10pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Fleetwood Macrame (tribute)",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Fleetwood+Macrame+(tribute)"
+        }
+      ],
+      "venue": {
+        "name": "Ivy Room",
+        "url": "club.html#ivy_room"
+      },
+      "price": "$57.47",
+      "doors": "8pm",
+      "show": "9pm",
+      "symbols": [],
+      "notes": "21+ /"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Ritmos Tropicosmos",
+          "spotifyUrl": "https://open.spotify.com/artist/6f0Ei8FTSC8zomeTPoZMED",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ritmos+Tropicosmos"
+        },
+        {
+          "name": "Combo Tezeta",
+          "spotifyUrl": "https://open.spotify.com/artist/76I8mgVs1YdidHnGaJXCND",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Combo+Tezeta"
+        },
+        {
+          "name": "dj Nadie",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Nadie"
+        }
+      ],
+      "venue": {
+        "name": "thee Stork Club",
+        "url": "club.html#thee_stork_club"
+      },
+      "price": "$35/",
+      "doors": "8pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Deltron 3030",
+          "spotifyUrl": "https://open.spotify.com/artist/2efzHZrUGhawnSOTpyAHOQ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Deltron+3030"
+        },
+        {
+          "name": "dj Prince Paul",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Prince+Paul"
+        },
+        {
+          "name": "Souls Of Mischief",
+          "spotifyUrl": "https://open.spotify.com/artist/5Rzqmz1zAszembFHGZQuAt",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Souls+of+Mischief"
+        }
+      ],
+      "venue": {
+        "name": "Warfield",
+        "url": "club.html#warfield"
+      },
+      "doors": "8pm",
+      "show": "8:30pm",
+      "symbols": [
+        "#"
+      ],
+      "notes": "6+ /"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Shannon Shaw",
+          "spotifyUrl": "https://open.spotify.com/artist/4bKniuCGFic42eaNWK34Jq",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Shannon+Shaw"
+        },
+        {
+          "name": "Will Sprott",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Will+Sprott"
+        },
+        {
+          "name": "dj Sid Presley",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Sid+Presley"
+        },
+        {
+          "name": "dj Classic Bar Music",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Classic+Bar+Music"
+        }
+      ],
+      "venue": {
+        "name": "Bottom of the Hill",
+        "url": "club.html#bottom_of_the_hill"
+      },
+      "age": "all ages",
+      "price": "$100",
+      "doors": "8pm",
+      "show": "9pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "The Lemon Twigs",
+          "spotifyUrl": "https://open.spotify.com/artist/7eYZSXnQVCODCVmTV8Hk2T",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Lemon+Twigs"
+        },
+        {
+          "name": "Tchotchke",
+          "spotifyUrl": "https://open.spotify.com/artist/6DZl3jeTkvDHNspf3X9hKG",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tchotchke"
+        },
+        {
+          "name": "dj Matt Stout",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Matt+Stout"
+        },
+        {
+          "name": "Candle",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Candle"
+        }
+      ],
+      "venue": {
+        "name": "Chapel",
+        "url": "club.html#chapel"
+      },
+      "age": "all ages",
+      "price": "$55/",
+      "doors": "8pm",
+      "show": "9pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "The Return Of Jackie And Judy",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Return+Of+Jackie+And+Judy"
+        },
+        {
+          "name": "Street Eaters",
+          "spotifyUrl": "https://open.spotify.com/artist/2vtoFRJjKBdGBYQSQMpKBr",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Street+Eaters"
+        }
+      ],
+      "venue": {
+        "name": "Fillmore",
+        "url": "club.html#fillmore"
+      },
+      "age": "all ages",
+      "price": "$100",
+      "doors": "8pm",
+      "show": "9pm",
+      "symbols": [
+        "#"
+      ],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Horsegiirl",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Horsegiirl"
+        },
+        {
+          "name": "dj Ali Rq",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Ali+Rq"
+        }
+      ],
+      "venue": {
+        "name": "Castro",
+        "url": "club.html#castro"
+      },
+      "doors": "9pm",
+      "show": null,
+      "symbols": [
+        "#"
+      ],
+      "notes": "18+"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Illenium",
+          "spotifyUrl": "https://open.spotify.com/artist/45eNHdiiabvmbp4erw26rg",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=ILLENIUM"
+        }
+      ],
+      "venue": {
+        "name": "Civic Auditorium",
+        "url": "club.html#civic_auditorium"
+      },
+      "symbols": [
+        "#"
+      ],
+      "notes": "18+ (sold out)"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Tainted Love",
+          "spotifyUrl": "https://open.spotify.com/artist/1lYr2HEvoxzViAQ2eZkL09",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tainted+Love"
+        },
+        {
+          "name": "Harold Ray And East Side Dynamite",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Harold+Ray+And+East+Side+Dynamite"
+        },
+        {
+          "name": "dj Omar",
+          "spotifyUrl": "https://open.spotify.com/artist/5Awtf2l37DiEHZXpyfpkSZ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Omar"
+        }
+      ],
+      "venue": {
+        "name": "Bimbo's 365 Club",
+        "url": "club.html#bimbo's_365_club"
+      },
+      "price": "$103.35",
+      "doors": "8pm",
+      "show": "9pm",
+      "symbols": [],
+      "notes": "21+ /"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Thievery Corporation",
+          "spotifyUrl": "https://open.spotify.com/artist/25KNo5GDS6ZpLkjasaecA3",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Thievery+Corporation"
+        }
+      ],
+      "venue": {
+        "name": "Independent",
+        "url": "club.html#independent"
+      },
+      "doors": "8:30pm",
+      "show": "9pm",
+      "symbols": [],
+      "notes": "21+ /"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Eric McFadden",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Eric+McFadden"
+        },
+        {
+          "name": "Sgt. Splendor",
+          "spotifyUrl": "https://open.spotify.com/artist/1hEnIRqyPrQ0ACvUZZM2Aw",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sgt.+Splendor"
+        },
+        {
+          "name": "Katdelic",
+          "spotifyUrl": "https://open.spotify.com/artist/3DrjlNcE1Qarsw89GGR0ut",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Katdelic"
+        }
+      ],
+      "venue": {
+        "name": "Boom Boom Room",
+        "url": "club.html#boom_boom_room"
+      },
+      "doors": "8pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2026-12-01",
@@ -8386,6 +9663,11 @@
           "name": "Shaheri",
           "spotifyUrl": "https://open.spotify.com/artist/4Nt4WW1N7HJls6I2WdLeq8",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Shaheri"
+        },
+        {
+          "name": "The Buttertones",
+          "spotifyUrl": "https://open.spotify.com/artist/1CMml5seBEaxQzlmaGxMPx",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Buttertones"
         }
       ],
       "venue": {
@@ -9521,6 +10803,42 @@
       "dayName": "fri",
       "bands": [
         {
+          "name": "Bongfather",
+          "spotifyUrl": "https://open.spotify.com/artist/1yKqMwXEwn37GDPgftoHcL",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bongfather"
+        },
+        {
+          "name": "Band of coyotes",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Band+of+coyotes"
+        },
+        {
+          "name": "Liam Miller band",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Liam+Miller+band"
+        },
+        {
+          "name": "Niantic",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Niantic"
+        }
+      ],
+      "venue": {
+        "name": "Neck Of The Woods",
+        "url": "club.html#neck_of_the_woods"
+      },
+      "age": "all ages",
+      "price": "$15",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-15",
+      "dayName": "fri",
+      "bands": [
+        {
           "name": "MPH",
           "spotifyUrl": "https://open.spotify.com/artist/5kN8SrSWVuOBfC27WztXCa",
           "youtubeUrl": "https://www.youtube.com/results?search_query=MPH"
@@ -9962,6 +11280,35 @@
       "dayName": "sun",
       "bands": [
         {
+          "name": "Jenny Woo",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jenny+Woo"
+        },
+        {
+          "name": "Jack Killed Jill",
+          "spotifyUrl": "https://open.spotify.com/artist/7qQBuzjTqvG5houNblNHzE",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jack+Killed+Jill"
+        },
+        {
+          "name": "Scam Likely",
+          "spotifyUrl": "https://open.spotify.com/artist/0nWwq0IWiYYiSvra8506dd",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Scam+Likely"
+        }
+      ],
+      "venue": {
+        "name": "Ivy Room",
+        "url": "club.html#ivy_room"
+      },
+      "doors": "1pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2026-12-17",
+      "dayName": "sun",
+      "bands": [
+        {
           "name": "Andres Miguel Cervantes",
           "spotifyUrl": "https://open.spotify.com/artist/73sY3XP73hyNkqquYgxwdK",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Andres+Miguel+Cervantes"
@@ -10168,6 +11515,48 @@
       "show": null,
       "symbols": [],
       "notes": "21+"
+    },
+    {
+      "date": "2026-12-20",
+      "dayName": "wed",
+      "bands": [
+        {
+          "name": "Eternal Form",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Eternal+Form"
+        },
+        {
+          "name": "Sqaure One",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sqaure+One"
+        },
+        {
+          "name": "Frothing Mad",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Frothing+Mad"
+        },
+        {
+          "name": "All4All Konquer",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=All4All+Konquer"
+        },
+        {
+          "name": "Desperate Times",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Desperate+Times"
+        }
+      ],
+      "venue": {
+        "name": "Natural Batting Cage",
+        "url": "club.html#natural_batting_cage"
+      },
+      "age": "all ages",
+      "price": "$15",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [
+        "@"
+      ]
     },
     {
       "date": "2026-12-20",
@@ -12563,6 +13952,25 @@
         "#"
       ],
       "notes": "/"
+    },
+    {
+      "date": "2027-01-07",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Eric McFadden",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Eric+McFadden"
+        }
+      ],
+      "venue": {
+        "name": "Ivy Room",
+        "url": "club.html#ivy_room"
+      },
+      "doors": "8pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2027-01-07",
@@ -21561,6 +22969,343 @@
       "symbols": [
         "#"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Rod Stewart",
+          "spotifyUrl": "https://open.spotify.com/artist/2y8Jo9CKhJvtfeKOsYzRdT",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Rod+Stewart"
+        }
+      ],
+      "venue": {
+        "name": "Historic BAL Theatre",
+        "url": "http://www.songkick.com/concerts/43360504-rod-stewart-at-historic-bal-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-03",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Tycho",
+          "spotifyUrl": "https://open.spotify.com/artist/5oOhM2DFWab8XhSdQiITry",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tycho"
+        },
+        {
+          "name": "The New Nostalgia",
+          "spotifyUrl": "https://open.spotify.com/artist/7w2CZjJ6uWeWoc4T815rO0",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+New+Nostalgia"
+        }
+      ],
+      "venue": {
+        "name": "1015 Folsom",
+        "url": "http://www.songkick.com/concerts/43517235-tycho-at-1015-folsom?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-03",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Night Lovell",
+          "spotifyUrl": "https://open.spotify.com/artist/2y246nnP9pQT0E6v3ZMMOO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Night+Lovell"
+        }
+      ],
+      "venue": {
+        "name": "UC Theatre",
+        "url": "http://www.songkick.com/concerts/43452575-night-lovell-at-uc-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-03",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Solo Smith",
+          "spotifyUrl": "https://open.spotify.com/artist/2YqNtjy3H18pNgmUhq5fcD",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Solo+Smith"
+        },
+        {
+          "name": "Elijah Fox",
+          "spotifyUrl": "https://open.spotify.com/artist/4Rus30xX4FOv2cyeFI79Qh",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Elijah+Fox"
+        }
+      ],
+      "venue": {
+        "name": "Café du Nord",
+        "url": "http://www.songkick.com/concerts/43417424-solo-smith-at-cafe-du-nord?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-03",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Jeremiah Chiu",
+          "spotifyUrl": "https://open.spotify.com/artist/1RpHbIW5eeEBs693nyrhSa",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jeremiah+Chiu"
+        },
+        {
+          "name": "r beny",
+          "spotifyUrl": "https://open.spotify.com/artist/1UI0cS95WID10PRHi4lJlh",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=r+beny"
+        }
+      ],
+      "venue": {
+        "name": "The Lab",
+        "url": "http://www.songkick.com/concerts/43415928-jeremiah-chiu-at-lab?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-03",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "R.O.A.",
+          "spotifyUrl": "https://open.spotify.com/artist/4IMAo2UQchVFyPH24PAjUs",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=R.O.A."
+        }
+      ],
+      "venue": {
+        "name": "Regency Ballroom",
+        "url": "http://www.songkick.com/concerts/43392550-roa-at-regency-ballroom?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-03",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Cool Heat",
+          "spotifyUrl": "https://open.spotify.com/artist/3HZXI7lDa69dWCj8jbBpjG",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cool+Heat"
+        },
+        {
+          "name": "Sunder",
+          "spotifyUrl": "https://open.spotify.com/artist/4XIn6DuTy0ZSfABDGVzh25",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sunder"
+        },
+        {
+          "name": "Mint",
+          "spotifyUrl": "https://open.spotify.com/artist/4XIn6DuTy0ZSfABDGVzh25",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mint"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "http://www.songkick.com/concerts/43442322-cool-heat-at-kilowatt?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-04",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Amorphis",
+          "spotifyUrl": "https://open.spotify.com/artist/2UOVgpgiNTC6KK0vSC77aD",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Amorphis"
+        },
+        {
+          "name": "Insomnium",
+          "spotifyUrl": "https://open.spotify.com/artist/3uIgLG971oRM5fe6v8lvQS",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Insomnium"
+        }
+      ],
+      "venue": {
+        "name": "UC Theatre",
+        "url": "http://www.songkick.com/concerts/43395304-amorphis-at-uc-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-04",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "W&W",
+          "spotifyUrl": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=W&W"
+        }
+      ],
+      "venue": {
+        "name": "PURE Nightclub",
+        "url": "http://www.songkick.com/concerts/43495020-w-and-w-at-pure-nightclub?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-04",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Solardo",
+          "spotifyUrl": "https://open.spotify.com/artist/0oO1IaDOBSeI96HbnCa5pZ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Solardo"
+        }
+      ],
+      "venue": {
+        "name": "Halcyon",
+        "url": "http://www.songkick.com/concerts/43469041-solardo-at-halcyon?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-04",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Guy J",
+          "spotifyUrl": "https://open.spotify.com/artist/0uQWT7X0I9Y7zM7WWexpAj",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Guy+J"
+        },
+        {
+          "name": "Agape",
+          "spotifyUrl": "https://open.spotify.com/artist/1eoBefJrss6NPw15LCfPN7",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Agape"
+        }
+      ],
+      "venue": {
+        "name": "Public Works",
+        "url": "http://www.songkick.com/concerts/43327091-guy-j-at-public-works?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-05",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Kamasi Washington",
+          "spotifyUrl": "https://open.spotify.com/artist/6HQYnRM4OzToCYPpVBInuU",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Kamasi+Washington"
+        },
+        {
+          "name": "Bartees Strange",
+          "spotifyUrl": "https://open.spotify.com/artist/6Gl4Q3ePw6HKMfIOix5QpG",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bartees+Strange"
+        },
+        {
+          "name": "Hannah Lew",
+          "spotifyUrl": "https://open.spotify.com/artist/40ZrXbMB5FFIxtzatM8Wol",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Hannah+Lew"
+        }
+      ],
+      "venue": {
+        "name": "UC Theatre",
+        "url": "http://www.songkick.com/concerts/43421682-kamasi-washington-at-uc-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-05",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Desert Dwellers",
+          "spotifyUrl": "https://open.spotify.com/artist/6EN5zX1Q2W7qcesyatdUfO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Desert+Dwellers"
+        }
+      ],
+      "venue": {
+        "name": "Public Works",
+        "url": "http://www.songkick.com/concerts/43299303-desert-dwellers-at-public-works?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-06",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Rush",
+          "spotifyUrl": "https://open.spotify.com/artist/2Hkut4rAAyrQxRdof7FVJq",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Rush"
+        }
+      ],
+      "venue": {
+        "name": "SAP Center at San Jose",
+        "url": "http://www.songkick.com/concerts/43512685-rush-at-sap-center-at-san-jose?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-06",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "The Circle Jerks",
+          "spotifyUrl": "https://open.spotify.com/artist/67onU7YFcrUrRBGUFbhYRV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Circle+Jerks"
+        }
+      ],
+      "venue": {
+        "name": "Castro Theatre",
+        "url": "http://www.songkick.com/concerts/43426160-circle-jerks-at-castro-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-06",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Pink Martini",
+          "spotifyUrl": "https://open.spotify.com/artist/6KyUat70qaniuiZq63HzFZ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Pink+Martini"
+        },
+        {
+          "name": "Ari Shapiro",
+          "spotifyUrl": "https://open.spotify.com/artist/1FJDUZAfPPxkOmkjvQvTb1",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ari+Shapiro"
+        },
+        {
+          "name": "Edna Vazquez",
+          "spotifyUrl": "https://open.spotify.com/artist/4GxX2P0gUw7uiWtg8nNOrP",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Edna+Vazquez"
+        },
+        {
+          "name": "Jimmie Herrod",
+          "spotifyUrl": "https://open.spotify.com/artist/1Xv4zUe8zvMow6fp6T2U0w",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jimmie+Herrod"
+        },
+        {
+          "name": "Thomas Lauderdale",
+          "spotifyUrl": "https://open.spotify.com/artist/6687FLqoLQQnLXQiBC7NxL",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Thomas+Lauderdale"
+        }
+      ],
+      "venue": {
+        "name": "Sunset Center",
+        "url": "http://www.songkick.com/concerts/43476888-pink-martini-at-sunset-center?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2026-12-06",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Horse Feathers",
+          "spotifyUrl": "https://open.spotify.com/artist/0lO2c86rQmrRJArBxgw0v8",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Horse+Feathers"
+        }
+      ],
+      "venue": {
+        "name": "Woodhouse Blending & Brewing",
+        "url": "http://www.songkick.com/concerts/43321866-horse-feathers-at-woodhouse-blending-and-brewing?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
     }
   ]
 }
