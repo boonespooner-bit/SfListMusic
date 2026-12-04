@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T05:48:01+00:00",
-  "weekStart": "2026-12-03",
-  "weekEnd": "2026-12-10",
+  "generated": "2026-12-04T06:29:22+00:00",
+  "weekStart": "2026-12-04",
+  "weekEnd": "2026-12-11",
   "artists": [
     {
       "name": "Buck Meek",
@@ -172,30 +172,6 @@
       ]
     },
     {
-      "name": "2th",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-03",
-          "venue": "Bric-A-Brac"
-        },
-        {
-          "date": "2026-12-03",
-          "venue": "Neck Of The Woods"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0Z2J91b2iTGLVTZC4fKgxf",
-          "name": "Hit 'Em Up - Single Version"
-        },
-        {
-          "id": "40riOy7x9W7GXjyGp4pjAv",
-          "name": "Hotel California - 2013 Remaster"
-        }
-      ]
-    },
-    {
       "name": "Angine De Poitrine",
       "showCount": 2,
       "shows": [
@@ -288,30 +264,6 @@
         {
           "id": "6sx8YefY3PQgfY8TpVg34w",
           "name": "Love Parade"
-        }
-      ]
-    },
-    {
-      "name": "County Fair",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-03",
-          "venue": "Bric-A-Brac"
-        },
-        {
-          "date": "2026-12-03",
-          "venue": "Neck Of The Woods"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4XBKe16o93ZSCKe7VH2Ajp",
-          "name": "TV Mama"
-        },
-        {
-          "id": "6nuaqxG949UzL6pLZLVCb8",
-          "name": "The Kid"
         }
       ]
     },
@@ -504,6 +456,30 @@
         {
           "id": "2LSzHdYkAQmDEL1pbqYdQX",
           "name": "Sad Planet"
+        }
+      ]
+    },
+    {
+      "name": "Harbour",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2026-12-08",
+          "venue": "Cafe Du Nord"
+        },
+        {
+          "date": "2026-12-08",
+          "venue": "Café du Nord"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "7nBtQBSP5rtpLyXAjIp2K5",
+          "name": "Fish Tank"
+        },
+        {
+          "id": "2PYDC1gld4ccf08QQceZQs",
+          "name": "Sunburn"
         }
       ]
     },
@@ -796,50 +772,26 @@
       ]
     },
     {
-      "name": "Night Lovell",
+      "name": "Psycotic Pineapple",
       "showCount": 2,
       "shows": [
         {
-          "date": "2026-12-03",
-          "venue": "UC Theater"
+          "date": "2026-12-05",
+          "venue": "Faction Brewing"
         },
         {
-          "date": "2026-12-03",
-          "venue": "UC Theatre"
+          "date": "2026-12-09",
+          "venue": "KALX"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "2y57H6nA3vic5t8awwaS69",
-          "name": "Dark Light"
+          "id": "6tuISf89y08sg71cohD3Fk",
+          "name": "I Wanna Wanna Wanna Get Rid of You"
         },
         {
-          "id": "1nQwi9UGdNeN1FyzGE7jDt",
-          "name": "JOAN OF ARC"
-        }
-      ]
-    },
-    {
-      "name": "Pattie Gonia",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-03",
-          "venue": "Fillmore"
-        },
-        {
-          "date": "2026-12-03",
-          "venue": "Fillmore"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5HpJZ8oogq6EP1OsMD9W38",
-          "name": "Have You Considered?"
-        },
-        {
-          "id": "15lBhWn5xa55uI2FHeVofw",
-          "name": "Made it Through the Night"
+          "id": "36nRUhNnIjKn4JL8QZ92Dj",
+          "name": "Sabrina"
         }
       ]
     },
@@ -868,6 +820,30 @@
       ]
     },
     {
+      "name": "Sam Quealy",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2026-12-10",
+          "venue": "Brick and Mortar"
+        },
+        {
+          "date": "2026-12-10",
+          "venue": "Brick & Mortar Music Hall"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "1NEXEw8ZdsMdnoVTQbkbTo",
+          "name": "Watch Me Now"
+        },
+        {
+          "id": "14GRKQOtSzpkgs0Cu58THE",
+          "name": "Londontown"
+        }
+      ]
+    },
+    {
       "name": "Savage Master",
       "showCount": 2,
       "shows": [
@@ -892,26 +868,26 @@
       ]
     },
     {
-      "name": "Softsnag",
+      "name": "The Slackers",
       "showCount": 2,
       "shows": [
         {
-          "date": "2026-12-03",
-          "venue": "Bric-A-Brac"
+          "date": "2026-12-11",
+          "venue": "Ritz"
         },
         {
-          "date": "2026-12-03",
-          "venue": "Neck Of The Woods"
+          "date": "2026-12-10",
+          "venue": "Moe's Alley"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "1DuehrPZR3zW3Mt3m2fEHW",
-          "name": "awesome game of skate"
+          "id": "1DcavrhKazzR5TKDoy9sgU",
+          "name": "Married Girl"
         },
         {
-          "id": "2e1UpSt7dcCBa8pNcIBaW5",
-          "name": "712"
+          "id": "5z8lvQDJPOl8A7RkTOdJWQ",
+          "name": "Wasted Days"
         }
       ]
     },
@@ -964,6 +940,54 @@
       ]
     },
     {
+      "name": "Trippie Redd",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2026-12-11",
+          "venue": "Warfield"
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "PURE Nightclub"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0c0YHn3DIQLl1opsQDd9kO",
+          "name": "Wish (feat. Trippie Redd) - Trippie Mix"
+        },
+        {
+          "id": "1pfwOQKJsRRBf6NdYO4Qog",
+          "name": "Dark Knight Dummo (feat. Travis Scott)"
+        }
+      ]
+    },
+    {
+      "name": "Vorlust",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2026-12-10",
+          "venue": "Jury Room"
+        },
+        {
+          "date": "2026-12-11",
+          "venue": "thee Stork Club"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4marQfm7YgGu6mg91bv82v",
+          "name": "Pleasure Drive"
+        },
+        {
+          "id": "6mgpcXRZV7EXySYWHqhc10",
+          "name": "Intro"
+        }
+      ]
+    },
+    {
       "name": "Wishy",
       "showCount": 2,
       "shows": [
@@ -1008,62 +1032,22 @@
       ]
     },
     {
-      "name": "A Brief Memoir",
+      "name": "9Million",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-03",
-          "venue": "Neck Of The Woods"
+          "date": "2026-12-11",
+          "venue": "Rickshaw Stop"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "5HqjQcGRLNyS7R7qc2tVtR",
-          "name": "I Have the Night to Decide"
+          "id": "3cUqjexJzIKRfcWgjI0sIB",
+          "name": "Ultraviolet Reflection"
         },
         {
-          "id": "0JuCxlJNb6T55ZND6oEzCI",
-          "name": "Mein Schatzi"
-        }
-      ]
-    },
-    {
-      "name": "A Mourning In Heaven",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-03",
-          "venue": "Neck Of The Woods"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "56YoMvjQ7h1glF6RmLJn7Y",
-          "name": "Apricity"
-        },
-        {
-          "id": "5pNKEFp3zoBp69FAbASGcr",
-          "name": "Swelling"
-        }
-      ]
-    },
-    {
-      "name": "Aaron Burnham",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-03",
-          "venue": "Ivy Room"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "57fqX9IpSk7jPdDQ72cB0v",
-          "name": "Wishing Well"
-        },
-        {
-          "id": "4RVmSl1A2z7la6EPQfii8w",
-          "name": "El Camino Real"
+          "id": "19eXeBOUkaAofexagiDqDO",
+          "name": "Armageddon"
         }
       ]
     },
@@ -1168,6 +1152,26 @@
       ]
     },
     {
+      "name": "Ambrose Akinmusire",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-04",
+          "venue": "Zellerbach Auditorium"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3HtrgoW2iPVupeM8SU3718",
+          "name": "Roy"
+        },
+        {
+          "id": "2FlB1ThLUOKKbahjNrdE76",
+          "name": "Prelude in the Ash"
+        }
+      ]
+    },
+    {
       "name": "Amity St.",
       "showCount": 1,
       "shows": [
@@ -1224,6 +1228,26 @@
         {
           "id": "3gqo0Le5VAspUaQh4ZWych",
           "name": "Quiet"
+        }
+      ]
+    },
+    {
+      "name": "Andre Nickatina",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-11",
+          "venue": "Bottom of the Hill"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5KdWhOz7etD59lB2ehc6xo",
+          "name": "Scottie 15"
+        },
+        {
+          "id": "5FmjAvHSzqXiuyiq1Ds7Ml",
+          "name": "Killa Whale"
         }
       ]
     },
@@ -1368,6 +1392,26 @@
       ]
     },
     {
+      "name": "Basic",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-11",
+          "venue": "Kilowatt"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3elpkpwYlmUbuvmVps08lJ",
+          "name": "Te Ire A Buscar"
+        },
+        {
+          "id": "08pbRBstuvH7ArRxeb8fwT",
+          "name": "Hasta Aquí Llegué"
+        }
+      ]
+    },
+    {
       "name": "Beast",
       "showCount": 1,
       "shows": [
@@ -1404,6 +1448,26 @@
         {
           "id": "1QZCAbQuqpRUsrgPjiIhvy",
           "name": "Juventud Siniestra"
+        }
+      ]
+    },
+    {
+      "name": "Bed Bug Guru",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-11",
+          "venue": "Rickshaw Stop"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "7lS6WPvGvQPDsD7J9pxtxP",
+          "name": "Hazy"
+        },
+        {
+          "id": "6JLS4ThVX1uBpmM46v1Ry8",
+          "name": "Brand New"
         }
       ]
     },
@@ -1472,46 +1536,6 @@
         {
           "id": "4fFgpzgSkmn3wajioLBPOr",
           "name": "Mis Ojos Lloran Por Ti"
-        }
-      ]
-    },
-    {
-      "name": "Big Head",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-03",
-          "venue": "Gilman"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0cvCArAiYZcWg1v0DRCxFC",
-          "name": "Boom Boom"
-        },
-        {
-          "id": "59xrC6NUUNt24Lft63CjiD",
-          "name": "Bittersweet"
-        }
-      ]
-    },
-    {
-      "name": "Big Sandy & His Fly-Rite Boys",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-03",
-          "venue": "Ivy Room"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3veOm1JuHx16oeIj7VtCYT",
-          "name": "Chalk It Up to the Blues"
-        },
-        {
-          "id": "0S79tGPMwWVzYh177tm8P9",
-          "name": "It's Time!"
         }
       ]
     },
@@ -1692,6 +1716,26 @@
       ]
     },
     {
+      "name": "Buckethead",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-11",
+          "venue": "Golden State Theatre"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "04ArrVWOlhadUhKQ1X5wFG",
+          "name": "Welcome to Bucketheadland"
+        },
+        {
+          "id": "5VBwLOZDyDWInNYIUniuZG",
+          "name": "Soothsayer (Dedicated to Aunt Suzie)"
+        }
+      ]
+    },
+    {
       "name": "Buzzed Lightbeer",
       "showCount": 1,
       "shows": [
@@ -1828,66 +1872,6 @@
         {
           "id": "7dTPJ3wGBcLzAaMhJfY7Qd",
           "name": "Heavy Rain"
-        }
-      ]
-    },
-    {
-      "name": "Celedon",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-05",
-          "venue": "Back Water Arts"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "39pCrC5AA7xhJb98tqWDgb",
-          "name": "Cuatro Rosas"
-        },
-        {
-          "id": "6B3O4QGm4Nh4Ur1mCg9rvD",
-          "name": "Por Estar Adorandote"
-        }
-      ]
-    },
-    {
-      "name": "chad tepper",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-05",
-          "venue": "Catalyst"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "25pwdQBct8vZSri59hzR5E",
-          "name": "Do What I Want"
-        },
-        {
-          "id": "7CkeYEfGBL8SYAq63Z72oh",
-          "name": "I Wanna Be Your High"
-        }
-      ]
-    },
-    {
-      "name": "Chase Petra",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-06",
-          "venue": "Cornerstone"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4mXEWiBHTn9F7kbzKdN5ej",
-          "name": "Pacific"
-        },
-        {
-          "id": "7EXsQPTYSYhvRa6WG4dYZm",
-          "name": "Monet Issues"
         }
       ]
     }
