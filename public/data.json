@@ -1,82 +1,7 @@
 {
-  "updated": "2026-12-21T13:38:58.970626+00:00",
+  "updated": "2026-12-22T13:01:42.127848+00:00",
   "source": "https://jon.luini.com/thelist/date.html",
   "shows": [
-    {
-      "date": "2026-12-21",
-      "dayName": "mon",
-      "bands": [
-        {
-          "name": "Copeathetic",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Copeathetic"
-        },
-        {
-          "name": "Press On",
-          "spotifyUrl": "https://open.spotify.com/artist/4OgnLwyZeRpC3V0sMGbw84",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Press+On"
-        },
-        {
-          "name": "Odin KBR",
-          "spotifyUrl": "https://open.spotify.com/artist/2TsDfZ1mzOMD7fPvdJTlM0",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Odin+KBR"
-        },
-        {
-          "name": "Futue Kill",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Futue+Kill"
-        }
-      ],
-      "venue": {
-        "name": "Great American Music Hall",
-        "url": "club.html#great_american_music_hall"
-      },
-      "age": "all ages",
-      "doors": "4pm",
-      "show": "4pm",
-      "symbols": [],
-      "notes": "free /"
-    },
-    {
-      "date": "2026-12-21",
-      "dayName": "mon",
-      "bands": [
-        {
-          "name": "Voodoo Dolly (tribute)",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Voodoo+Dolly+(tribute)"
-        },
-        {
-          "name": "Cult Strange",
-          "spotifyUrl": "https://open.spotify.com/artist/6otbuCg3d1Ontz0ewnvMSY",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Cult+Strange"
-        },
-        {
-          "name": "Debased (tribute)",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Debased+(tribute)"
-        },
-        {
-          "name": "Debased (tribute)",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Debased+(tribute)"
-        },
-        {
-          "name": "Nove Vita",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Nove+Vita"
-        }
-      ],
-      "venue": {
-        "name": "Bottom of the Hill",
-        "url": "club.html#bottom_of_the_hill"
-      },
-      "price": "$20",
-      "doors": "7:30pm",
-      "show": "8pm",
-      "symbols": [],
-      "notes": "21+ /"
-    },
     {
       "date": "2026-12-22",
       "dayName": "tue",
@@ -913,6 +838,31 @@
       "dayName": "sun",
       "bands": [
         {
+          "name": "Petra",
+          "spotifyUrl": "https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Petra"
+        },
+        {
+          "name": "Cynic Cave",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cynic+Cave"
+        }
+      ],
+      "venue": {
+        "name": "Bric-A-Brac",
+        "url": "club.html#bric-a-brac"
+      },
+      "age": "all ages",
+      "doors": "8pm",
+      "show": null,
+      "symbols": [],
+      "notes": "free (comedy)"
+    },
+    {
+      "date": "2026-12-27",
+      "dayName": "sun",
+      "bands": [
+        {
           "name": "Jerry's Middle Finger",
           "spotifyUrl": null,
           "youtubeUrl": "https://www.youtube.com/results?search_query=Jerry's+Middle+Finger"
@@ -1091,6 +1041,78 @@
       "show": "8pm",
       "symbols": [],
       "notes": "21+ /"
+    },
+    {
+      "date": "2026-12-30",
+      "dayName": "wed",
+      "bands": [
+        {
+          "name": "Sailor Set Sail",
+          "spotifyUrl": "https://open.spotify.com/artist/7aQP7H4DZQ4GSFwyqsaAJv",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sailor+Set+Sail"
+        },
+        {
+          "name": "No Leaders Please",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=No+Leaders+Please"
+        },
+        {
+          "name": "Paper Cranes",
+          "spotifyUrl": "https://open.spotify.com/artist/5YZSzTjciJAaAek3ujVhpc",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Paper+Cranes"
+        },
+        {
+          "name": "Carmen Sixteen",
+          "spotifyUrl": "https://open.spotify.com/artist/4Tl8rOwNencuTdJaZFLjlQ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Carmen+Sixteen"
+        }
+      ],
+      "venue": {
+        "name": "Sakura",
+        "url": "club.html#sakura"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "6pm",
+      "show": "6:30pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-30",
+      "dayName": "wed",
+      "bands": [
+        {
+          "name": "Sailor Set Sail",
+          "spotifyUrl": "https://open.spotify.com/artist/7aQP7H4DZQ4GSFwyqsaAJv",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sailor+Set+Sail"
+        },
+        {
+          "name": "No Leaders Please",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=No+Leaders+Please"
+        },
+        {
+          "name": "Paper Cranes",
+          "spotifyUrl": "https://open.spotify.com/artist/5YZSzTjciJAaAek3ujVhpc",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Paper+Cranes"
+        },
+        {
+          "name": "Carmen Sixteen",
+          "spotifyUrl": "https://open.spotify.com/artist/4Tl8rOwNencuTdJaZFLjlQ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Carmen+Sixteen"
+        }
+      ],
+      "venue": {
+        "name": "Beauty Supply above Tay Ho",
+        "url": "club.html#beauty_supply_above_tay_ho"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "6pm",
+      "show": "6:30pm",
+      "symbols": [],
+      "notes": "/"
     },
     {
       "date": "2026-12-30",
@@ -1409,6 +1431,51 @@
       "show": "10pm",
       "symbols": [],
       "notes": "/"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Daly Rose",
+          "spotifyUrl": "https://open.spotify.com/artist/7i3kD2ZevBC6U2Y1WNJ4OE",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Daly+Rose"
+        },
+        {
+          "name": "Corncob Of Midwestland",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Corncob+Of+Midwestland"
+        },
+        {
+          "name": "Ash Bricky",
+          "spotifyUrl": "https://open.spotify.com/artist/6SQWmjCEBZuBaq5Pt9kZNe",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ash+Bricky"
+        },
+        {
+          "name": "Not Thomas Edison",
+          "spotifyUrl": "https://open.spotify.com/artist/0oX4LClgkzXDlzutMfvS0q",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Not+Thomas+Edison"
+        },
+        {
+          "name": "Sincerly Yours",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sincerly+Yours"
+        },
+        {
+          "name": "CJ Lawrence",
+          "spotifyUrl": "https://open.spotify.com/artist/0GvoQyZ8YkgcOuKnzJaaqN",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=CJ+Lawrence"
+        }
+      ],
+      "venue": {
+        "name": "Meadow",
+        "url": "club.html#meadow"
+      },
+      "age": "all ages",
+      "doors": "6:30pm",
+      "show": "7pm",
+      "symbols": [],
+      "notes": "free / (message bands for location)"
     },
     {
       "date": "2026-12-31",
@@ -1807,6 +1874,46 @@
       "dayName": "thu",
       "bands": [
         {
+          "name": "Insoms",
+          "spotifyUrl": "https://open.spotify.com/artist/4hDGEx83QOAoqfk1k0b3US",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Insoms"
+        },
+        {
+          "name": "Mildred",
+          "spotifyUrl": "https://open.spotify.com/artist/7lbrnX0ng1Il12RdEU1Ohu",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mildred"
+        },
+        {
+          "name": "Level Drop",
+          "spotifyUrl": "https://open.spotify.com/artist/4QltMgbCsBjC51An4i0nBx",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Level+Drop"
+        },
+        {
+          "name": "Space Bears",
+          "spotifyUrl": "https://open.spotify.com/artist/6urkjFUF9oiZ3rMOghO2Fn",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Space+Bears"
+        },
+        {
+          "name": "Mommy Mommy",
+          "spotifyUrl": "https://open.spotify.com/artist/1cZJetf4bkK5CE3VeU18h0",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mommy+Mommy"
+        }
+      ],
+      "venue": {
+        "name": "somewhere",
+        "url": "club.html#somewhere"
+      },
+      "age": "all ages",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "free (message bands for location)"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "thu",
+      "bands": [
+        {
           "name": "The Emo Night Tour",
           "spotifyUrl": null,
           "youtubeUrl": "https://www.youtube.com/results?search_query=The+Emo+Night+Tour"
@@ -1937,6 +2044,61 @@
       "notes": "21+"
     },
     {
+      "date": "2026-12-01",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Till Failure",
+          "spotifyUrl": "https://open.spotify.com/artist/2scBmMM8fajg9kxK0JEszF",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Till+Failure"
+        },
+        {
+          "name": "Bonds Of Torture",
+          "spotifyUrl": "https://open.spotify.com/artist/6XRwAlAb6WAN9IWhQascAh",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bonds+Of+Torture"
+        },
+        {
+          "name": "Death Blow",
+          "spotifyUrl": "https://open.spotify.com/artist/1vnLJSlnjoapoAcac8zOMl",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Death+Blow"
+        },
+        {
+          "name": "Off Top",
+          "spotifyUrl": "https://open.spotify.com/artist/2EkCbvLgEkaVCsie6LIEoF",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Off+Top"
+        },
+        {
+          "name": "On A War Path",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=On+A+War+Path"
+        },
+        {
+          "name": "Manos De Fierro",
+          "spotifyUrl": "https://open.spotify.com/artist/0bZA9B70mJo7uI0sG8EJmV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Manos+de+Fierro"
+        },
+        {
+          "name": "Four Winds Away",
+          "spotifyUrl": "https://open.spotify.com/artist/0JjSh6aJ3kY5laTj4K7jmd",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Four+Winds+Away"
+        },
+        {
+          "name": "Fentanyl",
+          "spotifyUrl": "https://open.spotify.com/artist/6ymyFsvAhvTJTgOqlFaiGb",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Fentanyl"
+        }
+      ],
+      "venue": {
+        "name": "somewhere",
+        "url": "club.html#somewhere"
+      },
+      "age": "all ages",
+      "doors": "6pm",
+      "show": null,
+      "symbols": [],
+      "notes": "free (message bands for location)"
+    },
+    {
       "date": "2026-12-02",
       "dayName": "sat",
       "bands": [
@@ -2037,6 +2199,122 @@
       "dayName": "sat",
       "bands": [
         {
+          "name": "Gallery (LA)",
+          "spotifyUrl": "https://open.spotify.com/artist/12CtYVLxLgcTJAm8heq9Q3",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Gallery+(LA)"
+        },
+        {
+          "name": "Bawrao",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bawrao"
+        },
+        {
+          "name": "Phthalo",
+          "spotifyUrl": "https://open.spotify.com/artist/1xDxKlmlIESJ3LRcK2lTbU",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Phthalo"
+        },
+        {
+          "name": "Viola Swamp",
+          "spotifyUrl": "https://open.spotify.com/artist/0pW1fNTYuTQEwZqtiBsLWv",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Viola+Swamp"
+        },
+        {
+          "name": "i forgot",
+          "spotifyUrl": "https://open.spotify.com/artist/296KZEUajybXnJjIR7oA1I",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=I+FOrgot"
+        }
+      ],
+      "venue": {
+        "name": "Beauty Supply above Tay Ho",
+        "url": "club.html#beauty_supply_above_tay_ho"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "6pm",
+      "show": null,
+      "symbols": []
+    },
+    {
+      "date": "2026-12-02",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Bitchfit",
+          "spotifyUrl": "https://open.spotify.com/artist/5mstVbzCx6gT6quWJCUogv",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bitchfit"
+        },
+        {
+          "name": "Madrona",
+          "spotifyUrl": "https://open.spotify.com/artist/41EwtvYxfeMoUdqIzbcq2E",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Madrona"
+        },
+        {
+          "name": "Pink 40",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Pink+40"
+        },
+        {
+          "name": "Nipslip",
+          "spotifyUrl": "https://open.spotify.com/artist/4CRdBoV7SYa1ygPrwsxmX2",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Nipslip"
+        }
+      ],
+      "venue": {
+        "name": "Stay Gold Deli",
+        "url": "club.html#stay_gold_deli"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "5:30pm",
+      "show": "6pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-02",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Sundale",
+          "spotifyUrl": "https://open.spotify.com/artist/3LFFYvQWGZPeQPOJcqKXfi",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sundale"
+        },
+        {
+          "name": "icaricia",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=icaricia"
+        },
+        {
+          "name": "sobeit",
+          "spotifyUrl": "https://open.spotify.com/artist/2jBr55dMjv6OjYRBskjNoS",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=sobeit"
+        },
+        {
+          "name": "Death Creation",
+          "spotifyUrl": "https://open.spotify.com/artist/47fw3yXM0BeFB24iQHReoY",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Death+Creation"
+        },
+        {
+          "name": "Commute",
+          "spotifyUrl": "https://open.spotify.com/artist/2FEdyVgGMSclOsYJ4wAQUY",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Commute"
+        }
+      ],
+      "venue": {
+        "name": "a house",
+        "url": "club.html#a_house"
+      },
+      "age": "all ages",
+      "doors": "4:30pm",
+      "show": "5pm",
+      "symbols": [],
+      "notes": "free / (message bands for location)"
+    },
+    {
+      "date": "2026-12-02",
+      "dayName": "sat",
+      "bands": [
+        {
           "name": "Shaheri",
           "spotifyUrl": "https://open.spotify.com/artist/4Nt4WW1N7HJls6I2WdLeq8",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Shaheri"
@@ -2115,6 +2393,37 @@
       "symbols": [
         "@"
       ],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-02",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Her Devotion",
+          "spotifyUrl": "https://open.spotify.com/artist/03OXiYJ3clKcB5HBC1KA2M",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Her+Devotion"
+        },
+        {
+          "name": "Mox",
+          "spotifyUrl": "https://open.spotify.com/artist/4AGwPDdh1y8hochNzHy5HC",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mox"
+        },
+        {
+          "name": "Crosswords",
+          "spotifyUrl": "https://open.spotify.com/artist/02fZVvdUXyPLSOjnPhX2oU",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Crosswords"
+        }
+      ],
+      "venue": {
+        "name": "4-Star Theater",
+        "url": "club.html#4-star_theater"
+      },
+      "age": "all ages",
+      "price": "$15/",
+      "doors": "7pm",
+      "show": "8pm",
+      "symbols": [],
       "notes": "/"
     },
     {
@@ -2207,6 +2516,47 @@
       "dayName": "sun",
       "bands": [
         {
+          "name": "A Dolls Demise",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=A+Dolls+Demise"
+        },
+        {
+          "name": "Mugslug",
+          "spotifyUrl": "https://open.spotify.com/artist/57SUgbNdJnzId6zIIBNOgO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mugslug"
+        },
+        {
+          "name": "Jaded Justice",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jaded+Justice"
+        },
+        {
+          "name": "Ledas Revenge",
+          "spotifyUrl": "https://open.spotify.com/artist/5I4e1iEdyMgsuFalvwgUmb",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ledas+Revenge"
+        },
+        {
+          "name": "Madrona",
+          "spotifyUrl": "https://open.spotify.com/artist/41EwtvYxfeMoUdqIzbcq2E",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Madrona"
+        }
+      ],
+      "venue": {
+        "name": "Stay Gold Deli",
+        "url": "club.html#stay_gold_deli"
+      },
+      "age": "all ages",
+      "price": "$15",
+      "doors": "5:30pm",
+      "show": "6pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-03",
+      "dayName": "sun",
+      "bands": [
+        {
           "name": "Lord Huron",
           "spotifyUrl": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Lord+Huron"
@@ -2248,6 +2598,70 @@
       "show": "4pm",
       "symbols": [],
       "notes": "21+ /"
+    },
+    {
+      "date": "2026-12-03",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Princess520",
+          "spotifyUrl": "https://open.spotify.com/artist/5QEltPS4fVoWISWiUBrXh8",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Princess520"
+        },
+        {
+          "name": "Model Plane Hijack",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Model+Plane+Hijack"
+        },
+        {
+          "name": "Quedronol",
+          "spotifyUrl": "https://open.spotify.com/artist/6HNPwTAPT2teyY43GsJBBB",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Quedronol"
+        },
+        {
+          "name": "Hits1",
+          "spotifyUrl": "https://open.spotify.com/artist/4NLi6XgG6pXq5b16PXJHw1",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Hits1"
+        }
+      ],
+      "venue": {
+        "name": "Mercury Cafe",
+        "url": "club.html#mercury_cafe"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "7pm",
+      "show": null,
+      "symbols": []
+    },
+    {
+      "date": "2026-12-03",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Slider",
+          "spotifyUrl": "https://open.spotify.com/artist/47XRL63LCDh1LkOq7W69WA",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Slider"
+        },
+        {
+          "name": "Stain Coalition",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Stain+Coalition"
+        },
+        {
+          "name": "$10 Cash Reward",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=$10+Cash+Reward"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+ free"
     },
     {
       "date": "2026-12-03",
@@ -2369,6 +2783,36 @@
       "notes": "/"
     },
     {
+      "date": "2026-12-06",
+      "dayName": "wed",
+      "bands": [
+        {
+          "name": "Swanblood",
+          "spotifyUrl": "https://open.spotify.com/artist/3j6XnRTB8PWf2STixk449s",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Swanblood"
+        },
+        {
+          "name": "Fear Of Horses",
+          "spotifyUrl": "https://open.spotify.com/artist/7xOHTpszt5y2zxI4t6AHLP",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Fear+Of+Horses"
+        },
+        {
+          "name": "Vetch",
+          "spotifyUrl": "https://open.spotify.com/artist/1HKHhSEwe3XcjVgJjPPCDG",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Vetch"
+        }
+      ],
+      "venue": {
+        "name": "Subrosa Community Space",
+        "url": "club.html#subrosa_community_space"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "6pm",
+      "show": null,
+      "symbols": []
+    },
+    {
       "date": "2026-12-07",
       "dayName": "thu",
       "bands": [
@@ -2403,6 +2847,49 @@
       "show": null,
       "symbols": [],
       "notes": "(new band night)"
+    },
+    {
+      "date": "2026-12-07",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Clay Birds",
+          "spotifyUrl": "https://open.spotify.com/artist/0D88sHQmeQ6cO4kBTbzAri",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Clay+Birds"
+        },
+        {
+          "name": "Fear Of Horses",
+          "spotifyUrl": "https://open.spotify.com/artist/7xOHTpszt5y2zxI4t6AHLP",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Fear+Of+Horses"
+        },
+        {
+          "name": "Screenshot",
+          "spotifyUrl": "https://open.spotify.com/artist/3sZuMvg1pgwnX3HMLmeBwz",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Screenshot"
+        },
+        {
+          "name": "Eulalia",
+          "spotifyUrl": "https://open.spotify.com/artist/6IbrK4E1B764YFg3AJkZXA",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Eulalia"
+        },
+        {
+          "name": "Paper Cranes",
+          "spotifyUrl": "https://open.spotify.com/artist/5YZSzTjciJAaAek3ujVhpc",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Paper+Cranes"
+        }
+      ],
+      "venue": {
+        "name": "Stay Gold Deli",
+        "url": "club.html#stay_gold_deli"
+      },
+      "age": "all ages",
+      "price": "$15",
+      "doors": "5:30pm",
+      "show": null,
+      "symbols": [
+        "@"
+      ],
+      "notes": "(Bucky Fazine V5 Release)"
     },
     {
       "date": "2026-12-07",
@@ -2514,6 +3001,35 @@
       "show": "8pm",
       "symbols": [],
       "notes": "18+ /"
+    },
+    {
+      "date": "2026-12-07",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Bad Decade",
+          "spotifyUrl": "https://open.spotify.com/artist/35oHRFY2uHlGs04lJWx9CF",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bad+Decade"
+        },
+        {
+          "name": "Chess",
+          "spotifyUrl": "https://open.spotify.com/artist/6gfwuJdi9Bk7s41QgLAxiW",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Chess"
+        },
+        {
+          "name": "Kim Font",
+          "spotifyUrl": "https://open.spotify.com/artist/1PUCxgIrwHfuYbeaPoyocu",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Kim+Font"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "doors": "8pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+ free"
     },
     {
       "date": "2026-12-08",
@@ -3151,16 +3667,21 @@
           "name": "Bay City Shakers (record release)",
           "spotifyUrl": null,
           "youtubeUrl": "https://www.youtube.com/results?search_query=Bay+City+Shakers+(record+release)"
+        },
+        {
+          "name": "SUA",
+          "spotifyUrl": "https://open.spotify.com/artist/55ocBv5fLgTgEXvxCulm9s",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=SUA"
         }
       ],
       "venue": {
         "name": "Kilowatt",
         "url": "club.html#kilowatt"
       },
-      "doors": "3pm",
-      "show": "6pm",
+      "doors": "1pm",
+      "show": "3pm",
       "symbols": [],
-      "notes": "21+ free til"
+      "notes": "21+ free doors (flier shows -)"
     },
     {
       "date": "2026-12-09",
@@ -3501,6 +4022,78 @@
       "show": "6pm",
       "symbols": [],
       "notes": "/"
+    },
+    {
+      "date": "2026-12-10",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Church Of The Dead",
+          "spotifyUrl": "https://open.spotify.com/artist/0fVDCERT1bJyMJlsRg6lyi",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Church+Of+The+Dead"
+        },
+        {
+          "name": "Ghost Alive",
+          "spotifyUrl": "https://open.spotify.com/artist/1Uaf4bHIOeh1tTM1jibrQ6",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ghost+Alive"
+        },
+        {
+          "name": "Buyer",
+          "spotifyUrl": "https://open.spotify.com/artist/3xl8Gk7AszFwtV0BMW0Q0J",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Buyer"
+        },
+        {
+          "name": "Met AI",
+          "spotifyUrl": "https://open.spotify.com/artist/6E7uiVPFUtGZKZO5jogJ4F",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Met+AI"
+        },
+        {
+          "name": "dj Fuzz",
+          "spotifyUrl": "https://open.spotify.com/artist/1YfTLG8X1AGBhEuUegQJrb",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Fuzz"
+        },
+        {
+          "name": "dj Thor",
+          "spotifyUrl": "https://open.spotify.com/artist/6qRaqWbYsQP2zLbvOhG6mT",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Thor"
+        }
+      ],
+      "venue": {
+        "name": "Rite Spot Cafe",
+        "url": "club.html#rite_spot_cafe"
+      },
+      "doors": "4pm",
+      "show": null,
+      "symbols": []
+    },
+    {
+      "date": "2026-12-10",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Spongebath",
+          "spotifyUrl": "https://open.spotify.com/artist/0ixw6gFM1ITvxvNXNxAbv3",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Spongebath"
+        },
+        {
+          "name": "Electric Machine Gun Tits",
+          "spotifyUrl": "https://open.spotify.com/artist/5xcIZhOSDxIhFkuC0BinBg",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Electric+Machine+Gun+Tits"
+        },
+        {
+          "name": "Ajar",
+          "spotifyUrl": "https://open.spotify.com/artist/46OlTXwi8hanoxXHTE7E5z",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ajar"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+ free"
     },
     {
       "date": "2026-12-10",
@@ -4002,6 +4595,35 @@
       "dayName": "thu",
       "bands": [
         {
+          "name": "Blu Egyptian",
+          "spotifyUrl": "https://open.spotify.com/artist/3IW8WBsi0vGrcdMNsXS6Bi",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Blu+Egyptian"
+        },
+        {
+          "name": "Pabsy",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Pabsy"
+        },
+        {
+          "name": "Airplug",
+          "spotifyUrl": "https://open.spotify.com/artist/3Pr7KK8nHA1lAS1p2ndFpP",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Airplug"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+ free"
+    },
+    {
+      "date": "2026-12-14",
+      "dayName": "thu",
+      "bands": [
+        {
           "name": "Peter Antoniou",
           "spotifyUrl": "https://open.spotify.com/artist/2dN9MnhJcYgMLoXorrnKGn",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Peter+Antoniou"
@@ -4143,6 +4765,37 @@
       "show": "7pm",
       "symbols": [],
       "notes": "21+ - /"
+    },
+    {
+      "date": "2026-12-15",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Pinfall",
+          "spotifyUrl": "https://open.spotify.com/artist/05byF0KlSjWQxBP6luTdvM",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Pinfall"
+        },
+        {
+          "name": "Heroic Dose",
+          "spotifyUrl": "https://open.spotify.com/artist/55cwzGJ7U8LrsMptP70w2I",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Heroic+Dose"
+        },
+        {
+          "name": "Go Away Robot",
+          "spotifyUrl": "https://open.spotify.com/artist/4Si1LIGUJnCfr8qRnAOUSn",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Go+Away+Robot"
+        }
+      ],
+      "venue": {
+        "name": "Stay Gold Deli",
+        "url": "club.html#stay_gold_deli"
+      },
+      "age": "all ages",
+      "price": "$12",
+      "doors": "6pm",
+      "show": "7pm",
+      "symbols": [],
+      "notes": "/"
     },
     {
       "date": "2026-12-15",
@@ -4570,6 +5223,36 @@
       "notes": "16 with adult) - /"
     },
     {
+      "date": "2026-12-15",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Grooblen",
+          "spotifyUrl": "https://open.spotify.com/artist/2iqxgVIMPVlzqf5zeXXSmp",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Grooblen"
+        },
+        {
+          "name": "Trianna And The Heavy Hitters",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Trianna+And+The+Heavy+Hitters"
+        },
+        {
+          "name": "Marinero",
+          "spotifyUrl": "https://open.spotify.com/artist/2meziLJDOGbviBEKWRHXwt",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Marinero"
+        }
+      ],
+      "venue": {
+        "name": "Woodhouse Brewing",
+        "url": "club.html#woodhouse_brewing"
+      },
+      "price": "$10",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
       "date": "2026-12-16",
       "dayName": "sat",
       "bands": [
@@ -4623,6 +5306,37 @@
       "symbols": [
         "@"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Grooblen",
+          "spotifyUrl": "https://open.spotify.com/artist/2iqxgVIMPVlzqf5zeXXSmp",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Grooblen"
+        },
+        {
+          "name": "Healing Potpourri",
+          "spotifyUrl": "https://open.spotify.com/artist/7DORj3eYMlPwqbRZ4StSmQ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Healing+Potpourri"
+        },
+        {
+          "name": "Marinero",
+          "spotifyUrl": "https://open.spotify.com/artist/2meziLJDOGbviBEKWRHXwt",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Marinero"
+        }
+      ],
+      "venue": {
+        "name": "Santa Recording",
+        "url": "club.html#santa_recording"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "7pm",
+      "show": "8pm",
+      "symbols": [],
+      "notes": "/"
     },
     {
       "date": "2026-12-16",
@@ -4966,20 +5680,29 @@
       "dayName": "sat",
       "bands": [
         {
-          "name": "Amigo World Guitar Show",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Amigo+World+Guitar+Show"
+          "name": "Maxwell Oaks",
+          "spotifyUrl": "https://open.spotify.com/artist/0Rtu7I23v5vbwEmf07yIhD",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Maxwell+Oaks"
+        },
+        {
+          "name": "Sam Hirst",
+          "spotifyUrl": "https://open.spotify.com/artist/6Ux8eUF6uIb7Mr6yHX4n26",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sam+Hirst"
+        },
+        {
+          "name": "Ghost City",
+          "spotifyUrl": "https://open.spotify.com/artist/6cD8bO5ylH8FlE3IGqDXfQ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ghost+City"
         }
       ],
       "venue": {
-        "name": "Marin Exhibit Hall",
-        "url": "club.html#marin_exhibit_hall"
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
       },
-      "age": "all ages",
-      "price": "$25",
-      "doors": "10am",
+      "doors": "1pm",
       "show": null,
-      "symbols": []
+      "symbols": [],
+      "notes": "21+ free"
     },
     {
       "date": "2026-12-16",
@@ -5041,6 +5764,26 @@
       "show": "7pm",
       "symbols": [],
       "notes": "21+ / and /"
+    },
+    {
+      "date": "2026-12-16",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Amigo World Guitar Show",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Amigo+World+Guitar+Show"
+        }
+      ],
+      "venue": {
+        "name": "Marin Exhibit Hall",
+        "url": "club.html#marin_exhibit_hall"
+      },
+      "age": "all ages",
+      "price": "$25",
+      "doors": "10am",
+      "show": null,
+      "symbols": []
     },
     {
       "date": "2026-12-16",
@@ -5352,6 +6095,34 @@
       "dayName": "sun",
       "bands": [
         {
+          "name": "Vampires Everywhere",
+          "spotifyUrl": "https://open.spotify.com/artist/2RJ0cQlHOmiZ7JuHBwgUbV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Vampires+Everywhere"
+        },
+        {
+          "name": "Foxcult",
+          "spotifyUrl": "https://open.spotify.com/artist/7L6kMvKSw3xxrjQjkHxTVO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Foxcult"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$17/",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-17",
+      "dayName": "sun",
+      "bands": [
+        {
           "name": "STS9 (rave spell set)",
           "spotifyUrl": null,
           "youtubeUrl": "https://www.youtube.com/results?search_query=STS9+(rave+spell+set)"
@@ -5491,6 +6262,56 @@
       "dayName": "wed",
       "bands": [
         {
+          "name": "Ghost Town Gospel",
+          "spotifyUrl": "https://open.spotify.com/artist/09i3xjUbGr0z5jLWQeb4e9",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ghost+Town+Gospel"
+        },
+        {
+          "name": "Niteshades",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Niteshades"
+        },
+        {
+          "name": "Greg Rekus",
+          "spotifyUrl": "https://open.spotify.com/artist/3Ba5FnkAFCGoMZXOMeG1yp",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Greg+Rekus"
+        },
+        {
+          "name": "Vanessa Jean",
+          "spotifyUrl": "https://open.spotify.com/artist/5fdg0BeTSoShWcHLCGoO6G",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Vanessa+Jean"
+        },
+        {
+          "name": "Speckman",
+          "spotifyUrl": "https://open.spotify.com/artist/6HMaWR5x7y2AYCWydAipj7",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Speckman"
+        },
+        {
+          "name": "Micah Schnable",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Micah+Schnable"
+        },
+        {
+          "name": "Say Jen",
+          "spotifyUrl": "https://open.spotify.com/artist/1I4U7gEdB8lpqIPSnwpZcR",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Say+Jen"
+        }
+      ],
+      "venue": {
+        "name": "Planetarium",
+        "url": "club.html#planetarium"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "7pm",
+      "show": null,
+      "symbols": []
+    },
+    {
+      "date": "2026-12-20",
+      "dayName": "wed",
+      "bands": [
+        {
           "name": "Bow And Arrow",
           "spotifyUrl": "https://open.spotify.com/artist/6ibOCKTIE2ZAnZY6XFwqT8",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Bow+And+Arrow"
@@ -5605,6 +6426,62 @@
       "show": "8pm",
       "symbols": [],
       "notes": "/"
+    },
+    {
+      "date": "2026-12-20",
+      "dayName": "wed",
+      "bands": [
+        {
+          "name": "Andi",
+          "spotifyUrl": "https://open.spotify.com/artist/1gtR0bQlYgOMoGHRaYDZar",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Andi"
+        },
+        {
+          "name": "Kendal",
+          "spotifyUrl": "https://open.spotify.com/artist/5zQwZPNGRO0lIB0FBFjqpJ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Kendal"
+        },
+        {
+          "name": "Tony Price",
+          "spotifyUrl": "https://open.spotify.com/artist/13FwYBJi5QZBzMviOfy7wg",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tony+Price"
+        }
+      ],
+      "venue": {
+        "name": "Rickshaw Stop",
+        "url": "club.html#rickshaw_stop"
+      },
+      "age": "all ages",
+      "price": "$20/",
+      "doors": "8pm",
+      "show": "9pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-20",
+      "dayName": "wed",
+      "bands": [
+        {
+          "name": "Escape From The Zoo",
+          "spotifyUrl": "https://open.spotify.com/artist/1kaJf2YdbX5rWUQLTAHhwd",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Escape+from+the+ZOO"
+        },
+        {
+          "name": "Hemmed Up",
+          "spotifyUrl": "https://open.spotify.com/artist/0WBinbmVVh5707FUlQ4nAC",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Hemmed+Up"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$15.66",
+      "doors": "8pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2026-12-21",
@@ -5784,9 +6661,9 @@
           "youtubeUrl": "https://www.youtube.com/results?search_query=Heartless+Folk"
         },
         {
-          "name": "Greg Grekus And The Inside Job",
+          "name": "Greg Grekus (acoustic)",
           "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Greg+Grekus+And+The+Inside+Job"
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Greg+Grekus+(acoustic)"
         },
         {
           "name": "Run Your Pockets",
@@ -5794,9 +6671,9 @@
           "youtubeUrl": "https://www.youtube.com/results?search_query=Run+Your+Pockets"
         },
         {
-          "name": "Televised Corruption",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Televised+Corruption"
+          "name": "Dead River Rebels",
+          "spotifyUrl": "https://open.spotify.com/artist/7iBlhRqo726ZWW4mweFZ2O",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dead+River+Rebels"
         }
       ],
       "venue": {
@@ -5828,6 +6705,36 @@
       "show": "8pm",
       "symbols": [],
       "notes": "21+ /"
+    },
+    {
+      "date": "2026-12-21",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "Alan Onymous (album release)",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Alan+Onymous+(album+release)"
+        },
+        {
+          "name": "Overgrwn",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Overgrwn"
+        },
+        {
+          "name": "Xerish",
+          "spotifyUrl": "https://open.spotify.com/artist/2tXccFhEAKc0h3eGr4STtx",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Xerish"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$22.46",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2026-12-21",
@@ -5885,6 +6792,41 @@
       "symbols": [
         "@"
       ],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-22",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Calling The Skies",
+          "spotifyUrl": "https://open.spotify.com/artist/3UF6q2g0kzozMztQKAFzug",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Calling+The+Skies"
+        },
+        {
+          "name": "Smiling Vagrants",
+          "spotifyUrl": "https://open.spotify.com/artist/69vJitvLcTVS3tseUyj37x",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Smiling+Vagrants"
+        },
+        {
+          "name": "Emergency Broadcast System",
+          "spotifyUrl": "https://open.spotify.com/artist/6tGavMPAfjh0cbHbhxx37G",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Emergency+Broadcast+System"
+        },
+        {
+          "name": "Halibut Head",
+          "spotifyUrl": "https://open.spotify.com/artist/15bMKGLkkArbXe4ra7ZLO8",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Halibut+Head"
+        }
+      ],
+      "venue": {
+        "name": "Stay Gold Deli",
+        "url": "club.html#stay_gold_deli"
+      },
+      "age": "all ages",
+      "doors": "6pm",
+      "show": "6:30pm",
+      "symbols": [],
       "notes": "/"
     },
     {
@@ -6089,6 +7031,119 @@
       "dayName": "fri",
       "bands": [
         {
+          "name": "Black Flag (Max Zanelly",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Black+Flag+(Max+Zanelly"
+        },
+        {
+          "name": "David Rodriguez",
+          "spotifyUrl": "https://open.spotify.com/artist/2xRKbuVmh66S2p5T3vwzNT",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=David+Rodriguez"
+        },
+        {
+          "name": "Bryce Weston",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bryce+Weston"
+        },
+        {
+          "name": "Greg Ginn)",
+          "spotifyUrl": "https://open.spotify.com/artist/1iuRC5TebV2XR2h2xuW6h4",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Greg+Ginn)"
+        },
+        {
+          "name": "dj Omar",
+          "spotifyUrl": "https://open.spotify.com/artist/5Awtf2l37DiEHZXpyfpkSZ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Omar"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$31/",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
+    },
+    {
+      "date": "2026-12-22",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Scunthorpe Yobs",
+          "spotifyUrl": "https://open.spotify.com/artist/7N0BKskbDzev4BZO3UQ46N",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Scunthorpe+Yobs"
+        },
+        {
+          "name": "Lost Glory",
+          "spotifyUrl": "https://open.spotify.com/artist/5M8TeZsPBKbjDYdg1Oqq93",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Lost+Glory"
+        },
+        {
+          "name": "Brigata Vendetta",
+          "spotifyUrl": "https://open.spotify.com/artist/5l703askotP1scHw4xQPBg",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Brigata+Vendetta"
+        },
+        {
+          "name": "Direct Generation",
+          "spotifyUrl": "https://open.spotify.com/artist/0ESRlC3eNXclt2poSfjfGJ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Direct+Generation"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$13.39",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2026-12-22",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Chime School",
+          "spotifyUrl": "https://open.spotify.com/artist/4GBgN14vJ7UQYUebQk0hJa",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Chime+School"
+        },
+        {
+          "name": "Wayne Faler",
+          "spotifyUrl": "https://open.spotify.com/artist/24N6R0qaurFs1tPoJRafsI",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Wayne+Faler"
+        },
+        {
+          "name": "Taste",
+          "spotifyUrl": "https://open.spotify.com/artist/1ii6e2pv8VIRwnTER71rMl",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Taste"
+        },
+        {
+          "name": "dj Jess B",
+          "spotifyUrl": "https://open.spotify.com/artist/4nJ0U01BEwwGvlvcg3rpiN",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Jess+B"
+        }
+      ],
+      "venue": {
+        "name": "Makeout Room",
+        "url": "club.html#makeout_room"
+      },
+      "price": "$15",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2026-12-22",
+      "dayName": "fri",
+      "bands": [
+        {
           "name": "Redwood Chrome",
           "spotifyUrl": "https://open.spotify.com/artist/5rus8IUttpIj6JS9gnHBhC",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Redwood+Chrome"
@@ -6162,6 +7217,42 @@
         "@"
       ],
       "notes": "/ $"
+    },
+    {
+      "date": "2026-12-23",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Frolic",
+          "spotifyUrl": "https://open.spotify.com/artist/6RVa6tDMNIXmCvtcT6QCue",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Frolic"
+        },
+        {
+          "name": "Aggravated Assault",
+          "spotifyUrl": "https://open.spotify.com/artist/4dDo05cuqVcdEl86ihW8BQ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Aggravated+Assault"
+        },
+        {
+          "name": "Zombie Holocaust",
+          "spotifyUrl": "https://open.spotify.com/artist/6Jt0omELHgb7gD49ikqCUh",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Zombie+Holocaust"
+        },
+        {
+          "name": "Braintooth",
+          "spotifyUrl": "https://open.spotify.com/artist/4DHDqzHMuLxSXLkUiQVb6E",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Braintooth"
+        }
+      ],
+      "venue": {
+        "name": "No Label Gallery",
+        "url": "club.html#no_label_gallery"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [],
+      "notes": "/"
     },
     {
       "date": "2026-12-23",
@@ -6395,6 +7486,37 @@
       "dayName": "sat",
       "bands": [
         {
+          "name": "Bloodflowers",
+          "spotifyUrl": "https://open.spotify.com/artist/52tMhNGu9adffHbzGNfHIL",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bloodflowers"
+        },
+        {
+          "name": "Generation Idol",
+          "spotifyUrl": "https://open.spotify.com/artist/1inWec2E2UgfzMAhwjgTXe",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Generation+Idol"
+        },
+        {
+          "name": "Hyaena",
+          "spotifyUrl": "https://open.spotify.com/artist/5TrwaXmjTp1RH9B2OP9F6L",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Hyaena"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$25/",
+      "doors": "6pm",
+      "show": "6:30pm",
+      "symbols": [],
+      "notes": "/ (80s tribute night)"
+    },
+    {
+      "date": "2026-12-23",
+      "dayName": "sat",
+      "bands": [
+        {
           "name": "Tape B",
           "spotifyUrl": "https://open.spotify.com/artist/5NMwoStnfHT4LdETlJSwDT",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Tape+B"
@@ -6431,6 +7553,31 @@
         "#"
       ],
       "notes": "18+"
+    },
+    {
+      "date": "2026-12-23",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Emo Nite",
+          "spotifyUrl": "https://open.spotify.com/artist/5yLt3AwPEISSiNTpdDPbDU",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Emo+Nite"
+        },
+        {
+          "name": "dj Calling The Skies",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Calling+The+Skies"
+        }
+      ],
+      "venue": {
+        "name": "Rickshaw Stop",
+        "url": "club.html#rickshaw_stop"
+      },
+      "price": "$20/",
+      "doors": "9pm",
+      "show": "9pm",
+      "symbols": [],
+      "notes": "21+ /"
     },
     {
       "date": "2026-12-23",
@@ -6494,6 +7641,74 @@
       "show": "8pm",
       "symbols": [],
       "notes": "21+ /"
+    },
+    {
+      "date": "2026-12-23",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Blivet",
+          "spotifyUrl": "https://open.spotify.com/artist/4dkaUfd2EPLOpP3BOp9VuJ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Blivet"
+        },
+        {
+          "name": "Phthalo",
+          "spotifyUrl": "https://open.spotify.com/artist/1xDxKlmlIESJ3LRcK2lTbU",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Phthalo"
+        },
+        {
+          "name": "The Beauty In Death",
+          "spotifyUrl": "https://open.spotify.com/artist/6FFNrT35e3o3tgOlDanACj",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Beauty+In+Death"
+        },
+        {
+          "name": "Misery Cult",
+          "spotifyUrl": "https://open.spotify.com/artist/2xLA3ATu3jAJscPACCSHZG",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Misery+Cult"
+        },
+        {
+          "name": "Secret Society",
+          "spotifyUrl": "https://open.spotify.com/artist/2TruAj0dhlAVjzLZMFD6My",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Secret+Society"
+        },
+        {
+          "name": "I Forgot",
+          "spotifyUrl": "https://open.spotify.com/artist/296KZEUajybXnJjIR7oA1I",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=I+FOrgot"
+        },
+        {
+          "name": "Sewn",
+          "spotifyUrl": "https://open.spotify.com/artist/2z56wXBdM1dsiueYBXpZuJ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sewn"
+        },
+        {
+          "name": "Shed",
+          "spotifyUrl": "https://open.spotify.com/artist/2qFe0FyUMK8XXoyOsfYJr2",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Shed"
+        },
+        {
+          "name": "Kill Mary Kill",
+          "spotifyUrl": "https://open.spotify.com/artist/1wL90zaV6loY3qEKsO45uv",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Kill+Mary+Kill"
+        },
+        {
+          "name": "Smashed Teeth",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Smashed+Teeth"
+        }
+      ],
+      "venue": {
+        "name": "Arlene Francis Center",
+        "url": "club.html#arlene_francis_center"
+      },
+      "age": "all ages",
+      "price": "$15",
+      "doors": "4:30pm",
+      "show": "5pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
     },
     {
       "date": "2026-12-23",
@@ -6795,14 +8010,14 @@
           "youtubeUrl": "https://www.youtube.com/results?search_query=Hirax"
         },
         {
-          "name": "P.O.S. Big Shrimp",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=P.O.S.+Big+Shrimp"
+          "name": "Product Of society",
+          "spotifyUrl": "https://open.spotify.com/artist/2aRiVSvqTeohz1c6ZTcafK",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Product+Of+Society"
         },
         {
-          "name": "Roman Pepa",
+          "name": "host Brian Posehn",
           "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Roman+Pepa"
+          "youtubeUrl": "https://www.youtube.com/results?search_query=host+Brian+Posehn"
         }
       ],
       "venue": {
@@ -6810,7 +8025,7 @@
         "url": "club.html#dna_lounge"
       },
       "age": "all ages",
-      "price": "$20",
+      "price": "$29",
       "doors": "5pm",
       "show": "6pm",
       "symbols": [
@@ -6837,6 +8052,41 @@
       "show": "8pm",
       "symbols": [],
       "notes": "21+ /"
+    },
+    {
+      "date": "2026-12-24",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Slosh",
+          "spotifyUrl": "https://open.spotify.com/artist/7HIrrHpCUr8r6Q3et682hG",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Slosh"
+        },
+        {
+          "name": "Huck",
+          "spotifyUrl": "https://open.spotify.com/artist/55ocBv5fLgTgEXvxCulm9s",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Huck"
+        },
+        {
+          "name": "Axeman",
+          "spotifyUrl": "https://open.spotify.com/artist/7wW1STxQHYayWrPVeATATM",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Axeman"
+        },
+        {
+          "name": "Colonic",
+          "spotifyUrl": "https://open.spotify.com/artist/3u3WCmcBDZw4Ow4sDft4kO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Colonic"
+        }
+      ],
+      "venue": {
+        "name": "El Rio",
+        "url": "club.html#el_rio"
+      },
+      "price": "$15",
+      "doors": "3pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2026-12-24",
@@ -7582,35 +8832,6 @@
       "dayName": "thu",
       "bands": [
         {
-          "name": "Gumby's Junk",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Gumby's+Junk"
-        },
-        {
-          "name": "Street Eaters",
-          "spotifyUrl": "https://open.spotify.com/artist/2vtoFRJjKBdGBYQSQMpKBr",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Street+Eaters"
-        },
-        {
-          "name": "Edgar Jason Paul And The Know It Alls",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Edgar+Jason+Paul+And+The+Know+It+Alls"
-        }
-      ],
-      "venue": {
-        "name": "Kilowatt",
-        "url": "club.html#kilowatt"
-      },
-      "doors": "8pm",
-      "show": null,
-      "symbols": [],
-      "notes": "21+"
-    },
-    {
-      "date": "2026-12-28",
-      "dayName": "thu",
-      "bands": [
-        {
           "name": "Soft Circuit",
           "spotifyUrl": "https://open.spotify.com/artist/7bwUf07T3YPm6FbcY4VSkR",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Soft+Circuit"
@@ -7972,6 +9193,41 @@
       "dayName": "sat",
       "bands": [
         {
+          "name": "Deadringer",
+          "spotifyUrl": "https://open.spotify.com/artist/7fw6EA7c7FRhsNq5qjJOGm",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Deadringer"
+        },
+        {
+          "name": "Snallygaster",
+          "spotifyUrl": "https://open.spotify.com/artist/1cU6UKXRTu3h7fiJHrLdde",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Snallygaster"
+        },
+        {
+          "name": "Hive Tyrant",
+          "spotifyUrl": "https://open.spotify.com/artist/5uDKCLi0huQLiLQx4qceGw",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Hive+Tyrant"
+        },
+        {
+          "name": "40oz Felony",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=40oz+Felony"
+        }
+      ],
+      "venue": {
+        "name": "Stay Gold Deli",
+        "url": "club.html#stay_gold_deli"
+      },
+      "age": "all ages",
+      "doors": "6pm",
+      "show": "7pm",
+      "symbols": [],
+      "notes": "free / (music video shoot)"
+    },
+    {
+      "date": "2026-12-30",
+      "dayName": "sat",
+      "bands": [
+        {
           "name": "Madds Buckley",
           "spotifyUrl": "https://open.spotify.com/artist/4BLdbgVNetzII3ggCMsNtq",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Madds+Buckley"
@@ -8187,6 +9443,60 @@
         "name": "Hotel Utah",
         "url": "club.html#hotel_utah"
       },
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2026-12-30",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Electraphonic",
+          "spotifyUrl": "https://open.spotify.com/artist/37G3R1Sihrzkwdk5GuslEe",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Electraphonic"
+        },
+        {
+          "name": "Rolling Blackout",
+          "spotifyUrl": "https://open.spotify.com/artist/65mMkD9WW39U9Yadv0dWUF",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Rolling+Blackout"
+        },
+        {
+          "name": "Friday Night Nutz",
+          "spotifyUrl": "https://open.spotify.com/artist/194RBpc4EDbFJwA8vIGg5Y",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Friday+Night+Nutz"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "doors": "1pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+ free"
+    },
+    {
+      "date": "2026-12-30",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Live Evil (tribnute)",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Live+Evil+(tribnute)"
+        },
+        {
+          "name": "Treasures",
+          "spotifyUrl": "https://open.spotify.com/artist/3oF0M86slqb8GWlqB2JXZw",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Treasures"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$19.06",
+      "doors": "7pm",
+      "show": null,
       "symbols": [],
       "notes": "21+"
     },
@@ -8431,6 +9741,48 @@
       "dayName": "sun",
       "bands": [
         {
+          "name": "From One Hell",
+          "spotifyUrl": "https://open.spotify.com/artist/5MIc9DlSYLFwIjjbyMhsGH",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=From+One+Hell"
+        },
+        {
+          "name": "Ceranal Form",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ceranal+Form"
+        },
+        {
+          "name": "Snipers Nest",
+          "spotifyUrl": "https://open.spotify.com/artist/3LYuVz0GsDxfdUg9CAPhwa",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Snipers+Nest"
+        },
+        {
+          "name": "Kill Em All",
+          "spotifyUrl": "https://open.spotify.com/artist/1puQoBpFmvh44m6Teea6Of",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Kill+Em+All"
+        },
+        {
+          "name": "Grievace",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Grievace"
+        }
+      ],
+      "venue": {
+        "name": "Planetarium",
+        "url": "club.html#planetarium"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "7:30pm",
+      "show": null,
+      "symbols": [
+        "@"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "sun",
+      "bands": [
+        {
           "name": "Shake It! Booty Band",
           "spotifyUrl": null,
           "youtubeUrl": "https://www.youtube.com/results?search_query=Shake+It!+Booty+Band"
@@ -8477,26 +9829,6 @@
       "dayName": "sun",
       "bands": [
         {
-          "name": "Elephant Stone",
-          "spotifyUrl": "https://open.spotify.com/artist/47bokO26f4LIt4zaAlCQwo",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Elephant+Stone"
-        }
-      ],
-      "venue": {
-        "name": "Kilowatt",
-        "url": "club.html#kilowatt"
-      },
-      "price": "$24.72",
-      "doors": "7pm",
-      "show": null,
-      "symbols": [],
-      "notes": "21+"
-    },
-    {
-      "date": "2026-12-31",
-      "dayName": "sun",
-      "bands": [
-        {
           "name": "Winona Fighter",
           "spotifyUrl": "https://open.spotify.com/artist/1u5SWpU4mZSziEz2hdPSWQ",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Winona+Fighter"
@@ -8517,6 +9849,31 @@
       "show": "8pm",
       "symbols": [],
       "notes": "/"
+    },
+    {
+      "date": "2026-12-31",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Elephant Stone",
+          "spotifyUrl": "https://open.spotify.com/artist/47bokO26f4LIt4zaAlCQwo",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Elephant+Stone"
+        },
+        {
+          "name": "Stevenson Ranch Davidians",
+          "spotifyUrl": "https://open.spotify.com/artist/1ny57pdAHAC2BDFiXNHndh",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Stevenson+Ranch+Davidians"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$24.72",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2026-12-31",
@@ -8982,6 +10339,7 @@
         "name": "Kilowatt",
         "url": "club.html#kilowatt"
       },
+      "price": "$19.06",
       "doors": "7pm",
       "show": null,
       "symbols": [],
@@ -9027,6 +10385,49 @@
       "show": "8pm",
       "symbols": [],
       "notes": "18+ -+ /"
+    },
+    {
+      "date": "2027-01-05",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Stand Tall",
+          "spotifyUrl": "https://open.spotify.com/artist/30uqzJbGpcOct8Zvz1ePk5",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Stand+Tall"
+        },
+        {
+          "name": "Phazed Out",
+          "spotifyUrl": "https://open.spotify.com/artist/4u6XrL6UAkLX8SdbXoNK1s",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Phazed+Out"
+        },
+        {
+          "name": "Cross Checked",
+          "spotifyUrl": "https://open.spotify.com/artist/2cREtVncY3FqCUcoSOSkvr",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cross+Checked"
+        },
+        {
+          "name": "Demolition Crew",
+          "spotifyUrl": "https://open.spotify.com/artist/5CyLesYaKWRX9PfzQ85zqF",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Demolition+Crew"
+        },
+        {
+          "name": "Into Dust",
+          "spotifyUrl": "https://open.spotify.com/artist/4Ww2YzWPVZDQ8EnMxwxmrY",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Into+Dust"
+        }
+      ],
+      "venue": {
+        "name": "Guitar Wars",
+        "url": "club.html#guitar_wars"
+      },
+      "age": "all ages",
+      "price": "$10",
+      "doors": "6pm",
+      "show": "7pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
     },
     {
       "date": "2027-01-05",
@@ -9304,6 +10705,39 @@
       "dayName": "sat",
       "bands": [
         {
+          "name": "Yea-Ming And The Rumours",
+          "spotifyUrl": "https://open.spotify.com/artist/2zQWrOeMcK6PeAnDv91OYW",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Yea-Ming+And+The+Rumours"
+        },
+        {
+          "name": "The Telephone Numbers",
+          "spotifyUrl": "https://open.spotify.com/artist/3xaNA0epeSQTt4ay74JnJ8",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Telephone+Numbers"
+        },
+        {
+          "name": "Whitney's Playland",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Whitney's+Playland"
+        },
+        {
+          "name": "Torpedo Wharf",
+          "spotifyUrl": "https://open.spotify.com/artist/49eAygBlgCUsjutskDhzBN",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Torpedo+Wharf"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$15",
+      "symbols": [],
+      "notes": "21+ - 5m (Nick Medvedeff Memorial)"
+    },
+    {
+      "date": "2027-01-06",
+      "dayName": "sat",
+      "bands": [
+        {
           "name": "Mau P",
           "spotifyUrl": "https://open.spotify.com/artist/0w1sbtZVQoK6GzV4A4OkCv",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Mau+P"
@@ -9537,6 +10971,35 @@
       "notes": "/"
     },
     {
+      "date": "2027-01-07",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Dopamine Drive",
+          "spotifyUrl": "https://open.spotify.com/artist/6vQgVHPw3wakMf43VKYrUT",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dopamine+Drive"
+        },
+        {
+          "name": "Odds & Ends",
+          "spotifyUrl": "https://open.spotify.com/artist/23FYYNa8Uy5MFu0RDqu1db",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Odds+&+Ends"
+        },
+        {
+          "name": "The End",
+          "spotifyUrl": "https://open.spotify.com/artist/5byrQ0NUcEyy0c3U5xPBdm",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+End"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+ free"
+    },
+    {
       "date": "2027-01-08",
       "dayName": "mon",
       "bands": [
@@ -9596,6 +11059,48 @@
       "show": "6:30pm",
       "symbols": [],
       "notes": "/"
+    },
+    {
+      "date": "2027-01-09",
+      "dayName": "tue",
+      "bands": [
+        {
+          "name": "Altar",
+          "spotifyUrl": "https://open.spotify.com/artist/3W3dTmUEXbo2D9CQzNTSaI",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Altar"
+        },
+        {
+          "name": "Dawnbreaks",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dawnbreaks"
+        },
+        {
+          "name": "Adherence",
+          "spotifyUrl": "https://open.spotify.com/artist/2OIS5xWrbRu6DdLhUFNmSQ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Adherence"
+        },
+        {
+          "name": "Into Dust",
+          "spotifyUrl": "https://open.spotify.com/artist/4Ww2YzWPVZDQ8EnMxwxmrY",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Into+Dust"
+        },
+        {
+          "name": "Brute Pressure",
+          "spotifyUrl": "https://open.spotify.com/artist/2gqiGD1icFuGwUnWD157cM",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Brute+Pressure"
+        }
+      ],
+      "venue": {
+        "name": "No Label Gallery 5891 San Pablo",
+        "url": "club.html#no_label_gallery_5891_san_pablo"
+      },
+      "age": "all ages",
+      "price": "$15",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [
+        "@"
+      ]
     },
     {
       "date": "2027-01-09",
@@ -9910,6 +11415,36 @@
           "name": "Lovers Peak",
           "spotifyUrl": "https://open.spotify.com/artist/16dJrcNBd27Al8VYOX61fj",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Lovers+Peak"
+        },
+        {
+          "name": "Destroy All Humans",
+          "spotifyUrl": "https://open.spotify.com/artist/4WwIIJ6WYoux7g88Ki73aR",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Destroy+All+Humans"
+        },
+        {
+          "name": "Don't Fear the End",
+          "spotifyUrl": "https://open.spotify.com/artist/6IhNTeQWJ3yTYxB5SX7pUe",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Don't+Fear+the+End"
+        },
+        {
+          "name": "callmetheBoxer",
+          "spotifyUrl": "https://open.spotify.com/artist/4KeotapSB6dl52V8g220oa",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=callmetheBoxer"
+        },
+        {
+          "name": "anvilchandelier",
+          "spotifyUrl": "https://open.spotify.com/artist/6G02hrjyYGItFvTmN27XQH",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=anvilchandelier"
+        },
+        {
+          "name": "Minerva Hoyt",
+          "spotifyUrl": "https://open.spotify.com/artist/1YvsAkbcQgywjxfyGV2CHP",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Minerva+Hoyt"
+        },
+        {
+          "name": "Let Them Eat Horses",
+          "spotifyUrl": "https://open.spotify.com/artist/20L3Mq23moTNjQm1Zn3UhW",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Let+Them+Eat+Horses"
         }
       ],
       "venue": {
@@ -9921,6 +11456,35 @@
       "doors": "6:30pm",
       "show": null,
       "symbols": []
+    },
+    {
+      "date": "2027-01-10",
+      "dayName": "wed",
+      "bands": [
+        {
+          "name": "Edgar",
+          "spotifyUrl": "https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Edgar"
+        },
+        {
+          "name": "Tea Eater",
+          "spotifyUrl": "https://open.spotify.com/artist/3FciIugTOKEY4lxv8bPhxj",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tea+Eater"
+        },
+        {
+          "name": "Jasno",
+          "spotifyUrl": "https://open.spotify.com/artist/4l5Tb3tgzJlGTA6VC4aDV3",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jasno"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "doors": "8pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+ free"
     },
     {
       "date": "2027-01-10",
@@ -10052,6 +11616,36 @@
       "show": "8pm",
       "symbols": [],
       "notes": "/"
+    },
+    {
+      "date": "2027-01-11",
+      "dayName": "thu",
+      "bands": [
+        {
+          "name": "The Jaws Of Brooklyn",
+          "spotifyUrl": "https://open.spotify.com/artist/0G8ZAUGVk9uCR2xycfkepP",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Jaws+Of+Brooklyn"
+        },
+        {
+          "name": "That Band Frank",
+          "spotifyUrl": "https://open.spotify.com/artist/4Af47m3oM3BJNSUA1NvUJR",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=That+Band+Frank"
+        },
+        {
+          "name": "Thrown-Out Bones",
+          "spotifyUrl": "https://open.spotify.com/artist/53bMF6KPEkFU5Zo8eaVRIw",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Thrown-Out+Bones"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$13.39",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2027-01-11",
@@ -10331,6 +11925,44 @@
       "doors": "7pm",
       "show": "8pm",
       "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2027-01-12",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Hemotoxin",
+          "spotifyUrl": "https://open.spotify.com/artist/2PTo6Il1NMpjAijWDqLBX3",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Hemotoxin"
+        },
+        {
+          "name": "Insanity",
+          "spotifyUrl": "https://open.spotify.com/artist/1Is3qz6wgG4z3sAPzHxKm5",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Insanity"
+        },
+        {
+          "name": "Darkness Everywhere",
+          "spotifyUrl": "https://open.spotify.com/artist/07o7dMbmhiiNJjxgRpik32",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Darkness+Everywhere"
+        },
+        {
+          "name": "Tomb Spawn",
+          "spotifyUrl": "https://open.spotify.com/artist/3eo8n4nDTf8iOkuKLd3oT6",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tomb+Spawn"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$15/",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [
+        "@"
+      ],
       "notes": "/"
     },
     {
@@ -11002,6 +12634,94 @@
       "notes": "/ (sold out)"
     },
     {
+      "date": "2027-01-14",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "The Queers",
+          "spotifyUrl": "https://open.spotify.com/artist/1kRABJWDxSnOJFteI351V6",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Queers"
+        },
+        {
+          "name": "Screaming Bloody Marys",
+          "spotifyUrl": "https://open.spotify.com/artist/6Kb03OMkie8yXE91YQgrcK",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Screaming+Bloody+Marys"
+        },
+        {
+          "name": "Radio Revolt",
+          "spotifyUrl": "https://open.spotify.com/artist/1dJXEYuY2WlkCwsXoH9mrT",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Radio+Revolt"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$20/",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
+    },
+    {
+      "date": "2027-01-14",
+      "dayName": "sun",
+      "bands": [
+        {
+          "name": "Monty Neysmith",
+          "spotifyUrl": "https://open.spotify.com/artist/34HYRL2KJsFNpQ4oHzAL7W",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Monty+Neysmith"
+        },
+        {
+          "name": "The Trojanites",
+          "spotifyUrl": "https://open.spotify.com/artist/581ZPoHlxkNaQXuguHfHAo",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Trojanites"
+        },
+        {
+          "name": "Tectonics",
+          "spotifyUrl": "https://open.spotify.com/artist/0H7tMebqd3d5iU0mG7nl1P",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tectonics"
+        },
+        {
+          "name": "dj Marv Mack",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Marv+Mack"
+        },
+        {
+          "name": "dj Ursa Major",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Ursa+Major"
+        },
+        {
+          "name": "dj Legio Spqr",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Legio+Spqr"
+        },
+        {
+          "name": "dj Adam Tadese",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Adam+Tadese"
+        },
+        {
+          "name": "dj Wake The Town Radio",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Wake+The+Town+Radio"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$32.96",
+      "doors": "8pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
       "date": "2027-01-15",
       "dayName": "mon",
       "bands": [
@@ -11374,6 +13094,39 @@
       "dayName": "thu",
       "bands": [
         {
+          "name": "Beyond Creation",
+          "spotifyUrl": "https://open.spotify.com/artist/3HBOxN9iagI9Ot1kTHpPX8",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Beyond+Creation"
+        },
+        {
+          "name": "Decrepit Birth",
+          "spotifyUrl": "https://open.spotify.com/artist/4Nlrw2bbsgaWH2qR3cBxeN",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Decrepit+Birth"
+        },
+        {
+          "name": "Vulvodynia",
+          "spotifyUrl": "https://open.spotify.com/artist/3Gqp4F4hxnfH2txPKU5J2J",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Vulvodynia"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$26/",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
+    },
+    {
+      "date": "2027-01-18",
+      "dayName": "thu",
+      "bands": [
+        {
           "name": "Sun Ra Arkestra",
           "spotifyUrl": "https://open.spotify.com/artist/5V5vvh5MgM7vDuPp4lJYkh",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Sun+Ra+Arkestra"
@@ -11663,8 +13416,9 @@
         "name": "Kilowatt",
         "url": "club.html#kilowatt"
       },
+      "price": "$20",
       "doors": "6:30pm",
-      "show": "7:30pm",
+      "show": "7pm",
       "symbols": [],
       "notes": "21+ /"
     },
@@ -11965,32 +13719,6 @@
       "dayName": "sat",
       "bands": [
         {
-          "name": "Big Sis",
-          "spotifyUrl": "https://open.spotify.com/artist/6BXcNAZ4A4vmgqskvbizeL",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Big+Sis"
-        },
-        {
-          "name": "Escape from the ZOO",
-          "spotifyUrl": "https://open.spotify.com/artist/1kaJf2YdbX5rWUQLTAHhwd",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Escape+from+the+ZOO"
-        }
-      ],
-      "venue": {
-        "name": "Kilowatt",
-        "url": "club.html#kilowatt"
-      },
-      "age": "all ages",
-      "price": "$29.08",
-      "doors": "8pm",
-      "show": null,
-      "symbols": [],
-      "notes": "(listed as )"
-    },
-    {
-      "date": "2027-01-20",
-      "dayName": "sat",
-      "bands": [
-        {
           "name": "Two Lanes",
           "spotifyUrl": "https://open.spotify.com/artist/7mnuMLgvXdCWzyB4sQCG7k",
           "youtubeUrl": "https://www.youtube.com/results?search_query=TWO+LANES"
@@ -12189,25 +13917,6 @@
       "dayName": "sun",
       "bands": [
         {
-          "name": "Traitrs",
-          "spotifyUrl": "https://open.spotify.com/artist/3r7VhSKMedZrOa3zCD3e7X",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Traitrs"
-        }
-      ],
-      "venue": {
-        "name": "Kilowatt",
-        "url": "club.html#kilowatt"
-      },
-      "doors": "6:30pm",
-      "show": "7:30pm",
-      "symbols": [],
-      "notes": "21+ /"
-    },
-    {
-      "date": "2027-01-21",
-      "dayName": "sun",
-      "bands": [
-        {
           "name": "The Mavericks",
           "spotifyUrl": "https://open.spotify.com/artist/4Ud7lY9V8pOyydumajSW3O",
           "youtubeUrl": "https://www.youtube.com/results?search_query=The+Mavericks"
@@ -12279,20 +13988,21 @@
           "youtubeUrl": "https://www.youtube.com/results?search_query=Caravan+222"
         },
         {
-          "name": "Andrew Pitrone",
-          "spotifyUrl": "https://open.spotify.com/artist/4ddYkZP3h7yrGQuy3eLJ5z",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Andrew+Pitrone"
-        },
-        {
           "name": "Nate Porter",
           "spotifyUrl": "https://open.spotify.com/artist/6hlh3mQAHbOdZGjZJ8jAFT",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Nate+Porter"
+        },
+        {
+          "name": "Andrew Pitrone",
+          "spotifyUrl": "https://open.spotify.com/artist/4ddYkZP3h7yrGQuy3eLJ5z",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Andrew+Pitrone"
         }
       ],
       "venue": {
         "name": "Kilowatt",
         "url": "club.html#kilowatt"
       },
+      "price": "$19.06",
       "doors": "7pm",
       "show": "7:30pm",
       "symbols": [],
@@ -13221,6 +14931,47 @@
       "dayName": "fri",
       "bands": [
         {
+          "name": "The Last Decade",
+          "spotifyUrl": "https://open.spotify.com/artist/6CGPLsdZU1Mwdbb8KyMDRP",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Last+Decade"
+        },
+        {
+          "name": "Nu Metal Jacket",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Nu+Metal+Jacket"
+        },
+        {
+          "name": "Homvnkulus",
+          "spotifyUrl": "https://open.spotify.com/artist/5V669WcdMyBJ2FtP8Zc8go",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Homvnkulus"
+        },
+        {
+          "name": "Cognitive Dizzonance",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cognitive+Dizzonance"
+        },
+        {
+          "name": "dj Apollyon",
+          "spotifyUrl": "https://open.spotify.com/artist/1Eq8fvnRIJ5ZYBWRXnTBQ0",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Apollyon"
+        }
+      ],
+      "venue": {
+        "name": "above DNA Lounge",
+        "url": "club.html#above_dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$10/",
+      "doors": "9pm",
+      "show": "2am",
+      "symbols": [],
+      "notes": "til"
+    },
+    {
+      "date": "2027-01-26",
+      "dayName": "fri",
+      "bands": [
+        {
           "name": "Capyac",
           "spotifyUrl": "https://open.spotify.com/artist/5QP5fl1l4e9NmKmkMUOTF5",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Capyac"
@@ -13290,10 +15041,11 @@
         "name": "Kilowatt",
         "url": "club.html#kilowatt"
       },
-      "doors": "6:30pm",
+      "price": "$33",
+      "doors": "7pm",
       "show": "7:30pm",
       "symbols": [],
-      "notes": "21+ /"
+      "notes": "21+ ( vip) /"
     },
     {
       "date": "2027-01-26",
@@ -13692,10 +15444,11 @@
         "name": "Kilowatt",
         "url": "club.html#kilowatt"
       },
-      "doors": "6:30pm",
+      "price": "$33",
+      "doors": "7pm",
       "show": "7:30pm",
       "symbols": [],
-      "notes": "21+ /"
+      "notes": "21+ ( vip) /"
     },
     {
       "date": "2027-01-27",
@@ -14530,6 +16283,26 @@
       "dayName": "fri",
       "bands": [
         {
+          "name": "Bonny Doon",
+          "spotifyUrl": "https://open.spotify.com/artist/0AL8XXRh7fUrHAMLoDv9rn",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bonny+Doon"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$24.72",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2027-02-05",
+      "dayName": "fri",
+      "bands": [
+        {
           "name": "Grieves",
           "spotifyUrl": "https://open.spotify.com/artist/2ActkR0xU2ZiDhWYhijydE",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Grieves"
@@ -14543,11 +16316,6 @@
           "name": "Street Sweepers",
           "spotifyUrl": "https://open.spotify.com/artist/7Bni719WbinI5O87qE6lKp",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Street+Sweepers"
-        },
-        {
-          "name": "Teenage Wrist",
-          "spotifyUrl": "https://open.spotify.com/artist/79HbBkVgOVUuVhuTJ50pIx",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Teenage+Wrist"
         }
       ],
       "venue": {
@@ -14801,6 +16569,37 @@
       "dayName": "sat",
       "bands": [
         {
+          "name": "Headless Horseman",
+          "spotifyUrl": "https://open.spotify.com/artist/7zB6lIez4mAY66sepHvJBa",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Headless+Horseman"
+        },
+        {
+          "name": "Cervello Electtronico",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cervello+Electtronico"
+        },
+        {
+          "name": "dj Starr Noir",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=dj+Starr+Noir"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$29/",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
+      "date": "2027-02-06",
+      "dayName": "sat",
+      "bands": [
+        {
           "name": "2Hollis",
           "spotifyUrl": "https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG",
           "youtubeUrl": "https://www.youtube.com/results?search_query=2Hollis"
@@ -15010,6 +16809,36 @@
         "#"
       ],
       "notes": "/"
+    },
+    {
+      "date": "2027-02-06",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Blunt Force Karma",
+          "spotifyUrl": "https://open.spotify.com/artist/5CqNiyvaak4KiYeuo0yh5E",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Blunt+Force+Karma"
+        },
+        {
+          "name": "Apricot Court",
+          "spotifyUrl": "https://open.spotify.com/artist/6vMBmgUzctxbo3GON7aPqx",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Apricot+Court"
+        },
+        {
+          "name": "Sick Behavior",
+          "spotifyUrl": "https://open.spotify.com/artist/0RAxcpzA7huMsI6a1h91xl",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sick+Behavior"
+        }
+      ],
+      "venue": {
+        "name": "Jury Room",
+        "url": "club.html#jury_room"
+      },
+      "price": "$10",
+      "doors": "9pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2027-02-07",
@@ -15633,6 +17462,11 @@
           "name": "Rio Romeo",
           "spotifyUrl": "https://open.spotify.com/artist/22y08IZx7u6SWpsfap1Cub",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Rio+Romeo"
+        },
+        {
+          "name": "Ely Oaks",
+          "spotifyUrl": "https://open.spotify.com/artist/2MdFJmUQf3ckA99IhFF9my",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ely+Oaks"
         }
       ],
       "venue": {
@@ -15692,6 +17526,11 @@
           "name": "Beefheart & McQuinn",
           "spotifyUrl": "https://open.spotify.com/artist/7GQAecG5kM3WixQ9d8dKWT",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Beefheart+&+McQuinn"
+        },
+        {
+          "name": "Lael Neale",
+          "spotifyUrl": "https://open.spotify.com/artist/7mi56yFiPlaLW2PtsZnoWF",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Lael+Neale"
         }
       ],
       "venue": {
@@ -16149,6 +17988,11 @@
           "name": "Lombardo",
           "spotifyUrl": "https://open.spotify.com/artist/5u5O35ppRJaOpOrU1CeKEW",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Lombardo"
+        },
+        {
+          "name": "Jonathan Richman",
+          "spotifyUrl": "https://open.spotify.com/artist/6hkch2KhRl0tywpeVK5xR5",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jonathan+Richman"
         }
       ],
       "venue": {
@@ -16193,9 +18037,9 @@
       "dayName": "sun",
       "bands": [
         {
-          "name": "No Fucking Dood",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=No+Fucking+Dood"
+          "name": "No Fucking Good",
+          "spotifyUrl": "https://open.spotify.com/artist/7xu0zu8LsAeUDdOxWI9iHS",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=No+Fucking+Good"
         },
         {
           "name": "Blunt Force Karma",
@@ -16203,9 +18047,9 @@
           "youtubeUrl": "https://www.youtube.com/results?search_query=Blunt+Force+Karma"
         },
         {
-          "name": "Televised Corrutpion",
+          "name": "Dead Rever Rebels",
           "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Televised+Corrutpion"
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dead+Rever+Rebels"
         },
         {
           "name": "dj Tanke",
@@ -16217,7 +18061,7 @@
         "name": "Kilowatt",
         "url": "club.html#kilowatt"
       },
-      "doors": "2pm",
+      "doors": "1pm",
       "show": null,
       "symbols": [],
       "notes": "21+ free"
@@ -16379,6 +18223,11 @@
           "name": "Nathan Evans Fox",
           "spotifyUrl": "https://open.spotify.com/artist/2sQgm2iQWAvwjyGjTXDUJ2",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Nathan+Evans+Fox"
+        },
+        {
+          "name": "Ciaran",
+          "spotifyUrl": "https://open.spotify.com/artist/5HgoNOsxY7EPHk2MvsECfc",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ciaran"
         }
       ],
       "venue": {
@@ -16419,6 +18268,11 @@
           "name": "Sophia Stel",
           "spotifyUrl": "https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Sophia+Stel"
+        },
+        {
+          "name": "Sawyer Hill",
+          "spotifyUrl": "https://open.spotify.com/artist/3CwWzT9t3z7DARyhDIzwIG",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sawyer+Hill"
         }
       ],
       "venue": {
@@ -16573,6 +18427,16 @@
           "name": "Syn Abscene",
           "spotifyUrl": null,
           "youtubeUrl": "https://www.youtube.com/results?search_query=Syn+Abscene"
+        },
+        {
+          "name": "Jess Williamson",
+          "spotifyUrl": "https://open.spotify.com/artist/784kOgkd1H6jU4KgPMYHi9",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jess+Williamson"
+        },
+        {
+          "name": "Andrew Sa",
+          "spotifyUrl": "https://open.spotify.com/artist/1Q9HCWdqbiui9pOsDtYkXW",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Andrew+Sa"
         }
       ],
       "venue": {
@@ -16627,6 +18491,16 @@
           "name": "Hey Ily",
           "spotifyUrl": "https://open.spotify.com/artist/73XtH9MpvvvcUxQxYEAX15",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Hey+Ily"
+        },
+        {
+          "name": "Deloyd Elze",
+          "spotifyUrl": "https://open.spotify.com/artist/74ERN7iYMRTDYfWz2BspQo",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Deloyd+Elze"
+        },
+        {
+          "name": "Support TBA",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Support+TBA"
         }
       ],
       "venue": {
@@ -16647,6 +18521,11 @@
           "name": "Jersey",
           "spotifyUrl": "https://open.spotify.com/artist/7C4JBZtbD3cLEOufhgSHzQ",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Jersey"
+        },
+        {
+          "name": "Blue October",
+          "spotifyUrl": "https://open.spotify.com/artist/1TJbmc7jTpw78GKCiMpvDh",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Blue+October"
         }
       ],
       "venue": {
@@ -16910,6 +18789,11 @@
           "name": "Aaron Chen (comedian - 2 shows)",
           "spotifyUrl": null,
           "youtubeUrl": "https://www.youtube.com/results?search_query=Aaron+Chen+(comedian+-+2+shows)"
+        },
+        {
+          "name": "La Roux",
+          "spotifyUrl": "https://open.spotify.com/artist/3K2zB87GZv1krx031en5VA",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=La+Roux"
         }
       ],
       "venue": {
@@ -16980,6 +18864,11 @@
           "name": "Mya",
           "spotifyUrl": "https://open.spotify.com/artist/5kN8SrSWVuOBfC27WztXCa",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Mya"
+        },
+        {
+          "name": "Elefante",
+          "spotifyUrl": "https://open.spotify.com/artist/5oYHL2SijkMY52gKIhYJNb",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Elefante"
         }
       ],
       "venue": {
@@ -17085,6 +18974,21 @@
           "name": "Saxsquatch",
           "spotifyUrl": "https://open.spotify.com/artist/0rsyQklwpBiAvkeXbnFB1t",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Saxsquatch"
+        },
+        {
+          "name": "Into It. Over It.",
+          "spotifyUrl": "https://open.spotify.com/artist/1ecdmsD235x2zHCKfdL3cF",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Into+It.+Over+It."
+        },
+        {
+          "name": "From Indian Lakes",
+          "spotifyUrl": "https://open.spotify.com/artist/3YvQkjWJ5ykJVUNP7YbTy9",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=From+Indian+Lakes"
+        },
+        {
+          "name": "Tenebre",
+          "spotifyUrl": "https://open.spotify.com/artist/5OSqdrxoYE8pizkDppwYFn",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tenebre"
         }
       ],
       "venue": {
@@ -17237,6 +19141,8 @@
         "url": "club.html#kilowatt"
       },
       "price": "$29.87",
+      "doors": "7pm",
+      "show": null,
       "symbols": [
         "@"
       ],
@@ -17706,6 +19612,44 @@
       "dayName": "fri",
       "bands": [
         {
+          "name": "Tyr",
+          "spotifyUrl": "https://open.spotify.com/artist/08p7B5OtcUuVblvkQIlBhJ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tyr"
+        },
+        {
+          "name": "Dynazty",
+          "spotifyUrl": "https://open.spotify.com/artist/5deRBvKxJssHVa9n6B7tWV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dynazty"
+        },
+        {
+          "name": "Dominum",
+          "spotifyUrl": "https://open.spotify.com/artist/7okwKwX9ydmNTjwXXdgBO4",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dominum"
+        },
+        {
+          "name": "Edge Of Paradise",
+          "spotifyUrl": "https://open.spotify.com/artist/45MvWoWLKlKglPHeKiVlJY",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Edge+Of+Paradise"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$30/",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
+    },
+    {
+      "date": "2027-02-26",
+      "dayName": "fri",
+      "bands": [
+        {
           "name": "Caiola",
           "spotifyUrl": "https://open.spotify.com/artist/2wtnLqsyJndM1rASXsxltV",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Caiola"
@@ -17776,6 +19720,31 @@
         "#"
       ],
       "notes": "?/?"
+    },
+    {
+      "date": "2027-02-26",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Night Talks",
+          "spotifyUrl": "https://open.spotify.com/artist/2AtastUSfbudzZmPKQTsvz",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Night+Talks"
+        },
+        {
+          "name": "Prxzm",
+          "spotifyUrl": "https://open.spotify.com/artist/2uYisEeWBn5hp3e8ObdeUV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Prxzm"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$13.39",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2027-02-26",
@@ -17977,6 +19946,55 @@
       "show": "9pm",
       "symbols": [],
       "notes": "/"
+    },
+    {
+      "date": "2027-02-27",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Rocksteady Riot",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Rocksteady+Riot"
+        },
+        {
+          "name": "Spngebath",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Spngebath"
+        },
+        {
+          "name": "Midlife Riot",
+          "spotifyUrl": "https://open.spotify.com/artist/1c1gLG2taCYBOxgMkimYus",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Midlife+Riot"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "doors": "1pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+ free"
+    },
+    {
+      "date": "2027-02-27",
+      "dayName": "sat",
+      "bands": [
+        {
+          "name": "Oscar Lindsey",
+          "spotifyUrl": "https://open.spotify.com/artist/1RdYQoGzWZyCfHplLYffvB",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Oscar+Lindsey"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$22.46",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2027-02-27",
@@ -19694,6 +21712,27 @@
       "notes": "/"
     },
     {
+      "date": "2027-03-13",
+      "dayName": "tue",
+      "bands": [
+        {
+          "name": "Council Hill (covers)",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Council+Hill+(covers)"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$23/",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [],
+      "notes": "/"
+    },
+    {
       "date": "2027-03-14",
       "dayName": "wed",
       "bands": [
@@ -19887,6 +21926,39 @@
         "#"
       ],
       "notes": "+"
+    },
+    {
+      "date": "2027-03-16",
+      "dayName": "fri",
+      "bands": [
+        {
+          "name": "Powerman 5000",
+          "spotifyUrl": "https://open.spotify.com/artist/5imUS9dQyCbAjUEJJ9QyWC",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Powerman+5000"
+        },
+        {
+          "name": "Aesthetic Perfection",
+          "spotifyUrl": "https://open.spotify.com/artist/1Jgp0YCPHCJx5XD7nlfGVN",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Aesthetic+Perfection"
+        },
+        {
+          "name": "A Killer's Confession",
+          "spotifyUrl": "https://open.spotify.com/artist/5zLrMhpswOj8Wk9EK1PTDM",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=A+Killer's+Confession"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$31/",
+      "doors": "7pm",
+      "show": "7:30pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
     },
     {
       "date": "2027-03-17",
@@ -22047,6 +24119,44 @@
       ]
     },
     {
+      "date": "2027-04-11",
+      "dayName": "tue",
+      "bands": [
+        {
+          "name": "Seven Spires",
+          "spotifyUrl": "https://open.spotify.com/artist/2lP1T5oI2BjkLq9axMhG2o",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Seven+Spires"
+        },
+        {
+          "name": "Aether Realm",
+          "spotifyUrl": "https://open.spotify.com/artist/0zDqgJmDuaocA7TMvJX1d1",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Aether+Realm"
+        },
+        {
+          "name": "Lords Of The Trident",
+          "spotifyUrl": "https://open.spotify.com/artist/1C11hnl3RZ7hadyMv5g5gm",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Lords+Of+The+Trident"
+        },
+        {
+          "name": "Diamantide",
+          "spotifyUrl": "https://open.spotify.com/artist/5G7msfQoK4K4nb3OAs1Ouy",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Diamantide"
+        }
+      ],
+      "venue": {
+        "name": "DNA Lounge",
+        "url": "club.html#dna_lounge"
+      },
+      "age": "all ages",
+      "price": "$25/",
+      "doors": "6pm",
+      "show": "6:30pm",
+      "symbols": [
+        "@"
+      ],
+      "notes": "/"
+    },
+    {
       "date": "2027-04-12",
       "dayName": "wed",
       "bands": [
@@ -23347,6 +25457,26 @@
       "dayName": "wed",
       "bands": [
         {
+          "name": "Uncle Strut",
+          "spotifyUrl": "https://open.spotify.com/artist/6laNc8Rd1uBO9Coxv0EZez",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Uncle+Strut"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$19.06",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
+    },
+    {
+      "date": "2027-05-16",
+      "dayName": "wed",
+      "bands": [
+        {
           "name": "Creed",
           "spotifyUrl": "https://open.spotify.com/artist/3IYUhFvPQItj6xySrBmZkd",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Creed"
@@ -23481,6 +25611,26 @@
       "age": "all ages",
       "symbols": [],
       "notes": "free"
+    },
+    {
+      "date": "2027-05-23",
+      "dayName": "wed",
+      "bands": [
+        {
+          "name": "Vlad Holiday",
+          "spotifyUrl": "https://open.spotify.com/artist/4kzBapiIVMxwhJLsTm28Gc",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Vlad+Holiday"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "club.html#kilowatt"
+      },
+      "price": "$24.72",
+      "doors": "7pm",
+      "show": null,
+      "symbols": [],
+      "notes": "21+"
     },
     {
       "date": "2027-05-26",
@@ -24254,74 +26404,6 @@
       "symbols": [
         "#"
       ]
-    },
-    {
-      "date": "2026-12-21",
-      "dayName": "Monday",
-      "bands": [
-        {
-          "name": "The Christmas Jug Band",
-          "spotifyUrl": "https://open.spotify.com/artist/6IfoA6PLkiXR6N6rC9rEFc",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Christmas+Jug+Band"
-        },
-        {
-          "name": "Calvalcade Of Stars",
-          "spotifyUrl": null,
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Calvalcade+Of+Stars"
-        }
-      ],
-      "venue": {
-        "name": "Sweetwater Music Hall",
-        "url": "http://www.songkick.com/concerts/43533427-christmas-jug-band-at-sweetwater-music-hall?utm_medium=organic&utm_source=microformat"
-      },
-      "source": "songkick"
-    },
-    {
-      "date": "2026-12-21",
-      "dayName": "Monday",
-      "bands": [
-        {
-          "name": "Dylan Hayes",
-          "spotifyUrl": "https://open.spotify.com/artist/1lyfDyMXy6rosCcLTDbJRJ",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Dylan+Hayes"
-        }
-      ],
-      "venue": {
-        "name": "HopMonk Tavern - Novato",
-        "url": "http://www.songkick.com/concerts/43558687-dylan-hayes-at-hopmonk-tavern-novato?utm_medium=organic&utm_source=microformat"
-      },
-      "source": "songkick"
-    },
-    {
-      "date": "2026-12-21",
-      "dayName": "Monday",
-      "bands": [
-        {
-          "name": "Bay Station",
-          "spotifyUrl": "https://open.spotify.com/artist/2QLiPNBJdtrq6HZ2DIrmtx",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Bay+Station"
-        },
-        {
-          "name": "Don Balistreri",
-          "spotifyUrl": "https://open.spotify.com/artist/5BjMuThKxZvI0h8kXPqqnX",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Don+Balistreri"
-        },
-        {
-          "name": "Dogweeds",
-          "spotifyUrl": "https://open.spotify.com/artist/5hcMuqJUZD4tito9ClY0Fz",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Dogweeds"
-        },
-        {
-          "name": "Deborah Crooks",
-          "spotifyUrl": "https://open.spotify.com/artist/0U569T20QmYeV0cEPn3DHa",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Deborah+Crooks"
-        }
-      ],
-      "venue": {
-        "name": "The Fireside Lounge",
-        "url": "http://www.songkick.com/concerts/43582386-bay-station-at-fireside-lounge?utm_medium=organic&utm_source=microformat"
-      },
-      "source": "songkick"
     },
     {
       "date": "2026-12-22",
@@ -25434,14 +27516,14 @@
       "dayName": "Saturday",
       "bands": [
         {
-          "name": "P.O.S",
-          "spotifyUrl": "https://open.spotify.com/artist/3gd8FJtBJtkRxdfbTu19U2",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=P.O.S"
-        },
-        {
           "name": "Greyhound",
           "spotifyUrl": "https://open.spotify.com/artist/1FcTd89N9ESEOsIDD883Kp",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Greyhound"
+        },
+        {
+          "name": "P.O.S (Paavo)",
+          "spotifyUrl": "https://open.spotify.com/artist/1YgphOVbq5Ok6NZnogoM9y",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=P.O.S+(Paavo)"
         },
         {
           "name": "Godstomper",
@@ -25451,7 +27533,7 @@
       ],
       "venue": {
         "name": "Great American Music Hall",
-        "url": "http://www.songkick.com/concerts/43553443-pos-at-great-american-music-hall?utm_medium=organic&utm_source=microformat"
+        "url": "http://www.songkick.com/concerts/43553443-greyhound-at-great-american-music-hall?utm_medium=organic&utm_source=microformat"
       },
       "source": "songkick"
     },
@@ -26328,6 +28410,139 @@
       "source": "songkick"
     },
     {
+      "date": "2027-01-10",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Lalah Hathaway",
+          "spotifyUrl": "https://open.spotify.com/artist/0uNEy4544VZq2KOl7BsLuo",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Lalah+Hathaway"
+        }
+      ],
+      "venue": {
+        "name": "Yoshi's",
+        "url": "http://www.songkick.com/concerts/43501226-lalah-hathaway-at-yoshis?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-01-10",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Ana Popovic",
+          "spotifyUrl": "https://open.spotify.com/artist/5kPUAJihniO5WfEfbOCjLf",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ana+Popovic"
+        }
+      ],
+      "venue": {
+        "name": "Moe's Alley",
+        "url": "http://www.songkick.com/concerts/43405015-ana-popovic-at-moes-alley?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-01-10",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Willy Porter",
+          "spotifyUrl": "https://open.spotify.com/artist/25T5lTKkgpYSdPuj2oCMH4",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Willy+Porter"
+        }
+      ],
+      "venue": {
+        "name": "HopMonk Tavern - Novato",
+        "url": "http://www.songkick.com/concerts/43379132-willy-porter-at-hopmonk-tavern-novato?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-01-10",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "DJ C1",
+          "spotifyUrl": "https://open.spotify.com/artist/0ccPgj6OLaH1ZouAB6gO2T",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=DJ+C1"
+        }
+      ],
+      "venue": {
+        "name": "Dragon Gate",
+        "url": "http://www.songkick.com/concerts/43564221-dj-c1-at-dragon-gate?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-01-10",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Rocky Michaels",
+          "spotifyUrl": "https://open.spotify.com/artist/48RbT9rM5QbpsadUw0yagi",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Rocky+Michaels"
+        }
+      ],
+      "venue": {
+        "name": "Luigi's Deli",
+        "url": "http://www.songkick.com/concerts/43584341-rocky-michaels-at-luigis-deli?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-01-11",
+      "dayName": "Monday",
+      "bands": [
+        {
+          "name": "Chris Botti",
+          "spotifyUrl": "https://open.spotify.com/artist/3eFo5fMv53RYZBYlvT5Z6a",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Chris+Botti"
+        }
+      ],
+      "venue": {
+        "name": "Miner Auditorium, SFJAZZ Center",
+        "url": "http://www.songkick.com/concerts/43567850-chris-botti-at-miner-auditorium-sfjazz-center?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-01-11",
+      "dayName": "Monday",
+      "bands": [
+        {
+          "name": "Nora Brown",
+          "spotifyUrl": "https://open.spotify.com/artist/7h7pPNSsoz0NnyDmIqY7OT",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Nora+Brown"
+        },
+        {
+          "name": "Stephanie Coleman",
+          "spotifyUrl": "https://open.spotify.com/artist/4qpKxO48Iia0qAwt0AZOGJ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Stephanie+Coleman"
+        }
+      ],
+      "venue": {
+        "name": "Kuumbwa Jazz Center",
+        "url": "http://www.songkick.com/concerts/43464926-nora-brown-at-kuumbwa-jazz-center?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-01-11",
+      "dayName": "Monday",
+      "bands": [
+        {
+          "name": "Wonho",
+          "spotifyUrl": "https://open.spotify.com/artist/6pC3vnUgNVITdYMMXefi6D",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Wonho"
+        }
+      ],
+      "venue": {
+        "name": "The Fillmore",
+        "url": "http://www.songkick.com/concerts/43510692-wonho-at-fillmore?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
       "date": "2027-01-11",
       "dayName": "Monday",
       "bands": [
@@ -26396,22 +28611,6 @@
       "dayName": "Wednesday",
       "bands": [
         {
-          "name": "Ana Popovic",
-          "spotifyUrl": "https://open.spotify.com/artist/5kPUAJihniO5WfEfbOCjLf",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Ana+Popovic"
-        }
-      ],
-      "venue": {
-        "name": "Yoshi's",
-        "url": "http://www.songkick.com/concerts/43420377-ana-popovic-at-yoshis?utm_medium=organic&utm_source=microformat"
-      },
-      "source": "songkick"
-    },
-    {
-      "date": "2027-01-13",
-      "dayName": "Wednesday",
-      "bands": [
-        {
           "name": "Wyatt Smith",
           "spotifyUrl": "https://open.spotify.com/artist/2ojPjUHMgAjREvG9cBCA09",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Wyatt+Smith"
@@ -26425,6 +28624,22 @@
       "venue": {
         "name": "Rickshaw Stop",
         "url": "http://www.songkick.com/concerts/43571956-wyatt-smith-at-rickshaw-stop?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-01-13",
+      "dayName": "Wednesday",
+      "bands": [
+        {
+          "name": "Ana Popovic",
+          "spotifyUrl": "https://open.spotify.com/artist/5kPUAJihniO5WfEfbOCjLf",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ana+Popovic"
+        }
+      ],
+      "venue": {
+        "name": "Yoshi's",
+        "url": "http://www.songkick.com/concerts/43420377-ana-popovic-at-yoshis?utm_medium=organic&utm_source=microformat"
       },
       "source": "songkick"
     },
@@ -27025,22 +29240,6 @@
       "dayName": "Sunday",
       "bands": [
         {
-          "name": "Dakha Brakha",
-          "spotifyUrl": "https://open.spotify.com/artist/5hQYZqZaPcRceL82mFZTO5",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Dakha+Brakha"
-        }
-      ],
-      "venue": {
-        "name": "Presidio Chapel",
-        "url": "http://www.songkick.com/concerts/43534052-dakha-brakha-at-presidio-chapel?utm_medium=organic&utm_source=microformat"
-      },
-      "source": "songkick"
-    },
-    {
-      "date": "2027-01-17",
-      "dayName": "Sunday",
-      "bands": [
-        {
           "name": "Joyhauser",
           "spotifyUrl": "https://open.spotify.com/artist/59a1Bp0JQfL2mGnpL0lW2Y",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Joyhauser"
@@ -27049,6 +29248,22 @@
       "venue": {
         "name": "The Midway",
         "url": "http://www.songkick.com/concerts/43551069-joyhauser-at-midway?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-01-17",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Dakha Brakha",
+          "spotifyUrl": "https://open.spotify.com/artist/5hQYZqZaPcRceL82mFZTO5",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dakha+Brakha"
+        }
+      ],
+      "venue": {
+        "name": "Presidio Chapel",
+        "url": "http://www.songkick.com/concerts/43534052-dakha-brakha-at-presidio-chapel?utm_medium=organic&utm_source=microformat"
       },
       "source": "songkick"
     },
@@ -27176,6 +29391,22 @@
       "venue": {
         "name": "Yoshi's",
         "url": "http://www.songkick.com/concerts/43446123-andy-mckee-at-yoshis?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-01-20",
+      "dayName": "Wednesday",
+      "bands": [
+        {
+          "name": "Escape from the ZOO",
+          "spotifyUrl": "https://open.spotify.com/artist/1kaJf2YdbX5rWUQLTAHhwd",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Escape+from+the+ZOO"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "http://www.songkick.com/concerts/43501272-escape-from-the-zoo-at-kilowatt?utm_medium=organic&utm_source=microformat"
       },
       "source": "songkick"
     },
@@ -29275,6 +31506,22 @@
       "dayName": "Thursday",
       "bands": [
         {
+          "name": "Cécile McLorin Salvant",
+          "spotifyUrl": "https://open.spotify.com/artist/6PkSULcbxFKkxdgrmPGAvn",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cécile+McLorin+Salvant"
+        }
+      ],
+      "venue": {
+        "name": "Miner Auditorium, SFJAZZ Center",
+        "url": "http://www.songkick.com/concerts/43567930-cecile-mclorin-salvant-at-miner-auditorium-sfjazz-center?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-04",
+      "dayName": "Thursday",
+      "bands": [
+        {
           "name": "Ballyhoo!",
           "spotifyUrl": "https://open.spotify.com/artist/6py4uFIC7T6RdrZnH6hFYJ",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Ballyhoo!"
@@ -29304,22 +31551,6 @@
       "venue": {
         "name": "Golden State Theatre",
         "url": "http://www.songkick.com/concerts/43402553-danny-gonzalez-at-golden-state-theatre?utm_medium=organic&utm_source=microformat"
-      },
-      "source": "songkick"
-    },
-    {
-      "date": "2027-02-04",
-      "dayName": "Thursday",
-      "bands": [
-        {
-          "name": "Cécile McLorin Salvant",
-          "spotifyUrl": "https://open.spotify.com/artist/6PkSULcbxFKkxdgrmPGAvn",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Cécile+McLorin+Salvant"
-        }
-      ],
-      "venue": {
-        "name": "Miner Auditorium, SFJAZZ Center",
-        "url": "http://www.songkick.com/concerts/43567930-cecile-mclorin-salvant-at-miner-auditorium-sfjazz-center?utm_medium=organic&utm_source=microformat"
       },
       "source": "songkick"
     },
@@ -29408,6 +31639,22 @@
       "dayName": "Friday",
       "bands": [
         {
+          "name": "Ott",
+          "spotifyUrl": "https://open.spotify.com/artist/5BuWpYnKO5UvKRsppHME2o",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ott"
+        }
+      ],
+      "venue": {
+        "name": "The Foundry SF",
+        "url": "http://www.songkick.com/concerts/43512379-ott-at-foundry-sf?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-05",
+      "dayName": "Friday",
+      "bands": [
+        {
           "name": "Galdive",
           "spotifyUrl": "https://open.spotify.com/artist/0aMrhUHnOzfiPcMc2PGiaT",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Galdive"
@@ -29437,22 +31684,6 @@
       "venue": {
         "name": "Yoshi's",
         "url": "http://www.songkick.com/concerts/43480528-tower-of-power-at-yoshis?utm_medium=organic&utm_source=microformat"
-      },
-      "source": "songkick"
-    },
-    {
-      "date": "2027-02-05",
-      "dayName": "Friday",
-      "bands": [
-        {
-          "name": "Ott",
-          "spotifyUrl": "https://open.spotify.com/artist/5BuWpYnKO5UvKRsppHME2o",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Ott"
-        }
-      ],
-      "venue": {
-        "name": "The Foundry SF",
-        "url": "http://www.songkick.com/concerts/43512379-ott-at-foundry-sf?utm_medium=organic&utm_source=microformat"
       },
       "source": "songkick"
     },
@@ -29494,6 +31725,22 @@
       "venue": {
         "name": "Public Works",
         "url": "http://www.songkick.com/concerts/43581001-stef-mendesidis-at-public-works?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-05",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Cécile McLorin Salvant",
+          "spotifyUrl": "https://open.spotify.com/artist/6PkSULcbxFKkxdgrmPGAvn",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cécile+McLorin+Salvant"
+        }
+      ],
+      "venue": {
+        "name": "Miner Auditorium, SFJAZZ Center",
+        "url": "http://www.songkick.com/concerts/43567961-cecile-mclorin-salvant-at-miner-auditorium-sfjazz-center?utm_medium=organic&utm_source=microformat"
       },
       "source": "songkick"
     },
@@ -29717,6 +31964,22 @@
       "dayName": "Sunday",
       "bands": [
         {
+          "name": "Cécile McLorin Salvant",
+          "spotifyUrl": "https://open.spotify.com/artist/6PkSULcbxFKkxdgrmPGAvn",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cécile+McLorin+Salvant"
+        }
+      ],
+      "venue": {
+        "name": "Miner Auditorium, SFJAZZ Center",
+        "url": "http://www.songkick.com/concerts/43567995-cecile-mclorin-salvant-at-miner-auditorium-sfjazz-center?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-07",
+      "dayName": "Sunday",
+      "bands": [
+        {
           "name": "The Slippers",
           "spotifyUrl": "https://open.spotify.com/artist/5GCo3Uypu0c9iwpfbMvpEb",
           "youtubeUrl": "https://www.youtube.com/results?search_query=The+Slippers"
@@ -29767,22 +32030,6 @@
       "venue": {
         "name": "Thee Stork Club",
         "url": "http://www.songkick.com/concerts/43564357-adam-spry-at-thee-stork-club?utm_medium=organic&utm_source=microformat"
-      },
-      "source": "songkick"
-    },
-    {
-      "date": "2027-02-07",
-      "dayName": "Sunday",
-      "bands": [
-        {
-          "name": "Cécile McLorin Salvant",
-          "spotifyUrl": "https://open.spotify.com/artist/6PkSULcbxFKkxdgrmPGAvn",
-          "youtubeUrl": "https://www.youtube.com/results?search_query=Cécile+McLorin+Salvant"
-        }
-      ],
-      "venue": {
-        "name": "Miner Auditorium, SFJAZZ Center",
-        "url": "http://www.songkick.com/concerts/43567995-cecile-mclorin-salvant-at-miner-auditorium-sfjazz-center?utm_medium=organic&utm_source=microformat"
       },
       "source": "songkick"
     },
@@ -29916,6 +32163,11 @@
           "name": "Droids Attack",
           "spotifyUrl": "https://open.spotify.com/artist/63HlpxK71I6PUEfOnf9a67",
           "youtubeUrl": "https://www.youtube.com/results?search_query=Droids+Attack"
+        },
+        {
+          "name": "Disastroid",
+          "spotifyUrl": "https://open.spotify.com/artist/0FvXrdYwDcgiMIGN8eAbmo",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Disastroid"
         }
       ],
       "venue": {
@@ -30201,6 +32453,1567 @@
       "venue": {
         "name": "Moe's Alley",
         "url": "http://www.songkick.com/concerts/43583141-chuck-prophet-at-moes-alley?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-11",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Jackie Greene",
+          "spotifyUrl": "https://open.spotify.com/artist/5idHaEmJbiGTZ2MBmhmGMV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jackie+Greene"
+        }
+      ],
+      "venue": {
+        "name": "Sweetwater Music Hall",
+        "url": "http://www.songkick.com/concerts/43572605-jackie-greene-at-sweetwater-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-11",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Dark Star Orchestra",
+          "spotifyUrl": "https://open.spotify.com/artist/4VjljDo2biBRVJ1WEXZ8GE",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dark+Star+Orchestra"
+        }
+      ],
+      "venue": {
+        "name": "Golden State Theatre",
+        "url": "http://www.songkick.com/concerts/43443718-dark-star-orchestra-at-golden-state-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-11",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "PROTECT",
+          "spotifyUrl": "https://open.spotify.com/artist/14Ah9L7Sei8VOOty0tZrOR",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Protect"
+        }
+      ],
+      "venue": {
+        "name": "Great American Music Hall",
+        "url": "http://www.songkick.com/concerts/43567203-protect-at-great-american-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-11",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Vincen García",
+          "spotifyUrl": "https://open.spotify.com/artist/1E17v2QgyFXkqxsHngr6YD",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Vincen+García"
+        }
+      ],
+      "venue": {
+        "name": "Yoshi's",
+        "url": "http://www.songkick.com/concerts/43527227-vincen-garcia-at-yoshis?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-11",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "April Magazine",
+          "spotifyUrl": "https://open.spotify.com/artist/6keAC0sBPgw1U4U8qvv9Aa",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=April+Magazine"
+        },
+        {
+          "name": "Glands Of External Secretion",
+          "spotifyUrl": "https://open.spotify.com/artist/4lIWYQF7xxSk9tLIbHyMr5",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Glands+Of+External+Secretion"
+        },
+        {
+          "name": "Famous Mammals",
+          "spotifyUrl": "https://open.spotify.com/artist/78ubQZ3ywPoTIi8VF8JihE",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Famous+Mammals"
+        }
+      ],
+      "venue": {
+        "name": "Thee Stork Club",
+        "url": "http://www.songkick.com/concerts/43561587-april-magazine-at-thee-stork-club?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-12",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Everclear",
+          "spotifyUrl": "https://open.spotify.com/artist/694QW15WkebjcrWgQHzRYF",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Everclear"
+        }
+      ],
+      "venue": {
+        "name": "Golden State Theatre",
+        "url": "http://www.songkick.com/concerts/43585942-everclear-at-golden-state-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-12",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "The Hip Abduction",
+          "spotifyUrl": "https://open.spotify.com/artist/5V46QXboFTCK5MP40SwVRK",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Hip+Abduction"
+        },
+        {
+          "name": "Surf Hat",
+          "spotifyUrl": "https://open.spotify.com/artist/4fFi5poEqNSf7iv0jOwEFy",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Surf+Hat"
+        }
+      ],
+      "venue": {
+        "name": "Castro Theatre",
+        "url": "http://www.songkick.com/concerts/43463241-hip-abduction-at-castro-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-12",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Dark Star Orchestra",
+          "spotifyUrl": "https://open.spotify.com/artist/4VjljDo2biBRVJ1WEXZ8GE",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dark+Star+Orchestra"
+        }
+      ],
+      "venue": {
+        "name": "Fox Theater",
+        "url": "http://www.songkick.com/concerts/43441185-dark-star-orchestra-at-fox-theater?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-12",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Ladysmith Black Mambazo",
+          "spotifyUrl": "https://open.spotify.com/artist/3FdLhnmXynPvZkbILPpB6d",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ladysmith+Black+Mambazo"
+        }
+      ],
+      "venue": {
+        "name": "Bankhead Theater, \tLivermore Valley Performing Arts Center",
+        "url": "http://www.songkick.com/concerts/43534238-ladysmith-black-mambazo-at-bankhead-theater-livermore-valley-performing-arts-center?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-12",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Don Trip",
+          "spotifyUrl": "https://open.spotify.com/artist/0W6Vi3JrMz1BtEOUqG2mcG",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Don+Trip"
+        },
+        {
+          "name": "Tha Landlord",
+          "spotifyUrl": "https://open.spotify.com/artist/5yfMfusUvMsjEhQQ8uPwuu",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tha+Landlord"
+        }
+      ],
+      "venue": {
+        "name": "Cornerstone",
+        "url": "http://www.songkick.com/concerts/43431691-don-trip-at-cornerstone?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-12",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "LEVEL UP",
+          "spotifyUrl": "https://open.spotify.com/artist/1ZpDxqXS6HAvoZyCzQfKRb",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=LEVEL+UP"
+        },
+        {
+          "name": "Modal Nodes",
+          "spotifyUrl": "https://open.spotify.com/artist/7IiQzwRO9HsEcSzTDT6OSS",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Modal+Nodes"
+        },
+        {
+          "name": "shosh",
+          "spotifyUrl": "https://open.spotify.com/artist/3f6n3RzZESaZnpoKit0Sk5",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=shosh"
+        }
+      ],
+      "venue": {
+        "name": "888 Garage - Sf",
+        "url": "http://www.songkick.com/concerts/43552672-level-up-at-888-garage-sf?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-12",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Jackie Greene",
+          "spotifyUrl": "https://open.spotify.com/artist/5idHaEmJbiGTZ2MBmhmGMV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jackie+Greene"
+        }
+      ],
+      "venue": {
+        "name": "Sweetwater Music Hall",
+        "url": "http://www.songkick.com/concerts/43572610-jackie-greene-at-sweetwater-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-13",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Elvis Costello",
+          "spotifyUrl": "https://open.spotify.com/artist/2BGRfQgtzikz1pzAD0kaEn",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Elvis+Costello"
+        }
+      ],
+      "venue": {
+        "name": "The Masonic",
+        "url": "http://www.songkick.com/concerts/43522479-elvis-costello-at-masonic?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-13",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Simple Minds",
+          "spotifyUrl": "https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Simple+Minds"
+        }
+      ],
+      "venue": {
+        "name": "Oakland Arena",
+        "url": "http://www.songkick.com/concerts/43555979-simple-minds-at-oakland-arena?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-13",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Jonathan Richman",
+          "spotifyUrl": "https://open.spotify.com/artist/6hkch2KhRl0tywpeVK5xR5",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jonathan+Richman"
+        }
+      ],
+      "venue": {
+        "name": "Great American Music Hall",
+        "url": "http://www.songkick.com/concerts/43513423-jonathan-richman-at-great-american-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-13",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Richard Thompson",
+          "spotifyUrl": "https://open.spotify.com/artist/5w75MoT8FfcGOMgjgrj1cz",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Richard+Thompson"
+        },
+        {
+          "name": "Quinn Bachand",
+          "spotifyUrl": "https://open.spotify.com/artist/6r3J63PBwd7l52zv71CMof",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Quinn+Bachand"
+        }
+      ],
+      "venue": {
+        "name": "Castro Theatre",
+        "url": "http://www.songkick.com/concerts/43463487-richard-thompson-at-castro-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-13",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Noizu",
+          "spotifyUrl": "https://open.spotify.com/artist/3VRyybsQu0MDG0F2LBxnv7",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Noizu"
+        }
+      ],
+      "venue": {
+        "name": "PURE Nightclub",
+        "url": "http://www.songkick.com/concerts/43534256-noizu-at-pure-nightclub?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-13",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Forever Grey",
+          "spotifyUrl": "https://open.spotify.com/artist/3HSpbkijRqVAa1bn0hyEfz",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Forever+Grey"
+        },
+        {
+          "name": "Ssleeping Desiress",
+          "spotifyUrl": "https://open.spotify.com/artist/4fDRRcMe3Ci8lhq01OaVlI",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ssleeping+Desiress"
+        }
+      ],
+      "venue": {
+        "name": "Brick & Mortar Music Hall",
+        "url": "http://www.songkick.com/concerts/43582598-forever-grey-at-brick-and-mortar-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-13",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Interplanetary Criminal",
+          "spotifyUrl": "https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Interplanetary+Criminal"
+        },
+        {
+          "name": "RIRIA",
+          "spotifyUrl": "https://open.spotify.com/artist/1J6OD7vLbjEuFVgVRlusmS",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Riria"
+        }
+      ],
+      "venue": {
+        "name": "Regency Ballroom",
+        "url": "http://www.songkick.com/concerts/43467244-interplanetary-criminal-at-regency-ballroom?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-13",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "LEVEL UP",
+          "spotifyUrl": "https://open.spotify.com/artist/1ZpDxqXS6HAvoZyCzQfKRb",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=LEVEL+UP"
+        },
+        {
+          "name": "Costa",
+          "spotifyUrl": "https://open.spotify.com/artist/6z3BnhUK5HEOfpdMmhx6TH",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Costa"
+        },
+        {
+          "name": "St. Mary",
+          "spotifyUrl": "https://open.spotify.com/artist/2lntMaVHOro0wJYMYHco9d",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=St.+Mary"
+        },
+        {
+          "name": "Izadi",
+          "spotifyUrl": "https://open.spotify.com/artist/74ldOkcio7YXoirKWjlBd0",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Izadi"
+        }
+      ],
+      "venue": {
+        "name": "The Midway",
+        "url": "http://www.songkick.com/concerts/43449443-level-up-at-midway?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-14",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Polyphia",
+          "spotifyUrl": "https://open.spotify.com/artist/4vGrte8FDu062Ntj0RsPiZ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Polyphia"
+        },
+        {
+          "name": "Ladrones (MX)",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ladrones+(MX)"
+        },
+        {
+          "name": "RJ Pasin",
+          "spotifyUrl": "https://open.spotify.com/artist/3BTY807ipaaT6QHW1tHTt0",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=RJ+Pasin"
+        }
+      ],
+      "venue": {
+        "name": "The Masonic",
+        "url": "http://www.songkick.com/concerts/43278565-polyphia-at-masonic?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-14",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Ikkimel",
+          "spotifyUrl": "https://open.spotify.com/artist/0CzoJbqBbtBNLArLyAFDPn",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ikkimel"
+        }
+      ],
+      "venue": {
+        "name": "The Independent",
+        "url": "http://www.songkick.com/concerts/43421603-ikkimel-at-independent?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-14",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Computer Kill",
+          "spotifyUrl": "https://open.spotify.com/artist/3u50Zfk1E0uxAbFwDIEqof",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Computer+Kill"
+        },
+        {
+          "name": "Future Nobodies",
+          "spotifyUrl": "https://open.spotify.com/artist/4GMN5lzHF0l56piLOQXhBH",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Future+Nobodies"
+        }
+      ],
+      "venue": {
+        "name": "Brick & Mortar Music Hall",
+        "url": "http://www.songkick.com/concerts/43555334-computer-kill-at-brick-and-mortar-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-14",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Pancho Barraza",
+          "spotifyUrl": "https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Pancho+Barraza"
+        }
+      ],
+      "venue": {
+        "name": "SAP Center at San Jose",
+        "url": "http://www.songkick.com/concerts/43513058-pancho-barraza-at-sap-center-at-san-jose?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-14",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Middle-Aged Queers",
+          "spotifyUrl": "https://open.spotify.com/artist/4bXqTVV44kO06WxWJBGoZT",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Middle-Aged+Queers"
+        },
+        {
+          "name": "The Iron Roses",
+          "spotifyUrl": "https://open.spotify.com/artist/4E39TiZAnl2g2uCpWI9L96",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Iron+Roses"
+        },
+        {
+          "name": "Lokeigh",
+          "spotifyUrl": "https://open.spotify.com/artist/7GyMaGCz1UY5JxNDQeIIHB",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Lokeigh"
+        },
+        {
+          "name": "Euthanized",
+          "spotifyUrl": "https://open.spotify.com/artist/1802xreEeKtr4AuuVFE9bE",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Euthanized"
+        }
+      ],
+      "venue": {
+        "name": "924 Gilman",
+        "url": "http://www.songkick.com/concerts/43533394-middleaged-queers-at-924-gilman?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-14",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Grupo Alfa 7",
+          "spotifyUrl": "https://open.spotify.com/artist/03TBR2ffZqsm38E9bXhSuZ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Grupo+Alfa+7"
+        },
+        {
+          "name": "Grupo Romance",
+          "spotifyUrl": "https://open.spotify.com/artist/41zjYa33Hb5JoyXyoSFEDP",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Grupo+Romance"
+        }
+      ],
+      "venue": {
+        "name": "Antioch Ranch Sports Arena",
+        "url": "http://www.songkick.com/concerts/43517595-grupo-alfa-7-at-antioch-ranch-sports-arena?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-14",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Arturo Sandoval",
+          "spotifyUrl": "https://open.spotify.com/artist/0MGQZNEMaEICyku3cSDrnJ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Arturo+Sandoval"
+        }
+      ],
+      "venue": {
+        "name": "Yoshi's",
+        "url": "http://www.songkick.com/concerts/43528354-arturo-sandoval-at-yoshis?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-14",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Natalia Jimenez",
+          "spotifyUrl": "https://open.spotify.com/artist/0j8QSBQZ9MNSGjHr1Vll1R",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Natalia+Jimenez"
+        }
+      ],
+      "venue": {
+        "name": "San Jose Civic",
+        "url": "http://www.songkick.com/festivals/3813491-natalia-jimenez-la-jimenez/id/43510911-natalia-jimenez-la-jimenez-2027?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-15",
+      "dayName": "Monday",
+      "bands": [
+        {
+          "name": "John Davis & The Cicadas",
+          "spotifyUrl": "https://open.spotify.com/artist/04vj59Wk7XnfsV0RxEhJOX",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=John+Davis+&+The+Cicadas"
+        },
+        {
+          "name": "Mayya",
+          "spotifyUrl": "https://open.spotify.com/artist/0tU3eggES9ot2aX2bHdhlu",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mayya"
+        }
+      ],
+      "venue": {
+        "name": "El Rio",
+        "url": "http://www.songkick.com/concerts/43576051-john-davis-and-the-cicadas-at-el-rio?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-16",
+      "dayName": "Tuesday",
+      "bands": [
+        {
+          "name": "Sylvie",
+          "spotifyUrl": "https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sylvie"
+        }
+      ],
+      "venue": {
+        "name": "The Crepe Place",
+        "url": "http://www.songkick.com/concerts/43503997-sylvie-at-crepe-place?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-16",
+      "dayName": "Tuesday",
+      "bands": [
+        {
+          "name": "Hamilton de Holanda",
+          "spotifyUrl": "https://open.spotify.com/artist/5Bn4jYRlfMfbxVwfPDGeL8",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Hamilton+de+Holanda"
+        }
+      ],
+      "venue": {
+        "name": "Yoshi's",
+        "url": "http://www.songkick.com/concerts/43553777-hamilton-de-holanda-at-yoshis?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-16",
+      "dayName": "Tuesday",
+      "bands": [
+        {
+          "name": "Mariel Buckley",
+          "spotifyUrl": "https://open.spotify.com/artist/7lghcHbrdt7sqHWeya15aV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mariel+Buckley"
+        }
+      ],
+      "venue": {
+        "name": "The Royal Exchange",
+        "url": "http://www.songkick.com/concerts/43542996-mariel-buckley-at-royal-exchange?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-16",
+      "dayName": "Tuesday",
+      "bands": [
+        {
+          "name": "Tea Eater",
+          "spotifyUrl": "https://open.spotify.com/artist/3FciIugTOKEY4lxv8bPhxj",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tea+Eater"
+        },
+        {
+          "name": "Jasno Swarez",
+          "spotifyUrl": "https://open.spotify.com/artist/08InWcbGQ8hw2AjPCdDZCu",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jasno+Swarez"
+        }
+      ],
+      "venue": {
+        "name": "Spats",
+        "url": "http://www.songkick.com/concerts/43563156-tea-eater-at-spats?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-16",
+      "dayName": "Tuesday",
+      "bands": [
+        {
+          "name": "Mike Gordon",
+          "spotifyUrl": "https://open.spotify.com/artist/2Onb70uN9rRM3VMerSpA37",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mike+Gordon"
+        }
+      ],
+      "venue": {
+        "name": "Felton Music Hall",
+        "url": "http://www.songkick.com/concerts/43555984-mike-gordon-at-felton-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-17",
+      "dayName": "Wednesday",
+      "bands": [
+        {
+          "name": "The Bouncing Souls",
+          "spotifyUrl": "https://open.spotify.com/artist/3mvTAjG7rcyk7DQzLwauzV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Bouncing+Souls"
+        },
+        {
+          "name": "The Suicide Machines",
+          "spotifyUrl": "https://open.spotify.com/artist/31v7ijnAMVL9V7Uzr1sFcI",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Suicide+Machines"
+        }
+      ],
+      "venue": {
+        "name": "UC Theatre",
+        "url": "http://www.songkick.com/concerts/43205208-bouncing-souls-at-uc-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-17",
+      "dayName": "Wednesday",
+      "bands": [
+        {
+          "name": "Rhett Miller",
+          "spotifyUrl": "https://open.spotify.com/artist/0wNZd1CMOsFZ0TiBhlqjD5",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Rhett+Miller"
+        },
+        {
+          "name": "Tift Merritt",
+          "spotifyUrl": "https://open.spotify.com/artist/2jL1PBvL0gBZBPk6B38p3z",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tift+Merritt"
+        },
+        {
+          "name": "Robbie Fulks",
+          "spotifyUrl": "https://open.spotify.com/artist/0l5iOYpiSkQFYR3uPNoMDe",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Robbie+Fulks"
+        }
+      ],
+      "venue": {
+        "name": "Palace of Fine Arts",
+        "url": "http://www.songkick.com/concerts/43561163-rhett-miller-at-palace-of-fine-arts?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-17",
+      "dayName": "Wednesday",
+      "bands": [
+        {
+          "name": "Ottmar Liebert",
+          "spotifyUrl": "https://open.spotify.com/artist/1AhYnfs5mzb3ennyLFXlYD",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ottmar+Liebert"
+        }
+      ],
+      "venue": {
+        "name": "Golden State Theatre",
+        "url": "http://www.songkick.com/concerts/43543001-ottmar-liebert-at-golden-state-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-17",
+      "dayName": "Wednesday",
+      "bands": [
+        {
+          "name": "Codefendants",
+          "spotifyUrl": "https://open.spotify.com/artist/6HBfXt98QpP7QVDPLHjHTe",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Codefendants"
+        },
+        {
+          "name": "Jakob Nowell and THE CASTLE",
+          "spotifyUrl": "https://open.spotify.com/artist/0D4JnDxTBaTWJzH4BXU8Ro",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jakob+Nowell+And+The+Castle"
+        }
+      ],
+      "venue": {
+        "name": "The Independent",
+        "url": "http://www.songkick.com/concerts/43489475-codefendants-at-independent?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-17",
+      "dayName": "Wednesday",
+      "bands": [
+        {
+          "name": "Mike Gordon",
+          "spotifyUrl": "https://open.spotify.com/artist/2Onb70uN9rRM3VMerSpA37",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mike+Gordon"
+        }
+      ],
+      "venue": {
+        "name": "The Fillmore",
+        "url": "http://www.songkick.com/concerts/43550429-mike-gordon-at-fillmore?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-17",
+      "dayName": "Wednesday",
+      "bands": [
+        {
+          "name": "L.A.B (NZ)",
+          "spotifyUrl": "https://open.spotify.com/artist/3eAOH2az3fQIfX2UAw0FfC",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=L.A.B+(NZ)"
+        },
+        {
+          "name": "Seven Suns",
+          "spotifyUrl": "https://open.spotify.com/artist/5FTYU5aHt1zPhPghxOiTNq",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Seven+Suns"
+        }
+      ],
+      "venue": {
+        "name": "Café du Nord",
+        "url": "http://www.songkick.com/concerts/43440897-lab-nz-at-cafe-du-nord?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-17",
+      "dayName": "Wednesday",
+      "bands": [
+        {
+          "name": "Ciaran",
+          "spotifyUrl": "https://open.spotify.com/artist/5HgoNOsxY7EPHk2MvsECfc",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ciaran"
+        }
+      ],
+      "venue": {
+        "name": "Great American Music Hall",
+        "url": "http://www.songkick.com/concerts/43513406-ciaran-at-great-american-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-17",
+      "dayName": "Wednesday",
+      "bands": [
+        {
+          "name": "Open Mic Night",
+          "spotifyUrl": "https://open.spotify.com/artist/0FpSIPcN4asFqUA23wzgtG",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=open+mic+night"
+        },
+        {
+          "name": "Dennis Haneda",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dennis+Haneda"
+        }
+      ],
+      "venue": {
+        "name": "HopMonk Tavern - Novato",
+        "url": "http://www.songkick.com/concerts/43586438-open-mic-night-at-hopmonk-tavern-novato?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-18",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Empress Of",
+          "spotifyUrl": "https://open.spotify.com/artist/5QuBVnBPEzwYvFrgBbwpmU",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Empress+Of"
+        }
+      ],
+      "venue": {
+        "name": "The Independent",
+        "url": "http://www.songkick.com/concerts/43553099-empress-of-at-independent?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-18",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Nu Genea",
+          "spotifyUrl": "https://open.spotify.com/artist/77J3V0V7sEOf5ifCDBSNaJ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Nu+Genea"
+        }
+      ],
+      "venue": {
+        "name": "Castro Theatre",
+        "url": "http://www.songkick.com/concerts/43526031-nu-genea-at-castro-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-18",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Howie Day",
+          "spotifyUrl": "https://open.spotify.com/artist/0ekbDNE2eOq8QiaXM34wer",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Howie+Day"
+        }
+      ],
+      "venue": {
+        "name": "Sweetwater Music Hall",
+        "url": "http://www.songkick.com/concerts/43530400-howie-day-at-sweetwater-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-18",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Sun Ra Arkestra",
+          "spotifyUrl": "https://open.spotify.com/artist/5V5vvh5MgM7vDuPp4lJYkh",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sun+Ra+Arkestra"
+        }
+      ],
+      "venue": {
+        "name": "Rio Theatre",
+        "url": "http://www.songkick.com/concerts/43536524-sun-ra-arkestra-at-rio-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-18",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "the Criticals",
+          "spotifyUrl": "https://open.spotify.com/artist/6ArhcOX0zzUe8GDzLTgBrK",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=the+Criticals"
+        }
+      ],
+      "venue": {
+        "name": "Café du Nord",
+        "url": "http://www.songkick.com/concerts/43562642-criticals-at-cafe-du-nord?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-18",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Alarico",
+          "spotifyUrl": "https://open.spotify.com/artist/3160Uht6QdGT17EECSPWAO",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Alarico"
+        }
+      ],
+      "venue": {
+        "name": "1015 Folsom",
+        "url": "http://www.songkick.com/concerts/43573889-alarico-at-1015-folsom?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-18",
+      "dayName": "Thursday",
+      "bands": [
+        {
+          "name": "Home Free",
+          "spotifyUrl": "https://open.spotify.com/artist/2MSlGNpwXDScUdspOK6TS7",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Home+Free"
+        }
+      ],
+      "venue": {
+        "name": "Golden State Theatre",
+        "url": "http://www.songkick.com/concerts/43577635-home-free-at-golden-state-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-19",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Jordan Rakei",
+          "spotifyUrl": "https://open.spotify.com/artist/24icoQNJSEWNu3XvqKBR68",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Jordan+Rakei"
+        }
+      ],
+      "venue": {
+        "name": "Regency Ballroom",
+        "url": "http://www.songkick.com/concerts/43410424-jordan-rakei-at-regency-ballroom?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-19",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Fink",
+          "spotifyUrl": "https://open.spotify.com/artist/55ocBv5fLgTgEXvxCulm9s",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Fink"
+        },
+        {
+          "name": "Maggie Koerner",
+          "spotifyUrl": "https://open.spotify.com/artist/0I21YuJNE9DbkOcacgbQoe",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Maggie+Koerner"
+        }
+      ],
+      "venue": {
+        "name": "The Independent",
+        "url": "http://www.songkick.com/concerts/43387507-fink-at-independent?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-19",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Sun Kil Moon",
+          "spotifyUrl": "https://open.spotify.com/artist/4G0XDEk7RbA4BBCTs917U9",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Sun+Kil+Moon"
+        }
+      ],
+      "venue": {
+        "name": "Felton Music Hall",
+        "url": "http://www.songkick.com/concerts/43539471-sun-kil-moon-at-felton-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-19",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Los Lobos",
+          "spotifyUrl": "https://open.spotify.com/artist/6OWapcJm9xd55ci9CYbAuT",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Los+Lobos"
+        }
+      ],
+      "venue": {
+        "name": "The Fillmore",
+        "url": "http://www.songkick.com/concerts/43563064-los-lobos-at-fillmore?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-19",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Mavis Staples",
+          "spotifyUrl": "https://open.spotify.com/artist/0cTSCsVx04SSht9V6cpKN0",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mavis+Staples"
+        }
+      ],
+      "venue": {
+        "name": "Miner Auditorium, SFJAZZ Center",
+        "url": "http://www.songkick.com/concerts/43524689-mavis-staples-at-miner-auditorium-sfjazz-center?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-19",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Howie Day",
+          "spotifyUrl": "https://open.spotify.com/artist/0ekbDNE2eOq8QiaXM34wer",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Howie+Day"
+        }
+      ],
+      "venue": {
+        "name": "Almost Famous Wine Lounge",
+        "url": "http://www.songkick.com/concerts/43493082-howie-day-at-almost-famous-wine-lounge?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-19",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Wynton Marsalis",
+          "spotifyUrl": "https://open.spotify.com/artist/375zxMmh2cSgUzFFnva0O7",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Wynton+Marsalis"
+        }
+      ],
+      "venue": {
+        "name": "Zellerbach Hall, UC Berkeley",
+        "url": "http://www.songkick.com/concerts/43499351-wynton-marsalis-at-zellerbach-hall-uc-berkeley?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-19",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Darren Criss",
+          "spotifyUrl": "https://open.spotify.com/artist/3nQ59hkeciYoR6RreQL4Rv",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Darren+Criss"
+        }
+      ],
+      "venue": {
+        "name": "Curran Theatre",
+        "url": "http://www.songkick.com/concerts/43583976-darren-criss-at-curran-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-19",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Modeselektor",
+          "spotifyUrl": "https://open.spotify.com/artist/2jYMYP2SVifgmzNRQJx3SJ",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Modeselektor"
+        }
+      ],
+      "venue": {
+        "name": "Gray Area",
+        "url": "http://www.songkick.com/festivals/3818605-noise-pop-fest-presents-modeselektor-live/id/43576026-noise-pop-fest-presents-modeselektor-live-2027?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-19",
+      "dayName": "Friday",
+      "bands": [
+        {
+          "name": "Levitation Room",
+          "spotifyUrl": "https://open.spotify.com/artist/0SVxQVCnJn1BNUMY9ZcRO4",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Levitation+Room"
+        },
+        {
+          "name": "Bardo",
+          "spotifyUrl": "https://open.spotify.com/artist/4YYQ7Q0261K5rIEs0SQZIi",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bardo"
+        }
+      ],
+      "venue": {
+        "name": "Bottom of the Hill",
+        "url": "http://www.songkick.com/festivals/3818607-noise-pop-fest-presents-levitation-room/id/43576028-noise-pop-fest-presents-levitation-room-2027?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-20",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Doobie Brothers",
+          "spotifyUrl": "https://open.spotify.com/artist/39T6qqI0jDtSWWioX8eGJz",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Doobie+Brothers"
+        }
+      ],
+      "venue": {
+        "name": "Historic BAL Theatre",
+        "url": "http://www.songkick.com/concerts/43574085-doobie-brothers-at-historic-bal-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-20",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "TWO LANES",
+          "spotifyUrl": "https://open.spotify.com/artist/7mnuMLgvXdCWzyB4sQCG7k",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=TWO+LANES"
+        }
+      ],
+      "venue": {
+        "name": "Gray Area Theater",
+        "url": "http://www.songkick.com/concerts/43516078-two-lanes-at-gray-area-theater?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-20",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Los Tigres del Norte",
+          "spotifyUrl": "https://open.spotify.com/artist/3hYtANQYrE6pd2PbtEyTIy",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Los+Tigres+del+Norte"
+        }
+      ],
+      "venue": {
+        "name": "SAP Center at San Jose",
+        "url": "http://www.songkick.com/concerts/43428920-los-tigres-del-norte-at-sap-center-at-san-jose?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-20",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "BoomBox",
+          "spotifyUrl": "https://open.spotify.com/artist/3UBLa2huRORV0HmGQq3fGs",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=BoomBox"
+        }
+      ],
+      "venue": {
+        "name": "The Foundry SF",
+        "url": "http://www.songkick.com/concerts/43468161-boombox-at-foundry-sf?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-20",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Mavis Staples",
+          "spotifyUrl": "https://open.spotify.com/artist/0cTSCsVx04SSht9V6cpKN0",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mavis+Staples"
+        }
+      ],
+      "venue": {
+        "name": "Miner Auditorium, SFJAZZ Center",
+        "url": "http://www.songkick.com/concerts/43524690-mavis-staples-at-miner-auditorium-sfjazz-center?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-20",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "The Expendables",
+          "spotifyUrl": "https://open.spotify.com/artist/2OpHxx1SArSMlBrIMM0aV9",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=The+Expendables"
+        }
+      ],
+      "venue": {
+        "name": "Felton Music Hall",
+        "url": "http://www.songkick.com/concerts/43561598-expendables-at-felton-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-20",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Grupo Pesado",
+          "spotifyUrl": null,
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Grupo+Pesado"
+        },
+        {
+          "name": "Cardenales De Nuevo Leon",
+          "spotifyUrl": "https://open.spotify.com/artist/0GpuSge5ffZ053NhXxgQkV",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cardenales+De+Nuevo+Leon"
+        }
+      ],
+      "venue": {
+        "name": "San Jose Civic",
+        "url": "http://www.songkick.com/concerts/43540383-grupo-pesado-at-san-jose-civic?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-20",
+      "dayName": "Saturday",
+      "bands": [
+        {
+          "name": "Wynton Marsalis",
+          "spotifyUrl": "https://open.spotify.com/artist/375zxMmh2cSgUzFFnva0O7",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Wynton+Marsalis"
+        }
+      ],
+      "venue": {
+        "name": "Bing Concert Hall, Stanford University",
+        "url": "http://www.songkick.com/concerts/43499352-wynton-marsalis-at-bing-concert-hall-stanford-university?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-21",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Destroyer",
+          "spotifyUrl": "https://open.spotify.com/artist/4n31svBA9GGIYxGxgrQaRK",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Destroyer"
+        }
+      ],
+      "venue": {
+        "name": "Café du Nord",
+        "url": "http://www.songkick.com/concerts/43561548-destroyer-at-cafe-du-nord?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-21",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Fink",
+          "spotifyUrl": "https://open.spotify.com/artist/55ocBv5fLgTgEXvxCulm9s",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Fink"
+        },
+        {
+          "name": "Maggie Koerner",
+          "spotifyUrl": "https://open.spotify.com/artist/0I21YuJNE9DbkOcacgbQoe",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Maggie+Koerner"
+        }
+      ],
+      "venue": {
+        "name": "Felton Music Hall",
+        "url": "http://www.songkick.com/concerts/43409557-fink-at-felton-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-21",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Lennon Stella",
+          "spotifyUrl": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Lennon+Stella"
+        },
+        {
+          "name": "Kate Stephenson",
+          "spotifyUrl": "https://open.spotify.com/artist/5RAwXhLQfEX5khIsfnvDne",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Kate+Stephenson"
+        }
+      ],
+      "venue": {
+        "name": "Castro Theatre",
+        "url": "http://www.songkick.com/concerts/43556867-lennon-stella-at-castro-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-21",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Bella Poarch",
+          "spotifyUrl": "https://open.spotify.com/artist/26cMerAxjx9GedFt0lMDjm",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Bella+Poarch"
+        }
+      ],
+      "venue": {
+        "name": "The Independent",
+        "url": "http://www.songkick.com/concerts/43450156-bella-poarch-at-independent?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-21",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Railroad Earth",
+          "spotifyUrl": "https://open.spotify.com/artist/6ijT84fUReKCGYV3MjhB2y",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Railroad+Earth"
+        }
+      ],
+      "venue": {
+        "name": "Golden State Theatre",
+        "url": "http://www.songkick.com/concerts/43543064-railroad-earth-at-golden-state-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-21",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Chris Cagle",
+          "spotifyUrl": "https://open.spotify.com/artist/1zhIzONVRlTfD1VQRauHMl",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Chris+Cagle"
+        }
+      ],
+      "venue": {
+        "name": "Heritage Theatre",
+        "url": "http://www.songkick.com/concerts/43534313-chris-cagle-at-heritage-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-21",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "John Wesley Harding",
+          "spotifyUrl": "https://open.spotify.com/artist/4ljMUpFLXEVZWUrdHtuEzw",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=John+Wesley+Harding"
+        }
+      ],
+      "venue": {
+        "name": "HopMonk Tavern - Novato",
+        "url": "http://www.songkick.com/concerts/43508598-john-wesley-harding-at-hopmonk-tavern-novato?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-21",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Dumpstaphunk",
+          "spotifyUrl": "https://open.spotify.com/artist/6LvO4vaTTJhCAdpITMpDvC",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Dumpstaphunk"
+        },
+        {
+          "name": "Ivan Neville",
+          "spotifyUrl": "https://open.spotify.com/artist/0xHoBLKrp48wAlwpy54lRv",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Ivan+Neville"
+        }
+      ],
+      "venue": {
+        "name": "Guild Theatre",
+        "url": "http://www.songkick.com/concerts/43463165-dumpstaphunk-at-guild-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-21",
+      "dayName": "Sunday",
+      "bands": [
+        {
+          "name": "Destroyer",
+          "spotifyUrl": "https://open.spotify.com/artist/4n31svBA9GGIYxGxgrQaRK",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Destroyer"
+        }
+      ],
+      "venue": {
+        "name": "Swedish American Hall",
+        "url": "http://www.songkick.com/festivals/3819508-noise-pop-fest-presents-destroyer-solo/id/43587328-noise-pop-fest-presents-destroyer-solo-2027?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-22",
+      "dayName": "Monday",
+      "bands": [
+        {
+          "name": "Cut Worms",
+          "spotifyUrl": "https://open.spotify.com/artist/2upjmNmngAXZcra9dQRR2l",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cut+Worms"
+        }
+      ],
+      "venue": {
+        "name": "Café du Nord",
+        "url": "http://www.songkick.com/concerts/43475131-cut-worms-at-cafe-du-nord?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-22",
+      "dayName": "Monday",
+      "bands": [
+        {
+          "name": "Uriah Heep",
+          "spotifyUrl": "https://open.spotify.com/artist/45O9BwPMyywM755SYUK0sP",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Uriah+Heep"
+        }
+      ],
+      "venue": {
+        "name": "Guild Theatre",
+        "url": "http://www.songkick.com/concerts/43527651-uriah-heep-at-guild-theatre?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-22",
+      "dayName": "Monday",
+      "bands": [
+        {
+          "name": "Caravan 222",
+          "spotifyUrl": "https://open.spotify.com/artist/06C02LEWb0L9uKLXwoSihB",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Caravan+222"
+        }
+      ],
+      "venue": {
+        "name": "Kilowatt",
+        "url": "http://www.songkick.com/concerts/43561982-caravan-222-at-kilowatt?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-22",
+      "dayName": "Monday",
+      "bands": [
+        {
+          "name": "Lorraine",
+          "spotifyUrl": "https://open.spotify.com/artist/3WIEhuvxPBV9aPjR9uoTe7",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Lorraine"
+        }
+      ],
+      "venue": {
+        "name": "The Independent",
+        "url": "http://www.songkick.com/concerts/43572643-lorraine-at-independent?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-22",
+      "dayName": "Monday",
+      "bands": [
+        {
+          "name": "Tinsley Ellis",
+          "spotifyUrl": "https://open.spotify.com/artist/56LMX8mqaIhJCaxjZBM1on",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Tinsley+Ellis"
+        }
+      ],
+      "venue": {
+        "name": "Sweetwater Music Hall",
+        "url": "http://www.songkick.com/concerts/43583994-tinsley-ellis-at-sweetwater-music-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-22",
+      "dayName": "Monday",
+      "bands": [
+        {
+          "name": "Cut Worms",
+          "spotifyUrl": "https://open.spotify.com/artist/2upjmNmngAXZcra9dQRR2l",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Cut+Worms"
+        }
+      ],
+      "venue": {
+        "name": "Swedish American Hall",
+        "url": "http://www.songkick.com/festivals/3819511-noise-pop-fest-presents-cut-worms-solo/id/43587342-noise-pop-fest-presents-cut-worms-solo-2027?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-23",
+      "dayName": "Tuesday",
+      "bands": [
+        {
+          "name": "Trampled by Turtles",
+          "spotifyUrl": "https://open.spotify.com/artist/3GjVVVcFmUgEJEAAsbGkf4",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Trampled+By+Turtles"
+        }
+      ],
+      "venue": {
+        "name": "The Fillmore",
+        "url": "http://www.songkick.com/concerts/43510849-trampled-by-turtles-at-fillmore?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-23",
+      "dayName": "Tuesday",
+      "bands": [
+        {
+          "name": "Amira Elfeky",
+          "spotifyUrl": "https://open.spotify.com/artist/6Z4kwq0LOaYQW2CqudoOIk",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Amira+Elfeky"
+        },
+        {
+          "name": "MY UPSIDE DOWN",
+          "spotifyUrl": "https://open.spotify.com/artist/3SGr6aDUx9FdbGZRuxtUPX",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=My+Upside+Down"
+        },
+        {
+          "name": "Meghan Curtin",
+          "spotifyUrl": "https://open.spotify.com/artist/4aMCwH4geSzHn9U4sHXvzB",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Meghan+Curtin"
+        }
+      ],
+      "venue": {
+        "name": "The Independent",
+        "url": "http://www.songkick.com/concerts/43518869-amira-elfeky-at-independent?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-23",
+      "dayName": "Tuesday",
+      "bands": [
+        {
+          "name": "Joyce Wrice",
+          "spotifyUrl": "https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Joyce+Wrice"
+        },
+        {
+          "name": "Girlfriend",
+          "spotifyUrl": "https://open.spotify.com/artist/1ao4XlZGazbxbP6V3k4SnY",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Girlfriend"
+        },
+        {
+          "name": "Mixed Feelings",
+          "spotifyUrl": "https://open.spotify.com/artist/6wnikTsr4A4y3Eiwpcmjh0",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=Mixed+Feelings"
+        }
+      ],
+      "venue": {
+        "name": "August Hall",
+        "url": "http://www.songkick.com/concerts/43510805-joyce-wrice-at-august-hall?utm_medium=organic&utm_source=microformat"
+      },
+      "source": "songkick"
+    },
+    {
+      "date": "2027-02-23",
+      "dayName": "Tuesday",
+      "bands": [
+        {
+          "name": "@",
+          "spotifyUrl": "https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh",
+          "youtubeUrl": "https://www.youtube.com/results?search_query=@"
+        }
+      ],
+      "venue": {
+        "name": "Great Star Theater",
+        "url": "http://www.songkick.com/concerts/43413006--at-great-star-theater?utm_medium=organic&utm_source=microformat"
       },
       "source": "songkick"
     }
