@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23T12:46:44+00:00",
-  "weekStart": "2026-12-23",
-  "weekEnd": "2026-12-30",
+  "generated": "2026-12-24T12:52:25+00:00",
+  "weekStart": "2026-12-24",
+  "weekEnd": "2026-12-31",
   "artists": [
     {
       "name": "Jimmy James",
@@ -60,30 +60,30 @@
       ]
     },
     {
-      "name": "Man Or Astro-Man?",
+      "name": "Tchotchke",
       "showCount": 3,
       "shows": [
         {
-          "date": "2026-12-28",
-          "venue": "Bottom of the Hill"
-        },
-        {
           "date": "2026-12-29",
-          "venue": "Bottom of the Hill"
+          "venue": "Hopmonk"
         },
         {
-          "date": "2026-12-27",
+          "date": "2026-12-30",
           "venue": "Moe's Alley"
+        },
+        {
+          "date": "2026-12-31",
+          "venue": "Chapel"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "6pLfrcn8DfDLW0tV3UYFjE",
-          "name": "Antimatter Man"
+          "id": "3PgZYQuWDSnqToxewwcWQt",
+          "name": "Tchotchkes"
         },
         {
-          "id": "6e0Ub6lXCdpZz5lX7ObJeo",
-          "name": "Rocketship XL-3"
+          "id": "5yin378VR4RttMdIrKidgt",
+          "name": "Longing Delights"
         }
       ]
     },
@@ -116,6 +116,34 @@
       ]
     },
     {
+      "name": "The Lemon Twigs",
+      "showCount": 3,
+      "shows": [
+        {
+          "date": "2026-12-29",
+          "venue": "Hopmonk"
+        },
+        {
+          "date": "2026-12-30",
+          "venue": "Moe's Alley"
+        },
+        {
+          "date": "2026-12-31",
+          "venue": "Chapel"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3pEcnxCxeCC2AwHrYfo9AU",
+          "name": "I Just Can't Get Over Losing You"
+        },
+        {
+          "id": "2yQZb6olDzx2fAe184gxvr",
+          "name": "Corner Of My Eye"
+        }
+      ]
+    },
+    {
       "name": "Ty Segall",
       "showCount": 3,
       "shows": [
@@ -144,74 +172,26 @@
       ]
     },
     {
-      "name": "37 Houses",
+      "name": "Alex Unger",
       "showCount": 2,
       "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "Faction Brewing"
-        },
         {
           "date": "2026-12-30",
-          "venue": "Hotel Utah"
+          "venue": "Independent"
+        },
+        {
+          "date": "2026-12-31",
+          "venue": "Independent"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "4nVewfRvkoNyKrTAhLJJCI",
-          "name": "Honesty is Everything"
+          "id": "0cCrsXUyzZFjmTJbhtfwY6",
+          "name": "BITR"
         },
         {
-          "id": "3ZJyWSF33dmALOGmYu4tuI",
-          "name": "Helium"
-        }
-      ]
-    },
-    {
-      "name": "Abyssium",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "Danny Murry's"
-        },
-        {
-          "date": "2026-12-30",
-          "venue": "Arlene Francis Center"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "2voSdsYq3vbi3ltTEzsnk6",
-          "name": "What Lies Beneath"
-        },
-        {
-          "id": "5xMtb9GRV0Iga64m6daOvt",
-          "name": "Solitary"
-        }
-      ]
-    },
-    {
-      "name": "Ali Wong",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "The Masonic"
-        },
-        {
-          "date": "2026-12-26",
-          "venue": "The Masonic"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "55p8p5fuL2BR656S2cmTcz",
-          "name": "Shitting at Work"
-        },
-        {
-          "id": "1568z3iRsvbwdOnKKdXRKT",
-          "name": "A Rare Sight"
+          "id": "5t1jJVtYsI39C1gM5UP2w5",
+          "name": "Inertia"
         }
       ]
     },
@@ -236,78 +216,6 @@
         {
           "id": "4BZZF85cZXl7zl7ajFnQ0y",
           "name": "Salt"
-        }
-      ]
-    },
-    {
-      "name": "BenDeLaCreme",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Golden Gate Theatre"
-        },
-        {
-          "date": "2026-12-28",
-          "venue": "Golden Gate Theatre"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3YdyRJPNJK3Efim6XfoAU9",
-          "name": "Santa Fa-La-La"
-        },
-        {
-          "id": "2pgOoCFRKUqRCi71iwi7jH",
-          "name": "Everyone Is Traumatized by Christmas"
-        }
-      ]
-    },
-    {
-      "name": "Boney James",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-29",
-          "venue": "Yoshi's"
-        },
-        {
-          "date": "2026-12-30",
-          "venue": "Yoshi's"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4kUwH75A8Dc6PxA3Kl0Yif",
-          "name": "Boneyizm"
-        },
-        {
-          "id": "5qsm0eGh4vPXOOEKNrH6cX",
-          "name": "Hold On Tight"
-        }
-      ]
-    },
-    {
-      "name": "Brendan Kelly",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "Phoenix Theater"
-        },
-        {
-          "date": "2026-12-24",
-          "venue": "Gilman Brewery Company"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0NN11ArHB6a3R89CcHResT",
-          "name": "Suffer the Children, Come Unto Me"
-        },
-        {
-          "id": "3MDMfxJvi2jTnLoa4WPo20",
-          "name": "Doin' Crimes"
         }
       ]
     },
@@ -360,98 +268,46 @@
       ]
     },
     {
-      "name": "Claybrook",
+      "name": "CJ Lawrence",
       "showCount": 2,
       "shows": [
         {
-          "date": "2026-12-23",
-          "venue": "Civic Auditorium"
+          "date": "2026-12-24",
+          "venue": "Long Haul"
         },
         {
-          "date": "2026-12-26",
-          "venue": "Civic Auditorium"
+          "date": "2026-12-31",
+          "venue": "Meadow"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "4HTbGsEigOMMDkDxjHv0V7",
-          "name": "Mastermind - Claybrook Remix"
+          "id": "6oUItU4uqcXKDPBJZaFqo7",
+          "name": "For the Sake of the Ashes"
         },
         {
-          "id": "3zLJVED1PbjWqO5DTbxyjG",
-          "name": "STONECOLD DUB - VIP"
+          "id": "3iowHikSZ830VZ3674YzdN",
+          "name": "The Calmness Past Fear"
         }
       ]
     },
     {
-      "name": "DJ Quik",
+      "name": "dj Sid Presley",
       "showCount": 2,
       "shows": [
         {
-          "date": "2026-12-26",
-          "venue": "Yoshi's"
+          "date": "2026-12-29",
+          "venue": "Bottom of the Hill"
         },
         {
-          "date": "2026-12-27",
-          "venue": "Yoshi's"
+          "date": "2026-12-31",
+          "venue": "Bottom of the Hill"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "5xEm63lXBhJKZgjRDMWH3H",
-          "name": "Dollaz + Sense"
-        },
-        {
-          "id": "4E8Sdt5Q9QOMpOQmEvzOQr",
-          "name": "Bombudd II"
-        }
-      ]
-    },
-    {
-      "name": "Dr. Ushuu",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "Civic Auditorium"
-        },
-        {
-          "date": "2026-12-26",
-          "venue": "Civic Auditorium"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3TCkKDvs4C2ZFhZ9bu6b5K",
-          "name": "Bounce FM"
-        },
-        {
-          "id": "2Yh9SSIhjpvPgwFjfbpyJT",
-          "name": "Camden Town - VIP"
-        }
-      ]
-    },
-    {
-      "name": "Eddie Griffin",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-26",
-          "venue": "San Jose Improv"
-        },
-        {
-          "date": "2026-12-27",
-          "venue": "San Jose Improv"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6m86fY5KqUJOudi8K4a1If",
-          "name": "Religion"
-        },
-        {
-          "id": "5cI80Rk4BN6Zf1lGV4qZTD",
-          "name": "Tiger Woods"
+          "id": "1FQHe8k5ADF4SmIwYtn1hc",
+          "name": "U nas na Śródmieściu"
         }
       ]
     },
@@ -500,50 +356,26 @@
       ]
     },
     {
-      "name": "Forced To Suffer",
+      "name": "Illenium",
       "showCount": 2,
       "shows": [
         {
-          "date": "2026-12-26",
+          "date": "2026-12-30",
           "venue": "Civic Auditorium"
         },
         {
-          "date": "2026-12-26",
-          "venue": "San Jose Civic"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "2o6AmMkKjwlEUiPhMxilHR",
-          "name": "FORGED ON HATE"
-        },
-        {
-          "id": "3qZI3Y7IZmEvMLWVuZq2Im",
-          "name": "Faceless"
-        }
-      ]
-    },
-    {
-      "name": "Getter",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "Civic Auditorium"
-        },
-        {
-          "date": "2026-12-26",
+          "date": "2026-12-31",
           "venue": "Civic Auditorium"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "6SWXkDZO7Y8AljcFW2g5Ya",
-          "name": "2 High (feat. $uicideboy$)"
+          "id": "4Kv3BQhoqR0YboA8xvTyWC",
+          "name": "Close My Eyes (feat. SACHA)"
         },
         {
-          "id": "32B4HyegZNlYIWhENs8FcZ",
-          "name": "Memoirs of a Gorilla"
+          "id": "3g0mEQx3NTanacLseoP0Gw",
+          "name": "Takeaway"
         }
       ]
     },
@@ -572,54 +404,6 @@
       ]
     },
     {
-      "name": "Jinkx Monsoon",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Golden Gate Theatre"
-        },
-        {
-          "date": "2026-12-28",
-          "venue": "Golden Gate Theatre"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "48SHe1kH2akRK9Ju8LToMk",
-          "name": "House of Asmodeus"
-        },
-        {
-          "id": "3v8viqebKj6O9GR5ladh6G",
-          "name": "Hanukkah, Oh Hanukkah"
-        }
-      ]
-    },
-    {
-      "name": "Joey Quinones",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-30",
-          "venue": "Great American Music Hall"
-        },
-        {
-          "date": "2026-12-30",
-          "venue": "Great American Music Hall"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6rICwAoIjzdTjvm7OvW6qJ",
-          "name": "It Was Only a Dream"
-        },
-        {
-          "id": "080hdKZG4qbtKF4YezWzlZ",
-          "name": "Driftin'"
-        }
-      ]
-    },
-    {
       "name": "John",
       "showCount": 2,
       "shows": [
@@ -644,50 +428,26 @@
       ]
     },
     {
-      "name": "Kill The Noise",
+      "name": "Man Or Astro-Man?",
       "showCount": 2,
       "shows": [
         {
-          "date": "2026-12-23",
-          "venue": "Civic Auditorium"
+          "date": "2026-12-28",
+          "venue": "Bottom of the Hill"
         },
         {
-          "date": "2026-12-26",
-          "venue": "Civic Auditorium"
+          "date": "2026-12-29",
+          "venue": "Bottom of the Hill"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "7zBQRGpYImAdIZc97FNj3V",
-          "name": "Shell Shocked (feat. Kill the Noise & Madsonik) - From \"Teenage Mutant Ninja Turtles\""
+          "id": "6pLfrcn8DfDLW0tV3UYFjE",
+          "name": "Antimatter Man"
         },
         {
-          "id": "1RJZLVGpBG9nNZiHRQSWTp",
-          "name": "Recess (with Kill The Noise, Fatman Scoop, and Michael Angelakos)"
-        }
-      ]
-    },
-    {
-      "name": "Outta Pocket",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-26",
-          "venue": "Civic Auditorium"
-        },
-        {
-          "date": "2026-12-26",
-          "venue": "San Jose Civic"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "1qtMrmn3fuVizDj1f9TW1R",
-          "name": "Purest Pain"
-        },
-        {
-          "id": "3RG4KssjdK3V8E9NqPDsoH",
-          "name": "On Sight"
+          "id": "6e0Ub6lXCdpZz5lX7ObJeo",
+          "name": "Rocketship XL-3"
         }
       ]
     },
@@ -712,6 +472,30 @@
         {
           "id": "5MSaqqQcVufeZPkslLxVqz",
           "name": "Little Darling"
+        }
+      ]
+    },
+    {
+      "name": "PRIMUS",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2026-12-30",
+          "venue": "Fox Theater"
+        },
+        {
+          "date": "2026-12-31",
+          "venue": "Fox Theater"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5c6gkexa2eWCCBmEb0zXCZ",
+          "name": "My Name Is Mud"
+        },
+        {
+          "id": "5WzdX4iArSQZELuxI0Oq5Q",
+          "name": "Wynona's Big Brown Beaver"
         }
       ]
     },
@@ -764,146 +548,74 @@
       ]
     },
     {
-      "name": "Seltzer",
+      "name": "Shannon Shaw",
       "showCount": 2,
       "shows": [
-        {
-          "date": "2026-12-26",
-          "venue": "Civic Auditorium"
-        },
-        {
-          "date": "2026-12-26",
-          "venue": "San Jose Civic"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "14Z6YRx3nYpCVDWE3J6kh6",
-          "name": "One Minute (feat. Lucki)"
-        },
-        {
-          "id": "5Uo8fStwMyYbNTtkz2EVXm",
-          "name": "Skurrr"
-        }
-      ]
-    },
-    {
-      "name": "Small Crush",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-26",
-          "venue": "Civic Auditorium"
-        },
-        {
-          "date": "2026-12-26",
-          "venue": "San Jose Civic"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0lBO9DRURPg2L3rfXYkuqd",
-          "name": "Chicken Noodle"
-        },
-        {
-          "id": "1tctO1cuExC2dBz6Cn4NLk",
-          "name": "Signal Dreams"
-        }
-      ]
-    },
-    {
-      "name": "Tape B",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "Civic Auditorium"
-        },
-        {
-          "date": "2026-12-26",
-          "venue": "Civic Auditorium"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "1LcPGiq7EjLLFRTAITK1CA",
-          "name": "Gas Pedal Remix"
-        },
-        {
-          "id": "7vFKcXQ39f74XNrZmXADIT",
-          "name": "Dopamine"
-        }
-      ]
-    },
-    {
-      "name": "Tchotchke",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-29",
-          "venue": "Hopmonk"
-        },
         {
           "date": "2026-12-30",
-          "venue": "Moe's Alley"
+          "venue": "Bottom of the Hill"
+        },
+        {
+          "date": "2026-12-31",
+          "venue": "Bottom of the Hill"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "3PgZYQuWDSnqToxewwcWQt",
-          "name": "Tchotchkes"
+          "id": "3XftY6pMAEwRglrpIDew85",
+          "name": "Cryin' My Eyes Out"
         },
         {
-          "id": "5yin378VR4RttMdIrKidgt",
-          "name": "Longing Delights"
+          "id": "0d7crNWqruNUFY796UFbe5",
+          "name": "Goodbye Summer"
         }
       ]
     },
     {
-      "name": "The Lemon Twigs",
+      "name": "Them Creatures",
       "showCount": 2,
       "shows": [
         {
-          "date": "2026-12-29",
-          "venue": "Hopmonk"
+          "date": "2026-12-26",
+          "venue": "Winters Tavern"
         },
+        {
+          "date": "2026-12-31",
+          "venue": "Gilman"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "2YaQKg2HhkZs38RsnMJHpW",
+          "name": "Dead Girl"
+        },
+        {
+          "id": "2aP5GvRj6wdkp0wXn05Y4F",
+          "name": "Bring Out Your Dead"
+        }
+      ]
+    },
+    {
+      "name": "Thievery Corporation",
+      "showCount": 2,
+      "shows": [
         {
           "date": "2026-12-30",
-          "venue": "Moe's Alley"
+          "venue": "Independent"
+        },
+        {
+          "date": "2026-12-31",
+          "venue": "Independent"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "3pEcnxCxeCC2AwHrYfo9AU",
-          "name": "I Just Can't Get Over Losing You"
+          "id": "0KVNBXWdsyZs5dicoOTUyq",
+          "name": "Lebanese Blonde"
         },
         {
-          "id": "2yQZb6olDzx2fAe184gxvr",
-          "name": "Corner Of My Eye"
-        }
-      ]
-    },
-    {
-      "name": "Vienna Teng",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Freight"
-        },
-        {
-          "date": "2026-12-28",
-          "venue": "The Freight"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4hq68i62IU4a99zDDh5Y6w",
-          "name": "The Hymn of Acxiom"
-        },
-        {
-          "id": "4zbz1ZSEof4a0ibxa2PSy9",
-          "name": "Stray Italian Greyhound"
+          "id": "18TKP9YyHVTsad8ZHm9rVd",
+          "name": "The Richest Man In Babylon"
         }
       ]
     },
@@ -952,6 +664,26 @@
       ]
     },
     {
+      "name": "37 Houses",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-30",
+          "venue": "Hotel Utah"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4nVewfRvkoNyKrTAhLJJCI",
+          "name": "Honesty is Everything"
+        },
+        {
+          "id": "3ZJyWSF33dmALOGmYu4tuI",
+          "name": "Helium"
+        }
+      ]
+    },
+    {
       "name": "A French Project",
       "showCount": 1,
       "shows": [
@@ -968,6 +700,26 @@
         {
           "id": "0uVM4HKkGOMEwDrtYIP1oi",
           "name": "You Need Haters"
+        }
+      ]
+    },
+    {
+      "name": "Abyssium",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-30",
+          "venue": "Arlene Francis Center"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "2voSdsYq3vbi3ltTEzsnk6",
+          "name": "What Lies Beneath"
+        },
+        {
+          "id": "5xMtb9GRV0Iga64m6daOvt",
+          "name": "Solitary"
         }
       ]
     },
@@ -992,82 +744,22 @@
       ]
     },
     {
-      "name": "Aggravated Assault",
+      "name": "Andrew Diamond",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-23",
-          "venue": "No Label Gallery"
+          "date": "2026-12-31",
+          "venue": "UC Theater"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "5qqglfBl0BuYdd5dBXRtjV",
-          "name": "The Crown of the Faceless"
+          "id": "0tCFUsMw745qAiZuIjV9dt",
+          "name": "Run Around feat. Prezident Brown"
         },
         {
-          "id": "3oW8Z5xPAMJRaDIAAVXtOq",
-          "name": "Fertilized with Flesh"
-        }
-      ]
-    },
-    {
-      "name": "Alex Unger",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-30",
-          "venue": "Independent"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0cCrsXUyzZFjmTJbhtfwY6",
-          "name": "BITR"
-        },
-        {
-          "id": "5t1jJVtYsI39C1gM5UP2w5",
-          "name": "Inertia"
-        }
-      ]
-    },
-    {
-      "name": "Alvon Johnson",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-24",
-          "venue": "Yoshi's"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6EBb9TJEqdxTUZhfoG4YSM",
-          "name": "The Stinger"
-        },
-        {
-          "id": "0KfiMRz3r9vLu5uIIJ6InW",
-          "name": "The Blues Grew Up"
-        }
-      ]
-    },
-    {
-      "name": "Anthony Green",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "Castro"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "2VFxYVlUzDQQrf9ZLDXUIn",
-          "name": "Dear Child (I've Been Dying to Reach You)"
-        },
-        {
-          "id": "1LW1WMyvEGRqc2lAQPI6bw",
-          "name": "East Coast Winters"
+          "id": "14jJXvNc3r6Jq9QUL12bF8",
+          "name": "My Radio"
         }
       ]
     },
@@ -1128,6 +820,26 @@
         {
           "id": "1QBLCHKxit3hSl1cZjFYiR",
           "name": "Tere Sang (Arijit Singh Reprise) [From \"Echoes Of Us\"]"
+        }
+      ]
+    },
+    {
+      "name": "Ash Bricky",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Meadow"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0CEoqOv7BtnDHPOA4TF4Ne",
+          "name": "Old Ramshackle Streets (Ramshackle Theme Song)"
+        },
+        {
+          "id": "1ejwZdSlsFb0CKkjjz121n",
+          "name": "Blue Lives Don't Matter"
         }
       ]
     },
@@ -1212,6 +924,26 @@
       ]
     },
     {
+      "name": "Bayonics",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "UC Theater"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5JslB5LNzgpKIKpwOoCiiA",
+          "name": "Flawless"
+        },
+        {
+          "id": "7kLzkVAq9c6UOWceIC0Qsa",
+          "name": "Flawless"
+        }
+      ]
+    },
+    {
       "name": "Beaunoise",
       "showCount": 1,
       "shows": [
@@ -1252,6 +984,46 @@
       ]
     },
     {
+      "name": "Ben Morrison",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-27",
+          "venue": "Hopmonk"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4IQXCbuBrM6FwO8jSEJx4M",
+          "name": "A Hard Rain's Gonna Fall (feat. John Craigie & Ben Morrison)"
+        },
+        {
+          "id": "0fLBIAjvf8rcRAsbGfTiXQ",
+          "name": "25 Miles"
+        }
+      ]
+    },
+    {
+      "name": "Benda",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Civic Auditorium"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5DmmwYjQ3Fz9uMMB7dy6oE",
+          "name": "GEORGIA WATA"
+        },
+        {
+          "id": "2GNRFZTEZupE7w0WTqC5be",
+          "name": "Mr. Pay For Shit (feat. BenDaDonnn)"
+        }
+      ]
+    },
+    {
       "name": "Benny Bassett",
       "showCount": 1,
       "shows": [
@@ -1268,46 +1040,6 @@
         {
           "id": "5fSBzVBPyLRb20LFqziW23",
           "name": "Window to Forever"
-        }
-      ]
-    },
-    {
-      "name": "Blivet",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "Arlene Francis Center"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6EqyHkzHIv7tDiBlFNgPjv",
-          "name": "Host"
-        },
-        {
-          "id": "7Dq6wQw6A6zmR054HZEM7W",
-          "name": "Mauve"
-        }
-      ]
-    },
-    {
-      "name": "Bloodflowers",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "DNA Lounge"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4vrDVrZEhJ9iBi8EjzxaWT",
-          "name": "Space & Time"
-        },
-        {
-          "id": "3cKGARhTg9oZ3rNgyRFRdt",
-          "name": "Trance"
         }
       ]
     },
@@ -1352,26 +1084,6 @@
       ]
     },
     {
-      "name": "boars",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Moe's Alley"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "36S0r5WaVBLzxN50INWbY0",
-          "name": "Operating Monsters and Feelings"
-        },
-        {
-          "id": "0SS8jFbP9FU9jQj6BjbFUL",
-          "name": "One Day Anniversary"
-        }
-      ]
-    },
-    {
       "name": "Bone Thistle",
       "showCount": 1,
       "shows": [
@@ -1388,22 +1100,42 @@
       ]
     },
     {
-      "name": "Braintooth",
+      "name": "Boney James",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-23",
-          "venue": "No Label Gallery"
+          "date": "2026-12-29",
+          "venue": "Yoshi's"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "4INoqqUEWmHga2aXjP41Vs",
-          "name": "Cop's Corpse Compost"
+          "id": "4kUwH75A8Dc6PxA3Kl0Yif",
+          "name": "Boneyizm"
         },
         {
-          "id": "1RDj07sdMPQGezhpgzCVtp",
-          "name": "Satanic Sativa"
+          "id": "5qsm0eGh4vPXOOEKNrH6cX",
+          "name": "Hold On Tight"
+        }
+      ]
+    },
+    {
+      "name": "Brendan Kelly",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-24",
+          "venue": "Gilman Brewery Company"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0NN11ArHB6a3R89CcHResT",
+          "name": "Suffer the Children, Come Unto Me"
+        },
+        {
+          "id": "3MDMfxJvi2jTnLoa4WPo20",
+          "name": "Doin' Crimes"
         }
       ]
     },
@@ -1448,6 +1180,26 @@
       ]
     },
     {
+      "name": "Candle",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Chapel"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3mhOmh4tRKsMfnRmgZfeBm",
+          "name": "Far Behind"
+        },
+        {
+          "id": "5J19HPdmJHOEu32iyZEt5k",
+          "name": "You"
+        }
+      ]
+    },
+    {
       "name": "Casper Cove",
       "showCount": 1,
       "shows": [
@@ -1488,26 +1240,6 @@
       ]
     },
     {
-      "name": "Chaos Fiction",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "Ivy Room"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4QjxfRg0NkgCyNhvMXdw1n",
-          "name": "Heartstrings"
-        },
-        {
-          "id": "5w75jDJbTXHEbUfVZ6sfjS",
-          "name": "Space Cowboy"
-        }
-      ]
-    },
-    {
       "name": "Charm World",
       "showCount": 1,
       "shows": [
@@ -1524,6 +1256,26 @@
         {
           "id": "2JXrnsfReDZG7VXVx6TLJY",
           "name": "SEM ESSA DE NAMORAR - Eletrofunk"
+        }
+      ]
+    },
+    {
+      "name": "Children Of Eden",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Gilman"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0SuxWllU77MylOZxq9Lukl",
+          "name": "Let There Be"
+        },
+        {
+          "id": "7Hbkr8PmD20z4KJRUZgBNH",
+          "name": "The Naming"
         }
       ]
     },
@@ -1588,26 +1340,6 @@
       ]
     },
     {
-      "name": "CJ Lawrence",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-24",
-          "venue": "Long Haul"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6oUItU4uqcXKDPBJZaFqo7",
-          "name": "For the Sake of the Ashes"
-        },
-        {
-          "id": "3iowHikSZ830VZ3674YzdN",
-          "name": "The Calmness Past Fear"
-        }
-      ]
-    },
-    {
       "name": "Claudia Russell",
       "showCount": 1,
       "shows": [
@@ -1624,6 +1356,26 @@
         {
           "id": "2zawJeREza8HmBUYnPDvvc",
           "name": "Pass the Fruitcake"
+        }
+      ]
+    },
+    {
+      "name": "Claybrook",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-26",
+          "venue": "Civic Auditorium"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4HTbGsEigOMMDkDxjHv0V7",
+          "name": "Mastermind - Claybrook Remix"
+        },
+        {
+          "id": "3zLJVED1PbjWqO5DTbxyjG",
+          "name": "STONECOLD DUB - VIP"
         }
       ]
     },
@@ -1688,38 +1440,6 @@
       ]
     },
     {
-      "name": "Cremello",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-23",
-          "venue": "Streetlight Records"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6oLxExBZRmj27IMJam38wl",
-          "name": "Morgenlicht (Lied für Kreta)"
-        }
-      ]
-    },
-    {
-      "name": "Crop Top",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Bottom of the Hill"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6C89CJWLIJiSq14JeGnb3E",
-          "name": "Burning Out"
-        }
-      ]
-    },
-    {
       "name": "Curb Creeps",
       "showCount": 1,
       "shows": [
@@ -1736,6 +1456,66 @@
         {
           "id": "3M1pTDyS5fN6YYVVjUPVu7",
           "name": "Skate N' Thrash (live bonus track)"
+        }
+      ]
+    },
+    {
+      "name": "Daly Rose",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Meadow"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4VTkbr3tCfE0XMDQOirQO9",
+          "name": "Miles"
+        },
+        {
+          "id": "0XT7KQesFWi1QygOCwgRSU",
+          "name": "Reprise"
+        }
+      ]
+    },
+    {
+      "name": "Daniel Allan",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Civic Auditorium"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3cXX26hB3R4lHbZC2LFBao",
+          "name": "I Just Need (with Lyrah)"
+        },
+        {
+          "id": "4kiXSFHJQKODIl4iWkcEjv",
+          "name": "In The Middle"
+        }
+      ]
+    },
+    {
+      "name": "David Luning",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-27",
+          "venue": "Hopmonk"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5n8SL8GYnoSPXm41w30B0V",
+          "name": "All This Time"
+        },
+        {
+          "id": "7bYa4QBzLWDkHxX25kBrZK",
+          "name": "Different Piano Song"
         }
       ]
     },
@@ -1776,6 +1556,86 @@
         {
           "id": "1m9Ruuf3lmlP66fJ4X1jYt",
           "name": "Basic Witch"
+        }
+      ]
+    },
+    {
+      "name": "Decades In",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-30",
+          "venue": "Gilman"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3aYOnnTSvfg4uCand7XqCR",
+          "name": "SixOneTwentyOne"
+        },
+        {
+          "id": "66DB9OVqZsQaOsdUGMDfuQ",
+          "name": "Second Wind"
+        }
+      ]
+    },
+    {
+      "name": "Decibel",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-29",
+          "venue": "Phoenix Theater"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "7yqEpJrTsXKCT3fso75FF5",
+          "name": "Melody Of Love"
+        },
+        {
+          "id": "2SNrpfXC7G8PUwmA0DwtVL",
+          "name": "Moonlight"
+        }
+      ]
+    },
+    {
+      "name": "Deltron 3030",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Warfield"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "39GBFwBe4GGk7i3yr3F46P",
+          "name": "3030"
+        },
+        {
+          "id": "0uMn8WKu3qtQLaUyal1bsz",
+          "name": "Mastermind"
+        }
+      ]
+    },
+    {
+      "name": "Demons And Disciples",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-26",
+          "venue": "Winters Tavern"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "797vo4vBPI8NIe0n4MfzrV",
+          "name": "Dance Hall Girls"
+        },
+        {
+          "id": "5jNhJAuHjJGub5nfjJEAlJ",
+          "name": "White Line Fever"
         }
       ]
     }
