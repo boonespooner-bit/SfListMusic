@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27T12:13:08+00:00",
-  "weekStart": "2026-12-27",
-  "weekEnd": "2027-01-03",
+  "generated": "2026-12-28T14:56:26+00:00",
+  "weekStart": "2026-12-28",
+  "weekEnd": "2027-01-04",
   "artists": [
     {
       "name": "Tchotchke",
@@ -144,34 +144,6 @@
       ]
     },
     {
-      "name": "Man Or Astro-Man?",
-      "showCount": 3,
-      "shows": [
-        {
-          "date": "2026-12-28",
-          "venue": "Bottom of the Hill"
-        },
-        {
-          "date": "2026-12-29",
-          "venue": "Bottom of the Hill"
-        },
-        {
-          "date": "2026-12-27",
-          "venue": "Moe's Alley"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6pLfrcn8DfDLW0tV3UYFjE",
-          "name": "Antimatter Man"
-        },
-        {
-          "id": "6e0Ub6lXCdpZz5lX7ObJeo",
-          "name": "Rocketship XL-3"
-        }
-      ]
-    },
-    {
       "name": "The California Honeydrops",
       "showCount": 3,
       "shows": [
@@ -228,6 +200,34 @@
       ]
     },
     {
+      "name": "Trevor Wallace",
+      "showCount": 3,
+      "shows": [
+        {
+          "date": "2027-01-01",
+          "venue": "San Jose Improv"
+        },
+        {
+          "date": "2027-01-02",
+          "venue": "San Jose Improv"
+        },
+        {
+          "date": "2027-01-03",
+          "venue": "San Jose Improv"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "6R7YwwAmep3dVV2jyUTFrY",
+          "name": "Make it right"
+        },
+        {
+          "id": "4Oe6eFD4ymlCs6IsR88Dz9",
+          "name": "Apology"
+        }
+      ]
+    },
+    {
       "name": "Ty Segall",
       "showCount": 3,
       "shows": [
@@ -276,30 +276,6 @@
         {
           "id": "5t1jJVtYsI39C1gM5UP2w5",
           "name": "Inertia"
-        }
-      ]
-    },
-    {
-      "name": "BenDeLaCreme",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Golden Gate Theatre"
-        },
-        {
-          "date": "2026-12-28",
-          "venue": "Golden Gate Theatre"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3YdyRJPNJK3Efim6XfoAU9",
-          "name": "Santa Fa-La-La"
-        },
-        {
-          "id": "2pgOoCFRKUqRCi71iwi7jH",
-          "name": "Everyone Is Traumatized by Christmas"
         }
       ]
     },
@@ -416,30 +392,6 @@
       ]
     },
     {
-      "name": "Jinkx Monsoon",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Golden Gate Theatre"
-        },
-        {
-          "date": "2026-12-28",
-          "venue": "Golden Gate Theatre"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "48SHe1kH2akRK9Ju8LToMk",
-          "name": "House of Asmodeus"
-        },
-        {
-          "id": "3v8viqebKj6O9GR5ladh6G",
-          "name": "Hanukkah, Oh Hanukkah"
-        }
-      ]
-    },
-    {
       "name": "Joey Quinones",
       "showCount": 2,
       "shows": [
@@ -484,6 +436,78 @@
         {
           "id": "4tHqQMWSqmL6YjXwsqthDI",
           "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)"
+        }
+      ]
+    },
+    {
+      "name": "Lotus",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "Catalyst"
+        },
+        {
+          "date": "2027-01-04",
+          "venue": "Independent"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3znIACSXPLn3HFCf7moZ28",
+          "name": "It's Going Down Now"
+        },
+        {
+          "id": "4pjFNyjGaoKgLTnndISP6V",
+          "name": "Color Your Night"
+        }
+      ]
+    },
+    {
+      "name": "Man Or Astro-Man?",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2026-12-28",
+          "venue": "Bottom of the Hill"
+        },
+        {
+          "date": "2026-12-29",
+          "venue": "Bottom of the Hill"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "6pLfrcn8DfDLW0tV3UYFjE",
+          "name": "Antimatter Man"
+        },
+        {
+          "id": "6e0Ub6lXCdpZz5lX7ObJeo",
+          "name": "Rocketship XL-3"
+        }
+      ]
+    },
+    {
+      "name": "Michael Wilbur",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "Catalyst"
+        },
+        {
+          "date": "2027-01-04",
+          "venue": "Independent"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "05FAPymUBf6LTX7MxFNguI",
+          "name": "Chokehold"
+        },
+        {
+          "id": "6H86EHuXco289v0AEMbLtB",
+          "name": "IRON LUNGS"
         }
       ]
     },
@@ -628,54 +652,6 @@
       ]
     },
     {
-      "name": "Trevor Wallace",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "San Jose Improv"
-        },
-        {
-          "date": "2027-01-03",
-          "venue": "San Jose Improv"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6R7YwwAmep3dVV2jyUTFrY",
-          "name": "Make it right"
-        },
-        {
-          "id": "4Oe6eFD4ymlCs6IsR88Dz9",
-          "name": "Apology"
-        }
-      ]
-    },
-    {
-      "name": "Vienna Teng",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "The Freight"
-        },
-        {
-          "date": "2026-12-28",
-          "venue": "The Freight"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4hq68i62IU4a99zDDh5Y6w",
-          "name": "The Hymn of Acxiom"
-        },
-        {
-          "id": "4zbz1ZSEof4a0ibxa2PSy9",
-          "name": "Stray Italian Greyhound"
-        }
-      ]
-    },
-    {
       "name": "24 Gore",
       "showCount": 1,
       "shows": [
@@ -716,22 +692,22 @@
       ]
     },
     {
-      "name": "A French Project",
+      "name": "8ball",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-27",
-          "venue": "Stay Gold Deli"
+          "date": "2027-01-01",
+          "venue": "The Great Northern"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "07vUmZX0kAm4AxSiLYj5qN",
-          "name": "Money, Weed, Blow"
+          "id": "48F4fY1pKOTWN1H8q99dJE",
+          "name": "You Don't Want Drama"
         },
         {
-          "id": "0uVM4HKkGOMEwDrtYIP1oi",
-          "name": "You Need Haters"
+          "id": "3KcsLyF3wQgtgo17crlUjo",
+          "name": "You're Everything"
         }
       ]
     },
@@ -796,6 +772,26 @@
       ]
     },
     {
+      "name": "Ajj",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-04",
+          "venue": "Great American Music Hall"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "2E4v4XuZFuYatR565Xy1ze",
+          "name": "People"
+        },
+        {
+          "id": "5uCjNqsYIFjhvC5FWAS236",
+          "name": "Kokopelli Face Tattoo"
+        }
+      ]
+    },
+    {
       "name": "Andrew Diamond",
       "showCount": 1,
       "shows": [
@@ -812,6 +808,26 @@
         {
           "id": "14jJXvNc3r6Jq9QUL12bF8",
           "name": "My Radio"
+        }
+      ]
+    },
+    {
+      "name": "Anthony Mansfield",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-01",
+          "venue": "The Great Northern"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "541alj8N45OpGHGG1ksgU7",
+          "name": "Burning Sensations"
+        },
+        {
+          "id": "5kxRsh6baNjO3Kx0bhYkY7",
+          "name": "Oh Snap! (Original)"
         }
       ]
     },
@@ -876,26 +892,6 @@
       ]
     },
     {
-      "name": "Atlanta Rhythm Section",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Uptown Theater"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3Sm5TYFgMXyXwgAcY2xweX",
-          "name": "So Into You"
-        },
-        {
-          "id": "3qxBN4nWvSDibXmEq5of9E",
-          "name": "Imaginary Lover"
-        }
-      ]
-    },
-    {
       "name": "AYYBO",
       "showCount": 1,
       "shows": [
@@ -912,6 +908,42 @@
         {
           "id": "74VnRwe3IU9SSVU2ZKQTfK",
           "name": "DRENCH"
+        }
+      ]
+    },
+    {
+      "name": "Balkan Bump",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-03",
+          "venue": "554 Fillmore St"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "6N5XnwlkTEiowjl0UvGSCQ",
+          "name": "Varshaver"
+        },
+        {
+          "id": "31tZs8M51eaTi7Wb8Sl0Tx",
+          "name": "Can U Hear It"
+        }
+      ]
+    },
+    {
+      "name": "Ballyhool",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-04",
+          "venue": "Cornerstone"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "6BcoG56pbLBlj9ewBpvHRA",
+          "name": "Whispering"
         }
       ]
     },
@@ -976,22 +1008,22 @@
       ]
     },
     {
-      "name": "Ben Morrison",
+      "name": "Beltran",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-27",
-          "venue": "Hopmonk"
+          "date": "2027-01-01",
+          "venue": "Pier 48"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "4IQXCbuBrM6FwO8jSEJx4M",
-          "name": "A Hard Rain's Gonna Fall (feat. John Craigie & Ben Morrison)"
+          "id": "2bbsLwxM8qK3B3tCOne772",
+          "name": "DON DINERO"
         },
         {
-          "id": "0fLBIAjvf8rcRAsbGfTiXQ",
-          "name": "25 Miles"
+          "id": "3QWgWI0F0YgTra5ZrkkKd6",
+          "name": "ÉCHALE GANAS MIJO"
         }
       ]
     },
@@ -1016,22 +1048,42 @@
       ]
     },
     {
-      "name": "Berkeley a/a",
+      "name": "BenDeLaCreme",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-27",
-          "venue": "Spats"
+          "date": "2026-12-28",
+          "venue": "Golden Gate Theatre"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "37X4sIXkMd6VSs5hXmmy6g",
-          "name": "The Lord is my Shepherd"
+          "id": "3YdyRJPNJK3Efim6XfoAU9",
+          "name": "Santa Fa-La-La"
         },
         {
-          "id": "39skiSRFOehV8BBrIalDtG",
-          "name": "Judas Maccabaeus, HWV 63, Act I: Chorus \"For Sion lamentation make\""
+          "id": "2pgOoCFRKUqRCi71iwi7jH",
+          "name": "Everyone Is Traumatized by Christmas"
+        }
+      ]
+    },
+    {
+      "name": "Beya",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-01",
+          "venue": "The Great Northern"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "1WQqCHy77aGHFK96qrsEEG",
+          "name": "Ta Ta Ta"
+        },
+        {
+          "id": "6pBkDdHNn7xujkpXYxqE2f",
+          "name": "Energy"
         }
       ]
     },
@@ -1096,22 +1148,22 @@
       ]
     },
     {
-      "name": "Bitchfit",
+      "name": "Blank Moon",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-27",
-          "venue": "Gilman"
+          "date": "2026-12-31",
+          "venue": "Winters Tavern"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "2fKaouChB4G6DOH6Lhl0Xs",
-          "name": "Warm Bodies"
+          "id": "0vemYgicEXdrzwZ2PiCGgp",
+          "name": "Come Around (Niko Blank Remix)"
         },
         {
-          "id": "0vKwi9EAmBSO5cvFh9DmU4",
-          "name": "CrUstY CaRoL"
+          "id": "7tdAeOnoXJWD5LW3CfsRk1",
+          "name": "Flying to the Moon - Moonman A.K.A. Ferry Corsten Remix"
         }
       ]
     },
@@ -1136,42 +1188,6 @@
       ]
     },
     {
-      "name": "boars",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Moe's Alley"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "36S0r5WaVBLzxN50INWbY0",
-          "name": "Operating Monsters and Feelings"
-        },
-        {
-          "id": "0SS8jFbP9FU9jQj6BjbFUL",
-          "name": "One Day Anniversary"
-        }
-      ]
-    },
-    {
-      "name": "Bone Thistle",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Stay Gold Deli"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "1YekeviqTBY2oziPU67k7W",
-          "name": "Bright Sky"
-        }
-      ]
-    },
-    {
       "name": "Boney James",
       "showCount": 1,
       "shows": [
@@ -1192,6 +1208,46 @@
       ]
     },
     {
+      "name": "Borzu",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-01",
+          "venue": "The Great Northern"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5IZHpZCVn1GnoPlODpsfmx",
+          "name": "Lost Wisdom"
+        },
+        {
+          "id": "3rUuPn7iygVvDFNRqGIaX4",
+          "name": "Rundgang Um Die Transzendentale Saule Der Singularitat"
+        }
+      ]
+    },
+    {
+      "name": "Brad Robinson",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-01",
+          "venue": "The Great Northern"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3nZgZCBA3wIKryOxVNosy5",
+          "name": "Missa carolae: Gloria"
+        },
+        {
+          "id": "1vPp9BAOwgbCPPpy7NzR9s",
+          "name": "FADING AWAY"
+        }
+      ]
+    },
+    {
       "name": "Bunt",
       "showCount": 1,
       "shows": [
@@ -1208,26 +1264,6 @@
         {
           "id": "3GfBcRN3VaIa52Q6MsavH0",
           "name": "World Away"
-        }
-      ]
-    },
-    {
-      "name": "Burnout",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Stay Gold Deli"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3YOZLPRiTuYgItSGO41gPT",
-          "name": "FLY HIGH!!"
-        },
-        {
-          "id": "5WLaJoYalaASb9JB7Yk5U6",
-          "name": "ヒカリアレ"
         }
       ]
     },
@@ -1292,6 +1328,26 @@
       ]
     },
     {
+      "name": "Charm World",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Winters Tavern"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4RYDDbKA5CURKO5KgsMvHN",
+          "name": "Black Girl Magic"
+        },
+        {
+          "id": "2JXrnsfReDZG7VXVx6TLJY",
+          "name": "SEM ESSA DE NAMORAR - Eletrofunk"
+        }
+      ]
+    },
+    {
       "name": "Children Of Eden",
       "showCount": 1,
       "shows": [
@@ -1308,26 +1364,6 @@
         {
           "id": "7Hbkr8PmD20z4KJRUZgBNH",
           "name": "The Naming"
-        }
-      ]
-    },
-    {
-      "name": "Christina's Trip",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Rickshaw Stop"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "04gmE11xFyQHMNWnkf7ejk",
-          "name": "F.B.A.T."
-        },
-        {
-          "id": "6yNLBrP0SXPjW5Y7n9PjoG",
-          "name": "I'll Take It"
         }
       ]
     },
@@ -1412,42 +1448,6 @@
       ]
     },
     {
-      "name": "Cowboy Beauty Queen",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Bottom of the Hill"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4wVPPlqDx8yua1OGboEKbv",
-          "name": "Becoming Wondrous Machines"
-        },
-        {
-          "id": "4FmUYvum9P2Z5D4bMxTQmj",
-          "name": "Into the Sun"
-        }
-      ]
-    },
-    {
-      "name": "Crop Top",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-27",
-          "venue": "Bottom of the Hill"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6C89CJWLIJiSq14JeGnb3E",
-          "name": "Burning Out"
-        }
-      ]
-    },
-    {
       "name": "Cyborg Octopus",
       "showCount": 1,
       "shows": [
@@ -1528,22 +1528,22 @@
       ]
     },
     {
-      "name": "David Luning",
+      "name": "David Harness",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-27",
-          "venue": "Hopmonk"
+          "date": "2027-01-01",
+          "venue": "The Great Northern"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "5n8SL8GYnoSPXm41w30B0V",
-          "name": "All This Time"
+          "id": "3ZqgxQ8dBG11dQ5Khp9UvJ",
+          "name": "Let It Fall - Harlum Mix"
         },
         {
-          "id": "7bYa4QBzLWDkHxX25kBrZK",
-          "name": "Different Piano Song"
+          "id": "4OiX0I5zJ6EDHDWhuT8nAZ",
+          "name": "We Got It"
         }
       ]
     },
@@ -1624,6 +1624,26 @@
         {
           "id": "2SNrpfXC7G8PUwmA0DwtVL",
           "name": "Moonlight"
+        }
+      ]
+    },
+    {
+      "name": "Deckard",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-01",
+          "venue": "The Great Northern"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5U44kl6Yb5wqIjQJA468aN",
+          "name": "Echolokators"
+        },
+        {
+          "id": "7stB0oaR3ArVeWfivPsv0z",
+          "name": "Versus"
         }
       ]
     },
