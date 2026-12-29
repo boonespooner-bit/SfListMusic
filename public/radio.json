@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T14:56:26+00:00",
-  "weekStart": "2026-12-28",
-  "weekEnd": "2027-01-04",
+  "generated": "2026-12-29T14:13:21+00:00",
+  "weekStart": "2026-12-29",
+  "weekEnd": "2027-01-05",
   "artists": [
     {
       "name": "Tchotchke",
@@ -88,90 +88,6 @@
       ]
     },
     {
-      "name": "Jimmy James",
-      "showCount": 3,
-      "shows": [
-        {
-          "date": "2026-12-28",
-          "venue": "Fillmore"
-        },
-        {
-          "date": "2026-12-29",
-          "venue": "Fillmore"
-        },
-        {
-          "date": "2026-12-30",
-          "venue": "Fillmore"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4ldKgFZkDEz7MCQ6caAdTc",
-          "name": "Fashionista"
-        },
-        {
-          "id": "4XKpZNpSl5tOANbsXfH2vG",
-          "name": "Stranger Minds"
-        }
-      ]
-    },
-    {
-      "name": "Lindsay Lou",
-      "showCount": 3,
-      "shows": [
-        {
-          "date": "2026-12-28",
-          "venue": "Fillmore"
-        },
-        {
-          "date": "2026-12-29",
-          "venue": "Fillmore"
-        },
-        {
-          "date": "2026-12-30",
-          "venue": "Fillmore"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4lOjyWEkIRRuD3mdiR0yka",
-          "name": "Freedom"
-        },
-        {
-          "id": "7Ib06lFizxlVPznTItb8Ca",
-          "name": "Southland"
-        }
-      ]
-    },
-    {
-      "name": "The California Honeydrops",
-      "showCount": 3,
-      "shows": [
-        {
-          "date": "2026-12-28",
-          "venue": "Fillmore"
-        },
-        {
-          "date": "2026-12-29",
-          "venue": "Fillmore"
-        },
-        {
-          "date": "2026-12-30",
-          "venue": "Fillmore"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4cVMfP5l4k2KNUhYlFpmQH",
-          "name": "365 Flavors"
-        },
-        {
-          "id": "1pRjwKEEx9ddfevbXNyJdi",
-          "name": "Live Learn"
-        }
-      ]
-    },
-    {
       "name": "Thievery Corporation",
       "showCount": 3,
       "shows": [
@@ -228,34 +144,6 @@
       ]
     },
     {
-      "name": "Ty Segall",
-      "showCount": 3,
-      "shows": [
-        {
-          "date": "2026-12-28",
-          "venue": "Chapel"
-        },
-        {
-          "date": "2026-12-29",
-          "venue": "Chapel"
-        },
-        {
-          "date": "2026-12-30",
-          "venue": "Chapel"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5SwX4IIQkl4IRmSzCCVOag",
-          "name": "Time"
-        },
-        {
-          "id": "5EbTamOuKNYlEsOUGc51kE",
-          "name": "My Lady's On Fire"
-        }
-      ]
-    },
-    {
       "name": "Alex Unger",
       "showCount": 2,
       "shows": [
@@ -304,30 +192,6 @@
       ]
     },
     {
-      "name": "Chris)",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-28",
-          "venue": "Rickshaw Stop"
-        },
-        {
-          "date": "2026-12-29",
-          "venue": "Rickshaw Stop"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "04vLj9QUXoKdRlsp3gkURo",
-          "name": "Mele Kalikimaka (Merry Christmas)"
-        },
-        {
-          "id": "3XsaSIPWvM61RIFfeb0BBR",
-          "name": "White Christmas - 1947 Version"
-        }
-      ]
-    },
-    {
       "name": "dj Sid Presley",
       "showCount": 2,
       "shows": [
@@ -372,22 +236,26 @@
       ]
     },
     {
-      "name": "Fifteen (Jeff",
+      "name": "Jimmy James",
       "showCount": 2,
       "shows": [
         {
-          "date": "2026-12-28",
-          "venue": "Rickshaw Stop"
+          "date": "2026-12-29",
+          "venue": "Fillmore"
         },
         {
-          "date": "2026-12-29",
-          "venue": "Rickshaw Stop"
+          "date": "2026-12-30",
+          "venue": "Fillmore"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "6tvaDoV5A9rsHesOEN6vpA",
-          "name": "Golden Heartbeat"
+          "id": "4ldKgFZkDEz7MCQ6caAdTc",
+          "name": "Fashionista"
+        },
+        {
+          "id": "4XKpZNpSl5tOANbsXfH2vG",
+          "name": "Stranger Minds"
         }
       ]
     },
@@ -416,26 +284,26 @@
       ]
     },
     {
-      "name": "John",
+      "name": "Lindsay Lou",
       "showCount": 2,
       "shows": [
         {
-          "date": "2026-12-28",
-          "venue": "Rickshaw Stop"
+          "date": "2026-12-29",
+          "venue": "Fillmore"
         },
         {
-          "date": "2026-12-29",
-          "venue": "Rickshaw Stop"
+          "date": "2026-12-30",
+          "venue": "Fillmore"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "27RYrbL6S02LNVhDWVl38b",
-          "name": "Happy Xmas (War Is Over) - Remastered 2010"
+          "id": "4lOjyWEkIRRuD3mdiR0yka",
+          "name": "Freedom"
         },
         {
-          "id": "4tHqQMWSqmL6YjXwsqthDI",
-          "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)"
+          "id": "7Ib06lFizxlVPznTItb8Ca",
+          "name": "Southland"
         }
       ]
     },
@@ -460,30 +328,6 @@
         {
           "id": "4pjFNyjGaoKgLTnndISP6V",
           "name": "Color Your Night"
-        }
-      ]
-    },
-    {
-      "name": "Man Or Astro-Man?",
-      "showCount": 2,
-      "shows": [
-        {
-          "date": "2026-12-28",
-          "venue": "Bottom of the Hill"
-        },
-        {
-          "date": "2026-12-29",
-          "venue": "Bottom of the Hill"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6pLfrcn8DfDLW0tV3UYFjE",
-          "name": "Antimatter Man"
-        },
-        {
-          "id": "6e0Ub6lXCdpZz5lX7ObJeo",
-          "name": "Rocketship XL-3"
         }
       ]
     },
@@ -652,6 +496,54 @@
       ]
     },
     {
+      "name": "The California Honeydrops",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2026-12-29",
+          "venue": "Fillmore"
+        },
+        {
+          "date": "2026-12-30",
+          "venue": "Fillmore"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4cVMfP5l4k2KNUhYlFpmQH",
+          "name": "365 Flavors"
+        },
+        {
+          "id": "1pRjwKEEx9ddfevbXNyJdi",
+          "name": "Live Learn"
+        }
+      ]
+    },
+    {
+      "name": "Ty Segall",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2026-12-29",
+          "venue": "Chapel"
+        },
+        {
+          "date": "2026-12-30",
+          "venue": "Chapel"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5SwX4IIQkl4IRmSzCCVOag",
+          "name": "Time"
+        },
+        {
+          "id": "5EbTamOuKNYlEsOUGc51kE",
+          "name": "My Lady's On Fire"
+        }
+      ]
+    },
+    {
       "name": "24 Gore",
       "showCount": 1,
       "shows": [
@@ -792,6 +684,26 @@
       ]
     },
     {
+      "name": "Alvie & The Breakfast Pigs",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-05",
+          "venue": "Kilowatt"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "2wp4grdAZHgalzAQzLRpfN",
+          "name": "Legs for Breakfast"
+        },
+        {
+          "id": "3DbG6La1nV3hLhgoRuoltZ",
+          "name": "Are You Listening?"
+        }
+      ]
+    },
+    {
       "name": "Andrew Diamond",
       "showCount": 1,
       "shows": [
@@ -872,6 +784,26 @@
       ]
     },
     {
+      "name": "Aries Spears",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-05",
+          "venue": "Uptown Theater"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0ERV74SalnusirMkOGEDP0",
+          "name": "Perks of Dating a White Girl"
+        },
+        {
+          "id": "4NdkVk0sGjwJtM2K66kfdQ",
+          "name": "Action Movies"
+        }
+      ]
+    },
+    {
       "name": "Ash Bricky",
       "showCount": 1,
       "shows": [
@@ -944,26 +876,6 @@
         {
           "id": "6BcoG56pbLBlj9ewBpvHRA",
           "name": "Whispering"
-        }
-      ]
-    },
-    {
-      "name": "Barbelith",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-28",
-          "venue": "Gilman"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4cQawqx8rQ67CgOdWyypOy",
-          "name": "Beyond the Envelope of Sleep"
-        },
-        {
-          "id": "45vEBXc0PJjfGAsZVugWqI",
-          "name": "Black Hole of Fractured Reflections"
         }
       ]
     },
@@ -1048,26 +960,6 @@
       ]
     },
     {
-      "name": "BenDeLaCreme",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-28",
-          "venue": "Golden Gate Theatre"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3YdyRJPNJK3Efim6XfoAU9",
-          "name": "Santa Fa-La-La"
-        },
-        {
-          "id": "2pgOoCFRKUqRCi71iwi7jH",
-          "name": "Everyone Is Traumatized by Christmas"
-        }
-      ]
-    },
-    {
       "name": "Beya",
       "showCount": 1,
       "shows": [
@@ -1144,6 +1036,66 @@
         {
           "id": "6bxUnsSGZCmoHHU5auwtps",
           "name": "Beware"
+        }
+      ]
+    },
+    {
+      "name": "Bitchfit",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Thrillhouse Reoorcs"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "2fKaouChB4G6DOH6Lhl0Xs",
+          "name": "Warm Bodies"
+        },
+        {
+          "id": "0vKwi9EAmBSO5cvFh9DmU4",
+          "name": "CrUstY CaRoL"
+        }
+      ]
+    },
+    {
+      "name": "Black For",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-30",
+          "venue": "New Farm"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3rpjGvTi5ADTwnwp3PgL4V",
+          "name": "OsshWop"
+        },
+        {
+          "id": "2u5XyzobxHgz3xiyMQL5uD",
+          "name": "Katrina"
+        }
+      ]
+    },
+    {
+      "name": "Black Fork",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-29",
+          "venue": "Knockout"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5eQBC8tXu5Od7gFD0WoFlR",
+          "name": "Klonopiñata"
+        },
+        {
+          "id": "7Kzube6E7avuFr8FZFzCEL",
+          "name": "Silicone Wet Nurse"
         }
       ]
     },
@@ -1368,22 +1320,22 @@
       ]
     },
     {
-      "name": "City Of The Sun",
+      "name": "Chris)",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-28",
-          "venue": "Independent"
+          "date": "2026-12-29",
+          "venue": "Rickshaw Stop"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "2RIvOPABrlBEb8tsCLaCKj",
-          "name": "Ciudad del Sol"
+          "id": "04vLj9QUXoKdRlsp3gkURo",
+          "name": "Mele Kalikimaka (Merry Christmas)"
         },
         {
-          "id": "1dRUC1k4GyDJ5tNHW656hV",
-          "name": "Sica"
+          "id": "3XsaSIPWvM61RIFfeb0BBR",
+          "name": "White Christmas - 1947 Version"
         }
       ]
     },
@@ -1408,42 +1360,62 @@
       ]
     },
     {
-      "name": "Claudia Russell",
+      "name": "Constant Insult",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-28",
-          "venue": "Hopmonk"
+          "date": "2026-12-31",
+          "venue": "Thrillhouse Reoorcs"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "7LeKw8yXiwbFEyN4VaJOah",
-          "name": "The Last Christmas Tree"
+          "id": "6T7JwYVvIG8kJQj8ROsEoK",
+          "name": "No Covenant"
         },
         {
-          "id": "2zawJeREza8HmBUYnPDvvc",
-          "name": "Pass the Fruitcake"
+          "id": "3LbjsdHcbxQ2QaWKUSvyHX",
+          "name": "Drifting"
         }
       ]
     },
     {
-      "name": "Counterpunch",
+      "name": "Cross Checked",
       "showCount": 1,
       "shows": [
         {
-          "date": "2026-12-28",
-          "venue": "Stay Gold Deli"
+          "date": "2027-01-05",
+          "venue": "Guitar Wars"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "1CzfawK8Lr77G7Zmgp8Evs",
-          "name": "Guardrails"
+          "id": "7MT10cvVheX8GHlMszl5Zn",
+          "name": "Unleashed"
         },
         {
-          "id": "6o9pTSErk3MzDWRn3H0hkQ",
-          "name": "Young & Entitled"
+          "id": "1jURqPongXRvBeQzs5PoO3",
+          "name": "No Ambition"
+        }
+      ]
+    },
+    {
+      "name": "Cuva Bimo",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-05",
+          "venue": "Kilowatt"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4juxPhZDXP9xBKOTVS60fs",
+          "name": "Next"
+        },
+        {
+          "id": "5Q3q4vxRlqGAOHIcKucpqe",
+          "name": "4AM Somewhere"
         }
       ]
     },
@@ -1468,26 +1440,6 @@
       ]
     },
     {
-      "name": "D.J. Prince Paul",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2026-12-31",
-          "venue": "Warfield"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5l7icgnicl7JToRxPkSXyy",
-          "name": "The Truth"
-        },
-        {
-          "id": "6ujsTHtmA0BLUuUCexBjLf",
-          "name": "Metaphysical (A Good Day)"
-        }
-      ]
-    },
-    {
       "name": "Daly Rose",
       "showCount": 1,
       "shows": [
@@ -1504,6 +1456,26 @@
         {
           "id": "0XT7KQesFWi1QygOCwgRSU",
           "name": "Reprise"
+        }
+      ]
+    },
+    {
+      "name": "Damn Skippy",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-05",
+          "venue": "Catalyst"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4W8r85ycU1lAALUaGkkVSi",
+          "name": "Cool Kids (with Jarv & Damn Skippy)"
+        },
+        {
+          "id": "4rKwVQuhDXSeLxcoW25cNi",
+          "name": "Gimme the Beat"
         }
       ]
     },
@@ -1648,6 +1620,26 @@
       ]
     },
     {
+      "name": "Degenerate",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Thrillhouse Reoorcs"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "7nA4exclffXTeHK0JG6CwQ",
+          "name": "Hotter On The Internet"
+        },
+        {
+          "id": "1v5KwiE5jQOwnodfQRJW2u",
+          "name": "Girl God Gun"
+        }
+      ]
+    },
+    {
       "name": "Deltron 3030",
       "showCount": 1,
       "shows": [
@@ -1664,6 +1656,26 @@
         {
           "id": "0uMn8WKu3qtQLaUyal1bsz",
           "name": "Mastermind"
+        }
+      ]
+    },
+    {
+      "name": "Demolition Crew",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-05",
+          "venue": "Guitar Wars"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3zADMDxMAxP5EZpTFSoc7J",
+          "name": "Give Me All Your Luvin' (feat. Nicki Minaj & M.I.A.) - Demolition Crew Remix"
+        },
+        {
+          "id": "5qx2osbrKE15PYGuF5zAbF",
+          "name": "Halfway Gone - Fred Falke Remix"
         }
       ]
     }
