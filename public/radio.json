@@ -1,8 +1,84 @@
 {
-  "generated": "2027-01-01T14:02:09+00:00",
-  "weekStart": "2027-01-01",
-  "weekEnd": "2027-01-08",
+  "generated": "2027-01-02T12:42:36+00:00",
+  "weekStart": "2027-01-02",
+  "weekEnd": "2027-01-09",
   "artists": [
+    {
+      "name": "Madrona",
+      "showCount": 3,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "Stay Gold Deli"
+        },
+        {
+          "date": "2027-01-02",
+          "venue": "Stay Gold Deli"
+        },
+        {
+          "date": "2027-01-03",
+          "venue": "Stay Gold Deli"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3dK14HQl79AUYrDpnAjgtz",
+          "name": "White Lies"
+        },
+        {
+          "id": "0wnEiLVKaFtHzKxxelyNZ0",
+          "name": "Not Gonna Miss U"
+        }
+      ]
+    },
+    {
+      "name": "2th",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-06",
+          "venue": "Beauty Shop above Tay Ho"
+        },
+        {
+          "date": "2027-01-08",
+          "venue": "Catalyst"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0Z2J91b2iTGLVTZC4fKgxf",
+          "name": "Hit 'Em Up - Single Version"
+        },
+        {
+          "id": "40riOy7x9W7GXjyGp4pjAv",
+          "name": "Hotel California - 2013 Remaster"
+        }
+      ]
+    },
+    {
+      "name": "Bitchfit",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "Stay Gold Deli"
+        },
+        {
+          "date": "2027-01-02",
+          "venue": "Stay Gold Deli"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "2fKaouChB4G6DOH6Lhl0Xs",
+          "name": "Warm Bodies"
+        },
+        {
+          "id": "0vKwi9EAmBSO5cvFh9DmU4",
+          "name": "CrUstY CaRoL"
+        }
+      ]
+    },
     {
       "name": "Chris Botti",
       "showCount": 2,
@@ -12,7 +88,7 @@
           "venue": "Miner Auditorium, SFJAZZ Center"
         },
         {
-          "date": "2027-01-08",
+          "date": "2027-01-09",
           "venue": "Miner Auditorium, SFJAZZ Center"
         }
       ],
@@ -28,26 +104,50 @@
       ]
     },
     {
-      "name": "Coco Montoya",
+      "name": "Com Truise",
       "showCount": 2,
       "shows": [
         {
-          "date": "2027-01-07",
-          "venue": "Yoshi's"
+          "date": "2027-01-08",
+          "venue": "Independent"
         },
         {
           "date": "2027-01-08",
-          "venue": "Almost Famous Wine Lounge"
+          "venue": "Independent"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "3I7XDi5EjvCVNulkoTOei9",
-          "name": "A Bluesman's Christmas"
+          "id": "3XOmSRuEEq7rK4XNzWQdyT",
+          "name": "4 Morant (Better Luck Next Time)"
         },
         {
-          "id": "3qQQJnsZJZvTMla2fd9QtH",
-          "name": "Back In A Cadillac"
+          "id": "0XcY2bB4lectIINykHYYDa",
+          "name": "Brokendate"
+        }
+      ]
+    },
+    {
+      "name": "Elegant Trash",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-06",
+          "venue": "Ivy Room"
+        },
+        {
+          "date": "2027-01-03",
+          "venue": "Ivy Room"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3COm7bY4OyQxcoCTmFcvi9",
+          "name": "Touch the Ceiling"
+        },
+        {
+          "id": "683H0ayDnrQf56yKhfhzrI",
+          "name": "Living the Dream"
         }
       ]
     },
@@ -76,6 +176,102 @@
       ]
     },
     {
+      "name": "Fear Of Horses",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-06",
+          "venue": "Subrosa Community Space"
+        },
+        {
+          "date": "2027-01-07",
+          "venue": "Stay Gold Deli"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "2hHaXTLCYSXSH3S78oHuP8",
+          "name": "here i am, the same that i've always been"
+        },
+        {
+          "id": "6Osm1I63sEAyKs3M2BKr65",
+          "name": "Changing"
+        }
+      ]
+    },
+    {
+      "name": "Guns For Sick Children",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "Winters Tavern"
+        },
+        {
+          "date": "2027-01-09",
+          "venue": "Revolution Cafe"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "1ozMEBpFYrVvziinDpfNCv",
+          "name": "Only The Roaches Win"
+        },
+        {
+          "id": "0RZfyy4xhTWT8s8XItM6AL",
+          "name": "Six Feet"
+        }
+      ]
+    },
+    {
+      "name": "Into Dust",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-05",
+          "venue": "Guitar Wars"
+        },
+        {
+          "date": "2027-01-09",
+          "venue": "No Label Gallery 5891 San Pablo"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0T80ZtY1KxUilMyf6BDUIZ",
+          "name": "Into Dust"
+        },
+        {
+          "id": "1UGV7VPlM24SN2Yul0qChd",
+          "name": "Cruelest Place"
+        }
+      ]
+    },
+    {
+      "name": "Lord Huron",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-03",
+          "venue": "Fox Theater"
+        },
+        {
+          "date": "2027-01-09",
+          "venue": "Napa Music Hall"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5yJaXWIErrrsjQ3J0eR5aK",
+          "name": "The Night We Met"
+        },
+        {
+          "id": "5gmf93vJq4IFwRP5GnA6oW",
+          "name": "Meet Me in the Woods"
+        }
+      ]
+    },
+    {
       "name": "Lotus",
       "showCount": 2,
       "shows": [
@@ -96,6 +292,30 @@
         {
           "id": "4pjFNyjGaoKgLTnndISP6V",
           "name": "Color Your Night"
+        }
+      ]
+    },
+    {
+      "name": "Matthew Dear",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-08",
+          "venue": "Independent"
+        },
+        {
+          "date": "2027-01-08",
+          "venue": "Independent"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "31AYjxq6VkR57EgcwAJFmO",
+          "name": "Bad Ones (feat. Tegan and Sara)"
+        },
+        {
+          "id": "4mYcrBVBKX6xmWOLDlFOnJ",
+          "name": "Dizzy"
         }
       ]
     },
@@ -148,46 +368,118 @@
       ]
     },
     {
-      "name": "Trevor Wallace",
+      "name": "Pink 40",
       "showCount": 2,
       "shows": [
         {
-          "date": "2027-01-01",
-          "venue": "San Jose Improv"
+          "date": "2027-01-02",
+          "venue": "Stay Gold Deli"
         },
         {
-          "date": "2027-01-03",
-          "venue": "San Jose Improv"
+          "date": "2027-01-02",
+          "venue": "Stay Gold Deli"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "6R7YwwAmep3dVV2jyUTFrY",
-          "name": "Make it right"
+          "id": "6oj6JpnX5bKTGWBaxQ92Ih",
+          "name": "California"
         },
         {
-          "id": "4Oe6eFD4ymlCs6IsR88Dz9",
-          "name": "Apology"
+          "id": "4RUwiKLeZf9QsAgzW4LxPK",
+          "name": "AUSTIN"
         }
       ]
     },
     {
-      "name": "8ball",
-      "showCount": 1,
+      "name": "Sab Star",
+      "showCount": 2,
       "shows": [
         {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
+          "date": "2027-01-06",
+          "venue": "Independent"
+        },
+        {
+          "date": "2027-01-06",
+          "venue": "Independent"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "48F4fY1pKOTWN1H8q99dJE",
-          "name": "You Don't Want Drama"
+          "id": "1dWc6aYmxu1sPnSYIeKy51",
+          "name": "Milly Tan"
+        }
+      ]
+    },
+    {
+      "name": "Screenshot",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-06",
+          "venue": "Beauty Shop above Tay Ho"
         },
         {
-          "id": "3KcsLyF3wQgtgo17crlUjo",
-          "name": "You're Everything"
+          "date": "2027-01-07",
+          "venue": "Stay Gold Deli"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0rCCzRBHgd987XdtCFQKUu",
+          "name": "People Pleaser"
+        },
+        {
+          "id": "2hhzW57OsmuEAc4DLWJhB7",
+          "name": "Google Maps"
+        }
+      ]
+    },
+    {
+      "name": "Swell Foop",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-06",
+          "venue": "Independent"
+        },
+        {
+          "date": "2027-01-05",
+          "venue": "Rickshaw Stop"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "1Xx3qUcT0g0MJY43rzzOUe",
+          "name": "Time"
+        },
+        {
+          "id": "2eBSQrwfwgTliWYC0sJOz3",
+          "name": "Spilled"
+        }
+      ]
+    },
+    {
+      "name": "Tony Jay",
+      "showCount": 2,
+      "shows": [
+        {
+          "date": "2027-01-07",
+          "venue": "Rickshaw Stop"
+        },
+        {
+          "date": "2027-01-07",
+          "venue": "Rickshaw Stop"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "7cX2nwvVfWW3bfScg2f15K",
+          "name": "Out There"
+        },
+        {
+          "id": "4rp9YObc6Q5xc6X1S8c7m9",
+          "name": "Heaven's Light/Hellfire"
         }
       ]
     },
@@ -212,6 +504,106 @@
       ]
     },
     {
+      "name": "Absolute Darkness",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-08",
+          "venue": "DNA Lounge"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "52NXDaIqlzSCHgEsSczNuq",
+          "name": "Attritional Warfare"
+        },
+        {
+          "id": "6yK7nH0EQaR3LcPHzxisJw",
+          "name": "Mob Rule"
+        }
+      ]
+    },
+    {
+      "name": "Adherence",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "No Label Gallery 5891 San Pablo"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0ul0LIdZQ93HI400g6sjt4",
+          "name": "Sada Bhawani Dahini"
+        },
+        {
+          "id": "0AMkXLApZCHFnWewQC3a5x",
+          "name": "Surya Mandala Ashtakam Stotram"
+        }
+      ]
+    },
+    {
+      "name": "Adi-Bedlam",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-07",
+          "venue": "Gilman"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3GSprVqObDZKsqu9YK9NYC",
+          "name": "Bedlam"
+        },
+        {
+          "id": "0iP6m13M94oApQfjeKwuM0",
+          "name": "No Way Out"
+        }
+      ]
+    },
+    {
+      "name": "Afaintmemory",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-06",
+          "venue": "9 Lives Warehouse"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "45bQFu8Q1nsjj4KGNgitAu",
+          "name": "thirteen minutes away"
+        },
+        {
+          "id": "7sbwDx8h4iU9MwUacczP7Z",
+          "name": "A Time Without"
+        }
+      ]
+    },
+    {
+      "name": "Agony Aunts",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Lanesplitter Pizza"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4HQ0JoaJYLytsqScWK3HWz",
+          "name": "Twenty-Four Mergansers"
+        },
+        {
+          "id": "7BIlfd7DoslJCTmkqmWyZm",
+          "name": "Greater Miranda"
+        }
+      ]
+    },
+    {
       "name": "Ajj",
       "showCount": 1,
       "shows": [
@@ -228,6 +620,46 @@
         {
           "id": "5uCjNqsYIFjhvC5FWAS236",
           "name": "Kokopelli Face Tattoo"
+        }
+      ]
+    },
+    {
+      "name": "All To The Grave",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-08",
+          "venue": "DNA Lounge"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0Hz1bV8qOzzrclikBqDbGv",
+          "name": "Ave Maria, D. 839"
+        },
+        {
+          "id": "4nCa2SB784eCeVWw3V3KPF",
+          "name": "Ave Maria - Voice"
+        }
+      ]
+    },
+    {
+      "name": "Altar",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "No Label Gallery 5891 San Pablo"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "6EXKngefS01i0Wv7mM6GHM",
+          "name": "Into You"
+        },
+        {
+          "id": "3oS6GLbWo6gY2PczfRDLvv",
+          "name": "circus - slowed"
         }
       ]
     },
@@ -252,22 +684,82 @@
       ]
     },
     {
-      "name": "Anthony Mansfield",
+      "name": "Ana Popovic",
       "showCount": 1,
       "shows": [
         {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
+          "date": "2027-01-09",
+          "venue": "Uptown Theater"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "541alj8N45OpGHGG1ksgU7",
-          "name": "Burning Sensations"
+          "id": "1GwzJMfSqoNDptZA5GHKqp",
+          "name": "Slow Dance"
         },
         {
-          "id": "5kxRsh6baNjO3Kx0bhYkY7",
-          "name": "Oh Snap! (Original)"
+          "id": "5v6dtKoPkH8wJVqfOROJqD",
+          "name": "Johnnie Ray"
+        }
+      ]
+    },
+    {
+      "name": "Andrea Gibson",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Castro"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "2kvj59SMs7ikeRqJgTC3mt",
+          "name": "The Day You Died Because You Wanted To"
+        },
+        {
+          "id": "4qj5WBOYJLgMKJXVfE0LL1",
+          "name": "Living Proof"
+        }
+      ]
+    },
+    {
+      "name": "Anna Von Hausswolff",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Great American Music Hall"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "44CDKhgomH2QbQAVrcjwIr",
+          "name": "Mountains Crave"
+        },
+        {
+          "id": "0t4bUB3mz9gzBLAQRAx6cK",
+          "name": "Aging Young Women"
+        }
+      ]
+    },
+    {
+      "name": "Apocryment",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "9 Lives Warehouse"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "6LjAXFRvBBbbH8xZeyXO0S",
+          "name": "Dissolving"
+        },
+        {
+          "id": "1SVSUUlKV2x1cCYfGZsAdG",
+          "name": "Cannibal Gomorrah"
         }
       ]
     },
@@ -312,22 +804,62 @@
       ]
     },
     {
-      "name": "AYYBO",
+      "name": "Armed For Apocalypse",
       "showCount": 1,
       "shows": [
         {
-          "date": "2027-01-01",
-          "venue": "1015 Folsom"
+          "date": "2027-01-09",
+          "venue": "Ritz"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "3DqOJ2BoddzZpNdty3okJH",
-          "name": "RIZZ"
+          "id": "2TzOFdm0T8iyNQmFEoRqeb",
+          "name": "FISTS LIKE FEATHERS"
         },
         {
-          "id": "74VnRwe3IU9SSVU2ZKQTfK",
-          "name": "DRENCH"
+          "id": "4O0UFaBkdgojy1LIia7SAh",
+          "name": "ASHES OF THE NIGHT"
+        }
+      ]
+    },
+    {
+      "name": "Ash Bricky",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Gilman"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0CEoqOv7BtnDHPOA4TF4Ne",
+          "name": "Old Ramshackle Streets (Ramshackle Theme Song)"
+        },
+        {
+          "id": "1ejwZdSlsFb0CKkjjz121n",
+          "name": "Blue Lives Don't Matter"
+        }
+      ]
+    },
+    {
+      "name": "Atypical",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-07",
+          "venue": "Gilman"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "38kQNQCP29TTDyPtZ8JD1Y",
+          "name": "Prove You Wrong"
+        },
+        {
+          "id": "48BKUiVb8nmqTuF3evktlX",
+          "name": "Symphony Of Self"
         }
       ]
     },
@@ -348,6 +880,26 @@
         {
           "id": "2QxYsn2ygOrfJ70JItrlCO",
           "name": "#CERTIFIED (feat. DJ Ess) - DJ Ess Mixx"
+        }
+      ]
+    },
+    {
+      "name": "Bad Decade",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-07",
+          "venue": "Kilowatt"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4MqeNlSxLrODFUxcVw1dIl",
+          "name": "Beside You"
+        },
+        {
+          "id": "4nnionDg59MRaX796q3USA",
+          "name": "Home - EP Version"
         }
       ]
     },
@@ -388,42 +940,58 @@
       ]
     },
     {
-      "name": "Beltran",
+      "name": "Bastard Machine",
       "showCount": 1,
       "shows": [
         {
-          "date": "2027-01-01",
-          "venue": "Pier 48"
+          "date": "2027-01-03",
+          "venue": "Catalyst Upstairs"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "2bbsLwxM8qK3B3tCOne772",
-          "name": "DON DINERO"
+          "id": "4s5JVB6GAwDui0jjF1oH06",
+          "name": "BASTARDIZED - Studio Version"
         },
         {
-          "id": "3QWgWI0F0YgTra5ZrkkKd6",
-          "name": "ÉCHALE GANAS MIJO"
+          "id": "4EwZJ5gl84Yqa8hw12CUdx",
+          "name": "LET IT RIDE"
         }
       ]
     },
     {
-      "name": "Beya",
+      "name": "Beneath You",
       "showCount": 1,
       "shows": [
         {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
+          "date": "2027-01-07",
+          "venue": "Ivy Room"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "1WQqCHy77aGHFK96qrsEEG",
-          "name": "Ta Ta Ta"
+          "id": "4k8q21nh8usTh1mzl6vwoy",
+          "name": "Summer Days"
+        }
+      ]
+    },
+    {
+      "name": "Big",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Stay Gold Deli"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "7j7ud2oFTJ8BjmeI8bjkQm",
+          "name": "Texas"
         },
         {
-          "id": "6pBkDdHNn7xujkpXYxqE2f",
-          "name": "Energy"
+          "id": "59F5qOMpqqclD21cIAxFEo",
+          "name": "All The Way (feat. Bailey Zimmerman)"
         }
       ]
     },
@@ -434,6 +1002,46 @@
         {
           "date": "2027-01-02",
           "venue": "Moe's Alley"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3veOm1JuHx16oeIj7VtCYT",
+          "name": "Chalk It Up to the Blues"
+        },
+        {
+          "id": "43zjm4yQajqHYB0i7fsgIP",
+          "name": "Jumping From 6 To 6"
+        }
+      ]
+    },
+    {
+      "name": "Big Sandy & Hi Fly-Rite Boys",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "Moe's Alley"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "1xnsfHw0iJpu6Ex82QhVKw",
+          "name": "Love That Man"
+        },
+        {
+          "id": "43zjm4yQajqHYB0i7fsgIP",
+          "name": "Jumping From 6 To 6"
+        }
+      ]
+    },
+    {
+      "name": "Big Sandy & His Fly-Rite Boys",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-03",
+          "venue": "Ivy Room"
         }
       ],
       "spotifyTracks": [
@@ -468,42 +1076,246 @@
       ]
     },
     {
-      "name": "Borzu",
+      "name": "Blunt Force Karma",
       "showCount": 1,
       "shows": [
         {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
+          "date": "2027-01-09",
+          "venue": "Revolution Cafe"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "5IZHpZCVn1GnoPlODpsfmx",
-          "name": "Lost Wisdom"
+          "id": "4cgcrI91WnIhB0CO09yjZm",
+          "name": "Hellfire"
         },
         {
-          "id": "3rUuPn7iygVvDFNRqGIaX4",
-          "name": "Rundgang Um Die Transzendentale Saule Der Singularitat"
+          "id": "1ixboOu5PjHgqYGANEpUfY",
+          "name": "Snake Eyes"
         }
       ]
     },
     {
-      "name": "Brad Robinson",
+      "name": "Bobby Haywood",
       "showCount": 1,
       "shows": [
         {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
+          "date": "2027-01-09",
+          "venue": "Hotel Utah"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "3nZgZCBA3wIKryOxVNosy5",
-          "name": "Missa carolae: Gloria"
+          "id": "4luE1FVa4MsdiXGrRI6Fwq",
+          "name": "Hey Man"
+        }
+      ]
+    },
+    {
+      "name": "Boneless Ones",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "Winters Tavern"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "1RTgGjsmjNMOKnYImr3U0f",
+          "name": "SANTA STOLE MY SKATEBOARD"
         },
         {
-          "id": "1vPp9BAOwgbCPPpy7NzR9s",
-          "name": "FADING AWAY"
+          "id": "09sWQl1TkC9xOgKTtuolZt",
+          "name": "Miss Fresno"
+        }
+      ]
+    },
+    {
+      "name": "Boot Juice",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Independent"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3tjmkPwyicrjY4K0OqgR9U",
+          "name": "Mountain Bound"
+        },
+        {
+          "id": "5sijahXV2r1H4QhZJ3zNm0",
+          "name": "Struggles"
+        }
+      ]
+    },
+    {
+      "name": "BRNR",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-06",
+          "venue": "Ivy Room"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4yKTWkz6c974iJ9rjSFwq3",
+          "name": "HOPELESS FUNK"
+        }
+      ]
+    },
+    {
+      "name": "Brute Pressure",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "No Label Gallery 5891 San Pablo"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "6IMOwbLi4Qh7QFqmwI0p5E",
+          "name": "BRUTE PRESSURE"
+        },
+        {
+          "id": "4RvAIZzzw9AWmk00pnrI49",
+          "name": "Y.B.E."
+        }
+      ]
+    },
+    {
+      "name": "Burnout",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-08",
+          "venue": "Catalyst"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3YOZLPRiTuYgItSGO41gPT",
+          "name": "FLY HIGH!!"
+        },
+        {
+          "id": "5WLaJoYalaASb9JB7Yk5U6",
+          "name": "ヒカリアレ"
+        }
+      ]
+    },
+    {
+      "name": "Caamp",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Napa Music Hall"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "6CMZpGjFK2thtrj38lO0Lc",
+          "name": "26"
+        },
+        {
+          "id": "2HQsCNZ50sGTMQFPJeiHMu",
+          "name": "By and By"
+        }
+      ]
+    },
+    {
+      "name": "Calico Moon",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Lanesplitter Pizza"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "6ZpJ4vPCYzDnXFc2DvBRxa",
+          "name": "When Love Comes Around"
+        },
+        {
+          "id": "5kon7ktZMd6h7iMQqy4M6y",
+          "name": "That's How I Remember You"
+        }
+      ]
+    },
+    {
+      "name": "Casanova",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "Thrillhouse Records"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "5lsV4GoS0WSC8UP2ycQyXR",
+          "name": "Down Bitch"
+        },
+        {
+          "id": "4FC2oIKWbXNOq6NThyFxSQ",
+          "name": "Get The Strap (feat. Casanova, 6ix9ine & 50 Cent)"
+        }
+      ]
+    },
+    {
+      "name": "Catfight",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-08",
+          "venue": "Phoenix Theater"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "7d2ldxlbpTcGRXxo9g49bA",
+          "name": "Misled"
+        },
+        {
+          "id": "0c3Z2N5jpkKdzCJlolrt7t",
+          "name": "Frustrated"
+        }
+      ]
+    },
+    {
+      "name": "Chance PeÃ±a",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Napa Music Hall"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3Z3UHC92y7PfDcwcaJR8v9",
+          "name": "Fall and Resurrection, Pt. 2: Prediction"
+        }
+      ]
+    },
+    {
+      "name": "Chess",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-07",
+          "venue": "Kilowatt"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3oTOU2LBxHaSJmqtx3RDJG",
+          "name": "One Night In Bangkok"
         }
       ]
     },
@@ -524,22 +1336,138 @@
       ]
     },
     {
-      "name": "Com Truise",
+      "name": "Clay Birds",
       "showCount": 1,
       "shows": [
         {
-          "date": "2027-01-08",
-          "venue": "Independent"
+          "date": "2027-01-07",
+          "venue": "Stay Gold Deli"
         }
       ],
       "spotifyTracks": [
         {
-          "id": "3XOmSRuEEq7rK4XNzWQdyT",
-          "name": "4 Morant (Better Luck Next Time)"
+          "id": "4q625Cj1gNJ33WNQNRgLd8",
+          "name": "Ignorance Is Your Curse"
         },
         {
-          "id": "0XcY2bB4lectIINykHYYDa",
-          "name": "Brokendate"
+          "id": "5D6NEEMWkG8P5l6R8kpUCD",
+          "name": "Six"
+        }
+      ]
+    },
+    {
+      "name": "Cluttered Grotto",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Thrillhouse Records"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4mq0nLeRW2RCCvPEXC1E2U",
+          "name": "Flea Bites"
+        },
+        {
+          "id": "7DQruECkKZEudNND2MqCCf",
+          "name": "Wish in a Well"
+        }
+      ]
+    },
+    {
+      "name": "Coco Montoya",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-07",
+          "venue": "Yoshi's"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3I7XDi5EjvCVNulkoTOei9",
+          "name": "A Bluesman's Christmas"
+        },
+        {
+          "id": "3qQQJnsZJZvTMla2fd9QtH",
+          "name": "Back In A Cadillac"
+        }
+      ]
+    },
+    {
+      "name": "Commute",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "a house"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4L37oAOBxFSubZ7oCEz1JU",
+          "name": "MISTY (BACK IN MY ROOM)"
+        },
+        {
+          "id": "02mPmyHLjrlrVNxIvbHK0n",
+          "name": "Across the Room"
+        }
+      ]
+    },
+    {
+      "name": "Conjurer",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-09",
+          "venue": "Ritz"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "6e41P79cB5KgEKm7Lq3SOZ",
+          "name": "The Pall"
+        },
+        {
+          "id": "35xQ1MwPiM2gAaMo9t6pch",
+          "name": "Sunday"
+        }
+      ]
+    },
+    {
+      "name": "Cormac",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-06",
+          "venue": "Ivy Room"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "3EMyVuVbIzLzAlbMwehe51",
+          "name": "Snowfall"
+        },
+        {
+          "id": "46mWdtdcIeq6r9Eu83JkZ4",
+          "name": "You're Gonna Carry That Weight"
+        }
+      ]
+    },
+    {
+      "name": "Creekcide",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-08",
+          "venue": "Phoenix Theater"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "4u2xmKmPOTUOadCzP3T6Bs",
+          "name": "Lost souls (demo)"
         }
       ]
     },
@@ -560,6 +1488,26 @@
         {
           "id": "1jURqPongXRvBeQzs5PoO3",
           "name": "No Ambition"
+        }
+      ]
+    },
+    {
+      "name": "Crosswords",
+      "showCount": 1,
+      "shows": [
+        {
+          "date": "2027-01-02",
+          "venue": "4-Star Theater"
+        }
+      ],
+      "spotifyTracks": [
+        {
+          "id": "0TPYdQeSIqWAcoUlLNT3uZ",
+          "name": "Will Be Yours"
+        },
+        {
+          "id": "19TsSghi65vFTgjFWoGRUW",
+          "name": "Gehenna's Grace"
         }
       ]
     },
@@ -620,1034 +1568,6 @@
         {
           "id": "2oSY8tqjb06f53yrSL3f8u",
           "name": "Don't Worry Be Happy"
-        }
-      ]
-    },
-    {
-      "name": "Damn Skippy",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-05",
-          "venue": "Catalyst"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4W8r85ycU1lAALUaGkkVSi",
-          "name": "Cool Kids (with Jarv & Damn Skippy)"
-        },
-        {
-          "id": "4rKwVQuhDXSeLxcoW25cNi",
-          "name": "Gimme the Beat"
-        }
-      ]
-    },
-    {
-      "name": "David Dondero",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-07",
-          "venue": "Hotel Utah Saloon"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5pKEAeTH2mbmp6DuR7nOvt",
-          "name": "The Living And The Dead"
-        },
-        {
-          "id": "0OdrtxkGQCcamu2AWhpgYt",
-          "name": "Rothko Chapel"
-        }
-      ]
-    },
-    {
-      "name": "David Harness",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3ZqgxQ8dBG11dQ5Khp9UvJ",
-          "name": "Let It Fall - Harlum Mix"
-        },
-        {
-          "id": "4OiX0I5zJ6EDHDWhuT8nAZ",
-          "name": "We Got It"
-        }
-      ]
-    },
-    {
-      "name": "Dea Magna",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Pier 80"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "1CiZHPDJtOXvugH96dGsKn",
-          "name": "Dance Forever"
-        },
-        {
-          "id": "70rZlxtKkCxeO34QjbEKDk",
-          "name": "Tokyo"
-        }
-      ]
-    },
-    {
-      "name": "Deckard",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5U44kl6Yb5wqIjQJA468aN",
-          "name": "Echolokators"
-        },
-        {
-          "id": "7stB0oaR3ArVeWfivPsv0z",
-          "name": "Versus"
-        }
-      ]
-    },
-    {
-      "name": "Demolition Crew",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-05",
-          "venue": "Guitar Wars"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3zADMDxMAxP5EZpTFSoc7J",
-          "name": "Give Me All Your Luvin' (feat. Nicki Minaj & M.I.A.) - Demolition Crew Remix"
-        },
-        {
-          "id": "5qx2osbrKE15PYGuF5zAbF",
-          "name": "Halfway Gone - Fred Falke Remix"
-        }
-      ]
-    },
-    {
-      "name": "Desert Hearts",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6MAUr08fc9EPf97qhmr0uE",
-          "name": "The Cure (feat. Mr. V)"
-        },
-        {
-          "id": "3rwO0gFSrf1nJs1aoV1mg3",
-          "name": "Time To Roll"
-        }
-      ]
-    },
-    {
-      "name": "Dirty Dozen Brass Band",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "The Chapel"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3efpHENdVqGSlesJOVlRQX",
-          "name": "Superstition"
-        },
-        {
-          "id": "2gXLYQMDkv2LutfJxEVIpq",
-          "name": "Mele Kalikimaka (with The Dirty Dozen Brass Band)"
-        }
-      ]
-    },
-    {
-      "name": "divaDanielle",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5akfSHFtuaWR1XkxYiJjUI",
-          "name": "Baddie"
-        },
-        {
-          "id": "0emEcJs7WubeVVNogfRutv",
-          "name": "I Got A Man"
-        }
-      ]
-    },
-    {
-      "name": "Dixon",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-03",
-          "venue": "Pier 80"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4pyIuEQo27lFOEMBJagRAv",
-          "name": "Up + Up"
-        },
-        {
-          "id": "4JVzoYdjh1LJZ4IGZyOHWF",
-          "name": "Build a Boat"
-        }
-      ]
-    },
-    {
-      "name": "DJ Holographic",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "7lBXVtZqvQVkt7AIDePKWi",
-          "name": "Heart Stop - DJ Holographic Remix"
-        },
-        {
-          "id": "39Ca2PnuPWTdwPZQoWBs3U",
-          "name": "Because Of Detroit"
-        }
-      ]
-    },
-    {
-      "name": "dj Lynette",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-06",
-          "venue": "Ivy Room"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "73YKvwnxWxb1NEdhz0Dvsv",
-          "name": "Addicted - Doug Gomez Tambores Mix"
-        },
-        {
-          "id": "6xURJvY1pDslnuxqO6yoCo",
-          "name": "Addicted - Doug Gomez Main Mix"
-        }
-      ]
-    },
-    {
-      "name": "DJ Minx",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5lbmq0hW7zumVyqR9s6WSx",
-          "name": "Doctor"
-        },
-        {
-          "id": "3orvoGKOfx3H2WB0qYbHs7",
-          "name": "Do It All Night"
-        }
-      ]
-    },
-    {
-      "name": "DJ Taahaa",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "Madarae"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "194WFaUdaxIcnXkw4DASYW",
-          "name": "Kojaei - Dj Taahaa Remix"
-        },
-        {
-          "id": "4wbbo46qtHfj4Ar3PplPYj",
-          "name": "Methadone"
-        }
-      ]
-    },
-    {
-      "name": "Doc Martin",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "7haQRXWkfeBtpBs983BQYm",
-          "name": "Shake It Out - The Weeknd Remix"
-        }
-      ]
-    },
-    {
-      "name": "Dopamine Drive",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-07",
-          "venue": "Kilowatt"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "7J5E2IVDkfgJLGGBj8sUMF",
-          "name": "달이 지기 전에"
-        },
-        {
-          "id": "1ktfsVcDuaxB0cDQIZanrH",
-          "name": "CHOOSIN’ GIMPO"
-        }
-      ]
-    },
-    {
-      "name": "Dubtribe Sound System",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "2phC69dOCL9Izd0Q5KQqH3",
-          "name": "Lovin Me - Dubtribe Sound System Remix"
-        },
-        {
-          "id": "6n0cvLpRiMAg1z4BwHS4Yu",
-          "name": "Sunshine's Theme - Sunshine's Remix"
-        }
-      ]
-    },
-    {
-      "name": "EJ Mathews",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-03",
-          "venue": "Biscuits and Blues"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "7mTJfsaHCcK3zgtE20TyEK",
-          "name": "Christmas in the Backwoods"
-        },
-        {
-          "id": "0PzW5TGsPzIHUbh2BjOHPB",
-          "name": "Pray for Me"
-        }
-      ]
-    },
-    {
-      "name": "Elegant Trash",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-03",
-          "venue": "Ivy Room"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3COm7bY4OyQxcoCTmFcvi9",
-          "name": "Touch the Ceiling"
-        },
-        {
-          "id": "683H0ayDnrQf56yKhfhzrI",
-          "name": "Living the Dream"
-        }
-      ]
-    },
-    {
-      "name": "Eliza McLamb",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "Bimbo's 365 Club"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0LIX6PUsjos8xMX95sJm5O",
-          "name": "Something Has to Happen - Bonus Track"
-        },
-        {
-          "id": "1CMfhrbAStTdYu8cwDIhC5",
-          "name": "Irish Exit"
-        }
-      ]
-    },
-    {
-      "name": "Eric McFadden",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-07",
-          "venue": "Ivy Room"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "58s9Amnwb1IYnAa2IeHUDI",
-          "name": "Butterpeach"
-        },
-        {
-          "id": "5ZtHbOdp1VxEGCY15h9gQQ",
-          "name": "Tarantula"
-        }
-      ]
-    },
-    {
-      "name": "Fervence",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Rickshaw Stop"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "7im7PgivdASQsg20UZAEXA",
-          "name": "Entropy"
-        },
-        {
-          "id": "4DCbQGtQavFoywiEX87BMu",
-          "name": "The Keepers"
-        }
-      ]
-    },
-    {
-      "name": "Fijiana",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-07",
-          "venue": "San Francisco"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5mSkYSzWdu1oDom0zSt5cX",
-          "name": "Welcome to the Bay"
-        },
-        {
-          "id": "21pW96OCiFLpUfCOo02tuQ",
-          "name": "ATM Card"
-        }
-      ]
-    },
-    {
-      "name": "Flash Gea",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Pier 80"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5hqlKqkdVNyBkI2sjHgkdK",
-          "name": "i like girls (i like boys)"
-        },
-        {
-          "id": "63Q7uQV0lNie8xJkSCABvN",
-          "name": "Hot and Rowdy"
-        }
-      ]
-    },
-    {
-      "name": "For Horses",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-05",
-          "venue": "Rickshaw Stop"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0IIf3zePmMosUqcoNcjKBG",
-          "name": "Keys"
-        },
-        {
-          "id": "4wW90mitNg33hhCy5ZecEn",
-          "name": "Trying"
-        }
-      ]
-    },
-    {
-      "name": "Four Tet",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Pier 48"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3Bp0XlRQv0URQMM6ABKhEE",
-          "name": "VOLVER"
-        },
-        {
-          "id": "4zlbKky2yA657Sk5rekZoR",
-          "name": "Baby again.."
-        }
-      ]
-    },
-    {
-      "name": "G-Lover",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6pY88I8vkB0sY3Za4LuTYE",
-          "name": "Working for the Weekend"
-        },
-        {
-          "id": "4n0JnrS5az8qhhQRuofBfo",
-          "name": "Dile Luna"
-        }
-      ]
-    },
-    {
-      "name": "Galdive",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-05",
-          "venue": "Bimbo's 365 Club"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0Yr6PSjentjJNekjbA4FlX",
-          "name": "Teach Me How To Love"
-        },
-        {
-          "id": "7JBZHMJcEHIGqvYiKhiny7",
-          "name": "Sorbet"
-        }
-      ]
-    },
-    {
-      "name": "Godstomper",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Great American Music Hall"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "7BZBlnuuwgCBbvMpDAkrLr",
-          "name": "Doom Fodder"
-        }
-      ]
-    },
-    {
-      "name": "Grahame Lesh",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-06",
-          "venue": "Civic Auditorium"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4P491m2oV5kFjmuumdPgkU",
-          "name": "Sitting on Top of the World"
-        }
-      ]
-    },
-    {
-      "name": "Greyhound",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Great American Music Hall"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "2jAMRt1y8xICPDvSHRdvgr",
-          "name": "Whats on Your Mind"
-        },
-        {
-          "id": "3BdzQLsnX0PuVAfvszprjJ",
-          "name": "What's on Your Mind"
-        }
-      ]
-    },
-    {
-      "name": "Guilty Strangers",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-06",
-          "venue": "Ivy Room"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5UCyTL9jzXoHM82mAqr9Hz",
-          "name": "Stranger Inside"
-        },
-        {
-          "id": "20ROXT38N6GQNfJKqyxWAh",
-          "name": "Mercy Falling"
-        }
-      ]
-    },
-    {
-      "name": "Hagop Tchaparian",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Pier 48"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3g9yYv8ZEsWkBh64qiKPKJ",
-          "name": "Orbital Insertion"
-        },
-        {
-          "id": "3FUptqHT3emharPqgXuJlu",
-          "name": "Round - Four Tet Remix"
-        }
-      ]
-    },
-    {
-      "name": "Horse Meat Disco",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "79b6pe9ecV33Pxi4yAQAIc",
-          "name": "Love Again (Horse Meat Disco Remix)"
-        },
-        {
-          "id": "4OG2uGw3Q7mrVqUloQfxue",
-          "name": "Sauna - Horse Meat Disco Remix"
-        }
-      ]
-    },
-    {
-      "name": "I Hate Models",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Pier 80"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6ZWYsvOTYigBYoHMpFOyoA",
-          "name": "Forever Melancholia"
-        },
-        {
-          "id": "0ZG5EiTjLZJRAEr05efBUS",
-          "name": "For My People"
-        }
-      ]
-    },
-    {
-      "name": "ILLENIUM",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "Bill Graham Civic Auditorium"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4Kv3BQhoqR0YboA8xvTyWC",
-          "name": "Close My Eyes (feat. SACHA)"
-        },
-        {
-          "id": "3g0mEQx3NTanacLseoP0Gw",
-          "name": "Takeaway"
-        }
-      ]
-    },
-    {
-      "name": "Into Dust",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-05",
-          "venue": "Guitar Wars"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0T80ZtY1KxUilMyf6BDUIZ",
-          "name": "Into Dust"
-        },
-        {
-          "id": "1UGV7VPlM24SN2Yul0qChd",
-          "name": "Cruelest Place"
-        }
-      ]
-    },
-    {
-      "name": "Janice Maxie Reid",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-05",
-          "venue": "Yoshi's"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "37vsuL2frci7XNZWUmsKz5",
-          "name": "O Come, All Ye Faithful"
-        },
-        {
-          "id": "4cIn9wLiNWHOzWVHRtBsCI",
-          "name": "Ave Maria (Bach/Gounod)"
-        }
-      ]
-    },
-    {
-      "name": "Jimi Jules",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-03",
-          "venue": "Pier 80"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "4fJj5d2sms5UUsFyvrNjwr",
-          "name": "Whisper To Me"
-        },
-        {
-          "id": "1CM0kiqrtCSHClFjTccTOb",
-          "name": "Trippy Yeah"
-        }
-      ]
-    },
-    {
-      "name": "Jodeci",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-08",
-          "venue": "The Masonic"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0IyGPlGWkWZubMgC3qdBWz",
-          "name": "Feenin'"
-        },
-        {
-          "id": "43sNw9nvGYGLYnNiwI8oMZ",
-          "name": "Freek'n You"
-        }
-      ]
-    },
-    {
-      "name": "John Molo",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-06",
-          "venue": "Civic Auditorium"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5NbM0Wwc3SzoVuf0tFDx8H",
-          "name": "The Iron Man/The Marquis of Tully Baratine/The Forfeit O'Da Ship"
-        },
-        {
-          "id": "6CGbRJohvKJuVGMCHhd1JI",
-          "name": "An Innis Aigh"
-        }
-      ]
-    },
-    {
-      "name": "Jon Cleary & The Absolute Monster Gentlemen",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-04",
-          "venue": "Napa Music Hall"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "0UaoBJ7d3XvfK59XOqUYZz",
-          "name": "Go To the Mardi Gras - Live"
-        },
-        {
-          "id": "1w88XWeVAADkYvCzTiLj1P",
-          "name": "When U Get Back - Live"
-        }
-      ]
-    },
-    {
-      "name": "Josh Fawaz",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-08",
-          "venue": "The Midway"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "2n3tMDVIPWG6vCbb5hejx6",
-          "name": "Ghost"
-        },
-        {
-          "id": "0Ww4SuAsv7JvsK9UPi1j1e",
-          "name": "Fast Car"
-        }
-      ]
-    },
-    {
-      "name": "JSMN",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Pier 80"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3UwPyN7M7mSfYNwdzSmaho",
-          "name": "You Up?"
-        },
-        {
-          "id": "7L8abblKnZ6pX426TB1krH",
-          "name": "You Can Get It"
-        }
-      ]
-    },
-    {
-      "name": "Justin Martin",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "3cXTJ9Sll0axx5leptQShq",
-          "name": "Catch Me (Before It's Too Late)"
-        },
-        {
-          "id": "0rRMQRNah1AOe8RgDNBQx0",
-          "name": "Catch Me (Before It's Too Late) - Bar4Bar Live"
-        }
-      ]
-    },
-    {
-      "name": "Kander",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Pier 80"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "20nSyFWd7HBzwBlXr4swD8",
-          "name": "Cheering For Me Now"
-        },
-        {
-          "id": "4Rb2y4h8zLsCzhUcFWB5Bv",
-          "name": "Money"
-        }
-      ]
-    },
-    {
-      "name": "Kapt’n Kirk",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6TMbZAurqwwVG1ZEMsVdoM",
-          "name": "These Days"
-        },
-        {
-          "id": "3hU3ug556QVI7xq4c9Tsze",
-          "name": "Ode to Jimmy"
-        }
-      ]
-    },
-    {
-      "name": "Karina Denike",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-07",
-          "venue": "The Chapel"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "1LC5Vr9TuUlSJ4NaaZ6CxN",
-          "name": "Biggest Lie"
-        },
-        {
-          "id": "7teC5DhBPYKcNJOALHnNUn",
-          "name": "Bonzo Goes To Bitburg - Cover Version"
-        }
-      ]
-    },
-    {
-      "name": "Katie Cash",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-05",
-          "venue": "Ivy Room"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "6S5SaW6o0OLUf6WPvKmMVW",
-          "name": "Rise"
-        },
-        {
-          "id": "5RJxYuh9NtfdvBK4HAQkby",
-          "name": "Gift Horse"
-        }
-      ]
-    },
-    {
-      "name": "Kevin Knapp",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-01",
-          "venue": "The Great Northern"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "7aedNInYfOFiHUVm2InrIR",
-          "name": "Enough Is Enough"
-        },
-        {
-          "id": "3pv4j9MqqvK0guYpsbRLPx",
-          "name": "Stay Glued - FCL Weemix"
-        }
-      ]
-    },
-    {
-      "name": "Kiwi Jr",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-07",
-          "venue": "Rickshaw Stop"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "29isDnKpq9Xvzin15AzoGl",
-          "name": "Something Wicked"
-        },
-        {
-          "id": "5geViCiuSPQ35cEAPXruRH",
-          "name": "Blowin' Up"
-        }
-      ]
-    },
-    {
-      "name": "KLOUD",
-      "showCount": 1,
-      "shows": [
-        {
-          "date": "2027-01-02",
-          "venue": "Pier 80"
-        }
-      ],
-      "spotifyTracks": [
-        {
-          "id": "5fOF1bgsSzWEqKAyvmATx9",
-          "name": "My Ugly"
-        },
-        {
-          "id": "5K9tfeoiztw94dyWzF39jq",
-          "name": "moment"
         }
       ]
     }
